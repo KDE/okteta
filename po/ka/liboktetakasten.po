@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: okteta\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 03:11+0000\n"
-"PO-Revision-Date: 2025-04-26 10:14+0200\n"
+"PO-Revision-Date: 2026-11-29 16:22+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -93,7 +93,7 @@ msgstr "მხოლოდ გადაწერა"
 #, kde-format
 msgctxt "@title:column offset of the bookmark"
 msgid "Offset"
-msgstr "გადაწევა"
+msgstr "წანაცვლება"
 
 #: controllers/view/bookmarks/bookmarklistmodel.cpp:145
 #, kde-format
@@ -146,12 +146,10 @@ msgid "Bookmarks"
 msgstr "სანიშნები"
 
 #: controllers/view/bookmarks/bookmarksview.cpp:43
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu create a new view profile"
-#| msgid "Create New…"
+#, kde-format
 msgctxt "@action"
 msgid "Create New"
-msgstr "ახლის შექმნა…"
+msgstr "ახლის შექმნა"
 
 #: controllers/view/bookmarks/bookmarksview.cpp:45
 #, kde-format
@@ -168,12 +166,10 @@ msgid ""
 msgstr ""
 
 #: controllers/view/bookmarks/bookmarksview.cpp:56
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "&Delete"
+#, kde-format
 msgctxt "@action"
 msgid "Delete"
-msgstr "&წაშლა"
+msgstr "წაშლა"
 
 #: controllers/view/bookmarks/bookmarksview.cpp:58
 #, kde-format
@@ -189,12 +185,10 @@ msgid ""
 msgstr ""
 
 #: controllers/view/bookmarks/bookmarksview.cpp:66
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "&Go to Offset…"
+#, kde-format
 msgctxt "@action"
 msgid "Go to Offset"
-msgstr "&წანაცვლებაზე გადასვლა…"
+msgstr "გადასვლა წანაცვლებაზე"
 
 #: controllers/view/bookmarks/bookmarksview.cpp:68
 #, kde-format
@@ -214,7 +208,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action"
 msgid "Rename"
-msgstr ""
+msgstr "სახელის გადარქმევა"
 
 #: controllers/view/bookmarks/bookmarksview.cpp:79
 #, kde-format
@@ -233,12 +227,10 @@ msgstr ""
 #: controllers/view/bookmarks/bookmarksview.cpp:87
 #: controllers/view/stringsextract/stringsextractview.cpp:72
 #: controllers/view/structures/structureview.cpp:95
-#, fuzzy, kde-format
-#| msgctxt "@title:column offset of the bookmark"
-#| msgid "Offset"
+#, kde-format
 msgctxt "@action"
 msgid "Copy Offset"
-msgstr "გადაწევა"
+msgstr "წანაცვლების კოპირება"
 
 #: controllers/view/bookmarks/bookmarksview.cpp:89
 #: controllers/view/stringsextract/stringsextractview.cpp:74
@@ -1183,49 +1175,49 @@ msgstr "8-ბიტიანი რვაობითი"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Signed 16-bit"
-msgstr ""
+msgstr "ნიშნიანი 16-ბიტიანი"
 
 #: controllers/view/libdatatypecodecs/sint32codec.cpp:19
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Signed 32-bit"
-msgstr ""
+msgstr "ნიშნიანი 32-ბიტიანი"
 
 #: controllers/view/libdatatypecodecs/sint64codec.cpp:19
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Signed 64-bit"
-msgstr ""
+msgstr "ნიშნიანი 64-ბიტიანი"
 
 #: controllers/view/libdatatypecodecs/sint8codec.cpp:19
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Signed 8-bit"
-msgstr ""
+msgstr "ნიშნიანი 8-ბიტიანი"
 
 #: controllers/view/libdatatypecodecs/uint16codec.cpp:19
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Unsigned 16-bit"
-msgstr ""
+msgstr "უნიშნო 16-ბიტიანი"
 
 #: controllers/view/libdatatypecodecs/uint32codec.cpp:19
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Unsigned 32-bit"
-msgstr ""
+msgstr "უნიშნო 32-ბიტიანი"
 
 #: controllers/view/libdatatypecodecs/uint64codec.cpp:19
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Unsigned 64-bit"
-msgstr ""
+msgstr "უნიშნო 64-ბიტიანი"
 
 #: controllers/view/libdatatypecodecs/uint8codec.cpp:19
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Unsigned 8-bit"
-msgstr ""
+msgstr "უნიშნო 8-ბიტიანი"
 
 #: controllers/view/libdatatypecodecs/utf16codec.cpp:23
 #, kde-format
@@ -1381,12 +1373,10 @@ msgstr "ჩასწორება"
 #: controllers/view/poddecoder/podtableview.cpp:60
 #: controllers/view/stringsextract/stringsextractview.cpp:79
 #: controllers/view/structures/structureview.cpp:102
-#, fuzzy, kde-format
-#| msgctxt "@info:status offset value not available"
-#| msgid "Selection: -"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Select in View"
-msgstr "მონიშნული: -"
+msgstr "არჩევა ხედში"
 
 #: controllers/view/poddecoder/podtableview.cpp:113
 #, kde-format
@@ -2261,7 +2251,7 @@ msgstr "შესახებ"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Uninstall"
-msgstr ""
+msgstr "წაშლა"
 
 #: controllers/view/structures/settings/structureitemdelegate.cpp:124
 #, kde-format
@@ -2296,17 +2286,16 @@ msgid ""
 msgstr ""
 
 #: controllers/view/structures/settings/structuresmanagerview.cpp:130
-#, fuzzy, kde-format
-#| msgid "Structure Definitions"
+#, kde-format
 msgctxt "@title:window"
 msgid "Structure Installation"
-msgstr "სტრუქტურის აღწერები"
+msgstr "სტრუქტურის დაყენება"
 
 #: controllers/view/structures/settings/structuresmanagerview.cpp:153
 #, kde-format
 msgctxt "@action:button"
 msgid "Uninstall"
-msgstr ""
+msgstr "წაშლა"
 
 #: controllers/view/structures/settings/structuresmanagerview.cpp:156
 #, kde-format
@@ -2315,11 +2304,10 @@ msgstr ""
 
 #: controllers/view/structures/settings/structuresmanagerview.cpp:157
 #: controllers/view/structures/settings/structuresmanagerview.cpp:176
-#, fuzzy, kde-format
-#| msgid "Structure Definitions"
+#, kde-format
 msgctxt "@title:window"
 msgid "Structure Uninstallation"
-msgstr "სტრუქტურის აღწერები"
+msgstr "სტრუქტურის წაშლა"
 
 #: controllers/view/structures/settings/structuresselectiondialog.cpp:28
 #, kde-format
@@ -2370,14 +2358,12 @@ msgstr "თექვსმეტობითი"
 #: controllers/view/structures/structureinstalljob.cpp:61
 #, kde-format
 msgid "Unknown error (0)"
-msgstr ""
+msgstr "უცნობი შეცდომა (0)"
 
 #: controllers/view/structures/structureinstalljob.cpp:63
-#, fuzzy, kde-format
-#| msgctxt "not all values in this structure are as they should be"
-#| msgid "Validation failed: \"%1\""
+#, kde-format
 msgid "Downloading failed: %1"
-msgstr "გადამოწმების შეცდომა: \"%1\""
+msgstr "გადმოწერა ჩავარდა: %1"
 
 #: controllers/view/structures/structureinstalljob.cpp:101
 #: controllers/view/structures/structureinstalljob.cpp:132
@@ -2417,9 +2403,7 @@ msgid "Size"
 msgstr "ზომა"
 
 #: controllers/view/structures/structureview.cpp:56
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Validate"
+#, kde-format
 msgctxt "@action"
 msgid "Validate"
 msgstr "დადასტურება"
@@ -2431,9 +2415,7 @@ msgid "Validate all structures."
 msgstr "ყველა სტრუქტურის გადამოწმება."
 
 #: controllers/view/structures/structureview.cpp:74
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Script console"
+#, kde-format
 msgctxt "@action"
 msgid "Script Console"
 msgstr "სკრიპტის კონსოლი"
@@ -2445,12 +2427,10 @@ msgid "Open script console."
 msgstr "სკრიპტის კონსოლის გახსნა."
 
 #: controllers/view/structures/structureview.cpp:80
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Settings"
+#, kde-format
 msgctxt "@action"
 msgid "Settings"
-msgstr "&მორგება"
+msgstr "მორგება"
 
 #: controllers/view/structures/structureview.cpp:81
 #, kde-format
@@ -2981,7 +2961,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "&Set as Default"
-msgstr "ნაგულისხმებად &დაყენება"
+msgstr "ნაგულისხმევად &დაყენება"
 
 #: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:91
 #, kde-format
@@ -3234,7 +3214,7 @@ msgstr "მიმდევრომა ჩასმულია"
 #, kde-format
 msgctxt "name of the encoding target"
 msgid "bzip2"
-msgstr ""
+msgstr "bzip2"
 
 #: gui/io/streamcompressor/bzip2/bytearraybzip2streamcompressorconfigeditor.cpp:29
 #, kde-format
@@ -3245,7 +3225,7 @@ msgstr ""
 #: gui/io/streamcompressor/bzip2/bytearraybzip2streamcompressorconfigeditor.cpp:47
 #, kde-format
 msgid "%1 kB"
-msgstr ""
+msgstr "%1 კბ"
 
 #: gui/io/streamcompressor/bzip2/bzip2compressionstream.cpp:33
 #, kde-format
@@ -3285,17 +3265,15 @@ msgstr ""
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Compression level:"
-msgstr ""
+msgstr "შეკუმშვის დონე:"
 
 #: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:33
 #: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:35
 #: gui/io/streamcompressor/zstd/bytearrayzstdstreamcompressorconfigeditor.cpp:32
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "&Set as Default"
+#, kde-format
 msgctxt "@item:inmenu compression level"
 msgid "Default"
-msgstr "ნაგულისხმებად &დაყენება"
+msgstr "ნაგულისხმევი"
 
 #: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:41
 #: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:43
@@ -3306,21 +3284,17 @@ msgstr ""
 
 #: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:46
 #: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:48
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "&Set as Default"
+#, kde-format
 msgctxt "@item:inmenu compression strategy"
 msgid "Default"
-msgstr "ნაგულისხმებად &დაყენება"
+msgstr "ნაგულისხმევი"
 
 #: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:48
 #: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:50
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "&Filter"
+#, kde-format
 msgctxt "@item:inmenu compression strategy"
 msgid "Filter"
-msgstr "&ფილტრი"
+msgstr "ფილტრი"
 
 #: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:50
 #: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:52
@@ -3331,12 +3305,10 @@ msgstr ""
 
 #: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:52
 #: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:54
-#, fuzzy, kde-format
-#| msgctxt "name of the encoding target"
-#| msgid "Uuencoding"
+#, kde-format
 msgctxt "@item:inmenu compression strategy"
 msgid "Run-Length Encoding"
-msgstr "Uuencoding"
+msgstr "Run-Length Encoding"
 
 #: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:54
 #: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:56
@@ -3368,21 +3340,19 @@ msgstr ""
 #, kde-format
 msgctxt "name of the encoding target"
 msgid "gzip"
-msgstr ""
+msgstr "gzip"
 
 #: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:65
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "File Info"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "File name:"
-msgstr "ფაილის ინფორმაცია"
+msgstr "ფაილის სახელი:"
 
 #: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:77
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Comment:"
-msgstr ""
+msgstr "კომენტარი:"
 
 #: gui/io/streamcompressor/iodevicebytearrayoutput.cpp:19
 #, kde-format
@@ -3393,7 +3363,7 @@ msgstr ""
 #, kde-format
 msgctxt "name of the encoding target"
 msgid "xz"
-msgstr ""
+msgstr "xz"
 
 #: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:29
 #, kde-format
@@ -3402,12 +3372,10 @@ msgid "Compression preset level:"
 msgstr ""
 
 #: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:33
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "&Set as Default"
+#, kde-format
 msgctxt "@item:inmenu compression preset level"
 msgid "Default"
-msgstr "ნაგულისხმებად &დაყენება"
+msgstr "ნაგულისხმევი"
 
 #: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:42
 #, kde-format
@@ -3422,29 +3390,25 @@ msgid "Integrity check:"
 msgstr ""
 
 #: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:57
-#, fuzzy, kde-format
-#| msgctxt "There is no storage location assigned to yet."
-#| msgid "[None]"
+#, kde-format
 msgctxt "@item:inmenu integrity check"
 msgid "None"
-msgstr "[არცერთი]"
+msgstr "არცერთი"
 
 #: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:59
 #, kde-format
 msgctxt "@item:inmenu integrity check"
 msgid "CRC32"
-msgstr ""
+msgstr "CRC32"
 
 #: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:61
 #, kde-format
 msgctxt "@item:inmenu integrity check"
 msgid "CRC64"
-msgstr ""
+msgstr "CRC64"
 
 #: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:63
-#, fuzzy, kde-format
-#| msgctxt "name of the hash algorithm"
-#| msgid "SHA-256"
+#, kde-format
 msgctxt "@item:inmenu integrity check"
 msgid "SHA-256"
 msgstr "SHA-256"
@@ -3567,13 +3531,10 @@ msgid "Non-printable encode mode:"
 msgstr ""
 
 #: gui/io/streamencoder/chars/bytearraycharsstreamencoderconfigeditor.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "1 byte substituted."
-#| msgid_plural "%1 bytes substituted."
+#, kde-format
 msgctxt "@item:inmenu encode mode"
 msgid "Substitute"
-msgstr "ჩანაცვლდა 1 ბაიტი."
+msgstr "შეცვლა"
 
 #: gui/io/streamencoder/chars/bytearraycharsstreamencoderconfigeditor.cpp:38
 #, kde-format
@@ -3588,17 +3549,13 @@ msgid "Encoding for escaped chars:"
 msgstr ""
 
 #: gui/io/streamencoder/chars/bytearraycharsstreamencoderconfigeditor.cpp:55
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip column contains the value in hexadecimal format"
-#| msgid "Hexadecimal"
+#, kde-format
 msgctxt "@item:inmenu escape value encoding"
 msgid "Hexadecimal"
 msgstr "თექვსმეტობითი"
 
 #: gui/io/streamencoder/chars/bytearraycharsstreamencoderconfigeditor.cpp:57
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip column contains the value in octal format"
-#| msgid "Octal"
+#, kde-format
 msgctxt "@item:inmenu escape value encoding"
 msgid "Octal"
 msgstr "რვაობითი"
@@ -3732,13 +3689,13 @@ msgstr "გაცალკევება:"
 #, kde-format
 msgctxt "@label:textbox substring which prefixes each value"
 msgid "Prefix:"
-msgstr ""
+msgstr "პრეფიქსი:"
 
 #: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:68
 #, kde-format
 msgctxt "@label:textbox substring which postfixes each value"
 msgid "Postfix:"
-msgstr ""
+msgstr "Postfix:"
 
 #: gui/io/streamencoder/viewhtml/bytearrayviewhtmlstreamencoder.cpp:34
 #, kde-format
