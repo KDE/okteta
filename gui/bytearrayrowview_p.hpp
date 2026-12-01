@@ -55,7 +55,9 @@ public: // AbstractByteArrayViewPrivate API
     QRect cursorRect() const override;
     Address indexByPoint(QPoint point) const override;
     AbstractByteArrayView::CodingTypeId codingByPoint(QPoint point) const override;
+    QPoint dragTopLeft(Coord coord, AbstractByteArrayView::CodingTypeId codingId) const override;
     void blinkCursor() override;
+    QPixmap bytesAsPixmap(const CoordRange& coordRange, AbstractByteArrayView::CodingTypeId codingId, qreal dpr) const override;
 
 public:
     // setting parameters

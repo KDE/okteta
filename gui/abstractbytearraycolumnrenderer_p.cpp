@@ -333,6 +333,13 @@ PixelXRange AbstractByteArrayColumnRendererPrivate::columnXsOfLinePositionsInclS
     return PixelXRange(x, rightX);
 }
 
+PixelXRange AbstractByteArrayColumnRendererPrivate::columnXsOfLinePositions(LinePositionRange linePositions) const
+{
+    const PixelX x = columnXOfLinePosition(linePositions.start());
+    const PixelX rightX = columnRightXOfLinePosition(linePositions.end());
+    return PixelXRange(x, rightX);
+}
+
 QRect AbstractByteArrayColumnRendererPrivate::byteRect(Coord coord) const
 {
     Q_Q(const AbstractByteArrayColumnRenderer);
@@ -350,6 +357,22 @@ QRect AbstractByteArrayColumnRendererPrivate::byteRect(Coord coord) const
     const QSize size(w, h);
 
     const QRect result(point, size);
+    return result;
+}
+
+QPoint AbstractByteArrayColumnRendererPrivate::byteTopLeft(Coord coord) const
+{
+    Q_Q(const AbstractByteArrayColumnRenderer);
+
+    if (!coord.isValid()) {
+        return {};
+    }
+
+    const PixelY  lineHeight = q->lineHeight();
+    const int x = xOfLinePosition(coord.pos());
+    const int y = lineHeight * coord.line();
+
+    const QPoint result(x, y);
     return result;
 }
 
@@ -496,6 +519,50 @@ void AbstractByteArrayColumnRendererPrivate::renderLinePositions(QPainter* paint
 
         byteIndizes.setStartNextBehind(byteIndizesPart);
         linePositions.setStartNextBehind(positionsPart);
+    }
+}
+
+// keep in sync with renderLinePositions() % renderPlain()
+void AbstractByteArrayColumnRendererPrivate::renderPlainTextLinePositions(QPainter* painter,
+                                                                          Line lineIndex, LinePositionRange linePositions)
+{
+    // no bytes to paint?
+    if (!mLayout->hasContent(lineIndex)) {
+        return;
+    }
+
+    // Go through the lines TODO: handle first and last line more efficiently
+    // check for leading and trailing spaces
+    const LinePositionRange existingLinePositions = mLayout->linePositions(lineIndex);
+
+    linePositions.restrictTo(existingLinePositions);
+    if (!linePositions.isValid()) {
+        return;
+    }
+
+    // check for leading and trailing spaces
+    Address byteIndex = mLayout->indexAtCoord(Coord(linePositions.start(), lineIndex));
+
+    const QPalette& palette = mStylist->palette();
+    KColorScheme colorScheme(palette.currentColorGroup(), KColorScheme::View);
+
+    // paint all the bytes affected
+    for (LinePosition linePosition = linePositions.start(); linePosition <= linePositions.end(); ++linePosition, ++byteIndex) {
+        const PixelX x = columnXOfLinePosition(linePosition);
+
+        // draw the byte
+        painter->translate(x, 0);
+
+        const Byte byte = mByteArrayModel->byte(byteIndex);
+        const Character byteChar = mCharCodec->decode(byte);
+
+        const KColorScheme::ForegroundRole foregroundRole =
+            mByteTypeColored ? foregroundRoleForChar(byteChar) : KColorScheme::NormalText;
+        const QBrush brush = colorScheme.foreground(foregroundRole);
+        const QColor& charColor = brush.color();// palette.text().color();//colorForChar(byteChar)
+        renderByteText(painter, byte, byteChar, charColor);
+
+        painter->translate(-x, 0);
     }
 }
 

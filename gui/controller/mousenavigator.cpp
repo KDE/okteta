@@ -353,6 +353,26 @@ void MouseNavigator::startDrag()
     auto* drag = new QDrag(mView);
     drag->setMimeData(dragData);
 
+    // create drag pixmap matching the current visible lines, still using full lines though
+    const ByteArrayTableRanges* const tableRanges = mView->tableRanges();
+    const ByteArrayTableLayout* const tableLayout = mView->layout();;
+
+    const AddressRange selection = tableRanges->selection();
+    CoordRange coordRange = tableLayout->coordRangeOfIndizes(selection);
+    coordRange.restrictToLines(mView->visibleLines(), tableLayout->noOfBytesPerLine());
+    if (coordRange.isValid()) {
+        auto pixmap = mViewPrivate->bytesAsPixmap(coordRange, coding, qApp->devicePixelRatio());
+        drag->setPixmap(pixmap);
+
+        const LineSize lineSize = coordRange.lines();
+        const bool isSingleLine = (lineSize == 1);
+        const Coord visibleSelectionTopLeftCoord(isSingleLine ? coordRange.start().pos() : 0, coordRange.start().line());
+
+        const QPoint visibleSelectionTopLeft = mViewPrivate->dragTopLeft(visibleSelectionTopLeftCoord, coding);
+        const QPoint hotspot = (mDragStartPoint - visibleSelectionTopLeft);
+        drag->setHotSpot(hotspot);
+    }
+
     Qt::DropActions request = (mView->isReadOnly() || mView->isOverwriteMode()) ? Qt::CopyAction : Qt::CopyAction | Qt::MoveAction;
     Qt::DropAction dropAction = drag->exec(request);
 

@@ -165,7 +165,10 @@ public: // API to be implemented
     virtual QRect cursorRect() const = 0;
     virtual Address indexByPoint(QPoint point) const = 0;
     virtual AbstractByteArrayView::CodingTypeId codingByPoint(QPoint point) const = 0;
+    /// Returns in viewport coordinates
+    virtual QPoint dragTopLeft(Coord coord, AbstractByteArrayView::CodingTypeId codingId) const = 0;
     virtual void blinkCursor() = 0;
+    virtual QPixmap bytesAsPixmap(const CoordRange& coordRange, AbstractByteArrayView::CodingTypeId codingId, qreal dpr) const = 0;
 
 public: // events
     bool event(QEvent* event);
