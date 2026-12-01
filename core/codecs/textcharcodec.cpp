@@ -13,6 +13,7 @@
 // KF
 #include <KCharsets>
 // Qt
+#include <QStringList>
 #include <QTextCodec>
 
 namespace Okteta {
