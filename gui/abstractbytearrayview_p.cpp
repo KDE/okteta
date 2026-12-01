@@ -38,7 +38,6 @@
 #include <QInputMethod>
 #include <QApplication>
 #include <QToolTip>
-#include <QMimeData>
 #include <QMenu>
 #include <QIcon>
 #include <QScroller>
@@ -733,7 +732,7 @@ QByteArray AbstractByteArrayViewPrivate::selectedBytes() const
     return data;
 }
 
-std::unique_ptr<QMimeData> AbstractByteArrayViewPrivate::selectedBytesAsMimeData() const
+std::unique_ptr<QMimeData> AbstractByteArrayViewPrivate::selectedBytesAsMimeData(AbstractByteArrayView::CodingTypeId codingId) const
 {
     Q_Q(const AbstractByteArrayView);
 
@@ -747,7 +746,7 @@ std::unique_ptr<QMimeData> AbstractByteArrayViewPrivate::selectedBytesAsMimeData
     mimeData->setData(octetStreamFormatName(), bytes);
 
     QString displayedText;
-    if (activeCoding() == AbstractByteArrayView::CharCodingId) {
+    if (codingId == AbstractByteArrayView::CharCodingId) {
         const QChar undefinedChar = q->undefinedChar();
         const QChar substituteChar = q->substituteChar();
 

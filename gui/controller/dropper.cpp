@@ -39,6 +39,7 @@ bool Dropper::handleDragEnterEvent(QDragEnterEvent* dragEnterEvent)
         // TODO: behind state should not be controllable, add cursorData for (re)storingdragEnterEvent
         mBeforeDragCursorPos = tableCursor->index();
         mBeforeDragCursorIsBehind = tableCursor->isBehind();
+        mBeforeDragActiveCoding = mByteArrayView->activeCoding();
         mCursorIsMovedByDrag = false;
 
         eventUsed = true;
@@ -61,7 +62,8 @@ bool Dropper::handleDragMoveEvent(QDragMoveEvent* dragMoveEvent)
         mByteArrayView->pauseCursor();
         // TODO: just for following skip the value edit, remember we are and get back
         mByteArrayView->finishByteEditor();
-        mByteArrayView->placeCursor(dragMoveEvent->pos());
+        const QPoint dragMovePoint = mByteArrayView->viewportToColumns(dragMoveEvent->pos());
+        mByteArrayView->placeCursor(dragMovePoint);
         mByteArrayView->unpauseCursor();
 
         eventUsed = true;
@@ -85,6 +87,7 @@ bool Dropper::handleDragLeaveEvent(QDragLeaveEvent* dragLeaveEvent)
         if (mBeforeDragCursorIsBehind) {
             tableCursor->stepBehind();
         }
+        mByteArrayView->setActiveCoding(mBeforeDragActiveCoding);
         mByteArrayView->unpauseCursor();
     }
 

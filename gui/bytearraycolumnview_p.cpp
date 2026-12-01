@@ -8,6 +8,7 @@
 
 // lib
 #include "oktetagui.hpp"
+#include "abstractbytearraycolumnrenderer_p.hpp"
 #include "bordercolumnrenderer.hpp"
 #include "widgetcolumnstylist.hpp"
 #include "controller/dropper.hpp"
@@ -19,6 +20,7 @@
 #include <QFontDatabase>
 #include <QPainter>
 #include <QScrollBar>
+#include <QPixmap>
 // Std
 #include <algorithm>
 #include <utility>
@@ -521,6 +523,22 @@ Address ByteArrayColumnViewPrivate::indexByPoint(QPoint point) const
     return mTableLayout.indexAtCCoord(coord);
 }
 
+AbstractByteArrayView::CodingTypeId ByteArrayColumnViewPrivate::codingByPoint(QPoint point) const
+{
+    const AbstractByteArrayView::CodingTypeId result =
+        (mCharColumn->isVisible() && (point.x() >= mCharColumn->x())) ?
+        AbstractByteArrayView::CharCodingId : AbstractByteArrayView::ValueCodingId;
+    return result;
+}
+
+QPoint ByteArrayColumnViewPrivate::dragTopLeft(Coord coord, AbstractByteArrayView::CodingTypeId codingId) const
+{
+    AbstractByteArrayColumnRenderer* const columnRenderer = (AbstractByteArrayView::CharCodingId == codingId) ?
+        static_cast<AbstractByteArrayColumnRenderer*>(mCharColumn) :
+        static_cast<AbstractByteArrayColumnRenderer*>(mValueColumn);
+    return columnRenderer->d_func()->byteTopLeft(coord);
+}
+
 void ByteArrayColumnViewPrivate::blinkCursor()
 {
     // skip the cursor drawing?
@@ -811,6 +829,72 @@ void ByteArrayColumnViewPrivate::ensureVisible(const AbstractByteArrayColumnRend
 
     q->horizontalScrollBar()->setValue(visibleXs.startForInclude(byteXs));
     q->verticalScrollBar()->setValue(visibleYs.startForInclude(byteYs));
+}
+
+QPixmap ByteArrayColumnViewPrivate::bytesAsPixmap(const CoordRange& coordRange,
+                                                  AbstractByteArrayView::CodingTypeId codingId, qreal dpr) const
+{
+    Q_Q(const ByteArrayColumnView);
+
+    if (!coordRange.isValid()) {
+        return {};
+    }
+
+    AbstractByteArrayColumnRenderer* const columnRenderer = (AbstractByteArrayView::CharCodingId == codingId) ?
+        static_cast<AbstractByteArrayColumnRenderer*>(mCharColumn) :
+        static_cast<AbstractByteArrayColumnRenderer*>(mValueColumn);
+    // using some internal API for now
+    AbstractByteArrayColumnRendererPrivate* const columnRendererPrivate = columnRenderer->d_func();
+
+    // calculate the height / width / scale
+    const int lines = coordRange.lines();
+    int x;
+    int w;
+    const Okteta::PixelY lineHeight = this->lineHeight();
+    if (lines == 1) {
+        const LinePositionRange positions(coordRange.start().pos(), coordRange.end().pos());
+        const PixelXRange xRange = columnRendererPrivate->columnXsOfLinePositions(LinePositionRange(positions));
+        x = xRange.start();
+        w = xRange.width();
+    } else {
+        x = 0;
+        w = columnRenderer->width();
+    }
+    int h = lines * lineHeight;
+
+    // Create a pixmap this selection and set it, if not null
+    QPixmap pixmap(w * dpr, h * dpr);
+    if (pixmap.isNull()) {
+        return pixmap;
+    }
+    pixmap.setDevicePixelRatio(dpr);
+    pixmap.fill(Qt::transparent);
+
+    QPainter painter;
+    painter.begin(&pixmap);
+    initPainterFromWidget(&painter);
+    Okteta::Line renderLine = coordRange.start().line();
+    if (lines == 1) {
+        painter.translate(-x, 0);
+        const LinePositionRange positions(coordRange.start().pos(), coordRange.end().pos());
+        columnRendererPrivate->renderPlainTextLinePositions(&painter, renderLine, positions);
+    } else {
+        const LinePosition lastPos = mTableLayout.noOfBytesPerLine() - 1;
+        const LinePositionRange firstLinePositions(coordRange.start().pos(), lastPos);
+        columnRendererPrivate->renderPlainTextLinePositions(&painter, renderLine++, firstLinePositions);
+        const LinePositionRange middleLinePositions(0, lastPos);
+        for (int i = 2; i < lines; ++i) {
+            painter.translate(0, lineHeight);
+            columnRendererPrivate->renderPlainTextLinePositions(&painter, renderLine++, middleLinePositions);
+        }
+        painter.translate(0, lineHeight);
+        const LinePositionRange lastLinePositions(0, coordRange.end().pos());
+        columnRendererPrivate->renderPlainTextLinePositions(&painter, renderLine, lastLinePositions);
+    }
+
+    painter.end();
+
+    return pixmap;
 }
 
 }

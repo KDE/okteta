@@ -345,8 +345,10 @@ void MouseNavigator::startDrag()
     mInLMBTripleClick = false;
     mDragStartPossible = false;
 
+    const AbstractByteArrayView::CodingTypeId coding = mView->codingByPoint(mDragStartPoint);
+
     // create data
-    auto dragData = mView->selectedBytesAsMimeData();
+    auto dragData = mView->selectedBytesAsMimeData(coding);
     if (!dragData) {
         return;
     }
@@ -354,6 +356,26 @@ void MouseNavigator::startDrag()
     // QDrag instance owned by Qt, gets deleted internally by deleteLater after exec() call
     auto* const drag = new QDrag(mView->q_func());
     drag->setMimeData(dragData.release());
+
+    // create drag pixmap matching the current visible lines, still using full lines though
+    const ByteArrayTableRanges* const tableRanges = mView->tableRanges();
+    const ByteArrayTableLayout* const tableLayout = mView->tableLayout();;
+
+    const AddressRange selection = tableRanges->selection();
+    CoordRange coordRange = tableLayout->coordRangeOfIndizes(selection);
+    coordRange.restrictToLines(mView->visibleLines(), tableLayout->noOfBytesPerLine());
+    if (coordRange.isValid()) {
+        auto pixmap = mView->bytesAsPixmap(coordRange, coding, qApp->devicePixelRatio());
+        drag->setPixmap(pixmap);
+
+        const LineSize lineSize = coordRange.lines();
+        const bool isSingleLine = (lineSize == 1);
+        const Coord visibleSelectionTopLeftCoord(isSingleLine ? coordRange.start().pos() : 0, coordRange.start().line());
+
+        const QPoint visibleSelectionTopLeft = mView->dragTopLeft(visibleSelectionTopLeftCoord, coding);
+        const QPoint hotspot = (mDragStartPoint - visibleSelectionTopLeft);
+        drag->setHotSpot(hotspot);
+    }
 
     Qt::DropActions request = (mView->isEffectiveReadOnly() || mView->isOverwriteMode()) ? Qt::CopyAction : Qt::CopyAction | Qt::MoveAction;
     Qt::DropAction dropAction = drag->exec(request);

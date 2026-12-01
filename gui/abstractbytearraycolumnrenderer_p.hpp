@@ -46,6 +46,7 @@ public:
     void prepareRendering(PixelXRange Xs);
 
 public:
+    void renderPlainTextLinePositions(QPainter* painter, Line lineIndex, LinePositionRange linePositions);
     /** paints a cursor based on the type of the byte.
      * @param painter The QPainter
      * @param byteIndex Index of the byte to paint the cursor for. If -1 a space is used as char.
@@ -135,9 +136,14 @@ public: // functional logic
     /** */
     [[nodiscard]]
     PixelXRange columnXsOfLinePositionsInclSpaces(LinePositionRange linePositions) const;
+    /** */
+    [[nodiscard]]
+    PixelXRange columnXsOfLinePositions(LinePositionRange linePositions) const;
 
     [[nodiscard]]
     QRect byteRect(Coord coord) const;
+    [[nodiscard]]
+    QPoint byteTopLeft(Coord coord) const;
 
 public: // value access
     [[nodiscard]]

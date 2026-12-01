@@ -78,6 +78,9 @@ public:
      */
     [[nodiscard]]
     bool includesLine(Line line) const;
+
+    /** restricts the range to Limit. If one of both ranges is invalid the behaviour is undefined */
+    void restrictToLines(LineRange limit, LinePositionSize lineWidth);
 };
 
 inline CoordRange::CoordRange(Coord start, Coord end) : Range<Coord>(start, end) {}
@@ -91,6 +94,17 @@ inline bool CoordRange::operator==(const CoordRange& other) const { return Range
 inline Size CoordRange::width(LinePositionSize lineWidth)   const { return lineWidth * (lines() - 1) + end().pos() - start().pos() + 1; }
 inline LineSize CoordRange::lines()                         const { return end().line() - start().line() + 1; }
 inline bool CoordRange::includesLine(Line line)             const { return (start().line() <= line && line <= end().line()); }
+
+// TODO: should start & end line positions also be restricted to lineWidth?
+inline void CoordRange::restrictToLines(LineRange limit, LinePositionSize lineWidth)
+{
+    if (start().line() < limit.start()) {
+        Start.set(0, limit.start());
+    }
+    if (end().line() > limit.end()) {
+        End.set(lineWidth - 1, limit.end());
+    }
+}
 
 }
 

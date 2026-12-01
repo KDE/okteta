@@ -33,6 +33,7 @@
 #include <Okteta/CharCodec>
 // Qt
 #include <QClipboard>
+#include <QMimeData>
 // Std
 #include <memory>
 
@@ -124,6 +125,8 @@ public: // value access
     QByteArray selectedBytes() const;
     [[nodiscard]]
     std::unique_ptr<QMimeData> selectedBytesAsMimeData() const;
+    [[nodiscard]]
+    std::unique_ptr<QMimeData> selectedBytesAsMimeData(AbstractByteArrayView::CodingTypeId codingId) const;
 
     [[nodiscard]]
     AddressRange marking() const;
@@ -224,7 +227,14 @@ public: // API to be implemented
     virtual QRect cursorRect() const = 0;
     [[nodiscard]]
     virtual Address indexByPoint(QPoint point) const = 0;
+    [[nodiscard]]
+    virtual AbstractByteArrayView::CodingTypeId codingByPoint(QPoint point) const = 0;
+    /// Returns in viewport coordinates
+    [[nodiscard]]
+    virtual QPoint dragTopLeft(Coord coord, AbstractByteArrayView::CodingTypeId codingId) const = 0;
     virtual void blinkCursor() = 0;
+    [[nodiscard]]
+    virtual QPixmap bytesAsPixmap(const CoordRange& coordRange, AbstractByteArrayView::CodingTypeId codingId, qreal dpr) const = 0;
 
 public: // ColumnsViewScrollAreaEngine API
     void setNoOfLines(int newNoOfLines) override;
@@ -471,6 +481,11 @@ inline void AbstractByteArrayViewPrivate::finishByteEditor()
 inline const QFont& AbstractByteArrayViewPrivate::renderingFont() const
 {
     return m_fontScalingZoomState.font();
+}
+
+inline std::unique_ptr<QMimeData> AbstractByteArrayViewPrivate::selectedBytesAsMimeData() const
+{
+    return selectedBytesAsMimeData(activeCoding());
 }
 
 inline void AbstractByteArrayViewPrivate::setTabChangesFocus(bool tabChangesFocus)

@@ -40,6 +40,8 @@ class ByteArrayRowColumnRendererPrivate;
  */
 class OKTETAGUI_EXPORT ByteArrayRowColumnRenderer : public AbstractColumnRenderer
 {
+    friend class ByteArrayRowViewPrivate;
+
 public:
     enum FrameStyle
     {

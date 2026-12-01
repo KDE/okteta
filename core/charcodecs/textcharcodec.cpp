@@ -10,6 +10,7 @@
 #include <character.hpp>
 #include <logging.hpp>
 // Qt
+#include <QStringList>
 #include <QTextCodec>
 
 namespace Okteta {

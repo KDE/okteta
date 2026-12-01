@@ -450,6 +450,13 @@ PixelXRange ByteArrayRowColumnRendererPrivate::columnXsOfLinePositionsInclSpaces
     return {x, rightX};
 }
 
+PixelXRange ByteArrayRowColumnRendererPrivate::columnXsOfLinePositions(LinePositionRange linePositions) const
+{
+    const PixelX x = columnXOfLinePosition(linePositions.start());
+    const PixelX rightX = columnRightXOfLinePosition(linePositions.end());
+    return PixelXRange(x, rightX);
+}
+
 QRect ByteArrayRowColumnRendererPrivate::byteRect(Coord coord) const
 {
     Q_Q(const ByteArrayRowColumnRenderer);
@@ -486,6 +493,21 @@ QRect ByteArrayRowColumnRendererPrivate::byteRect(Coord coord, AbstractByteArray
     const QSize size(w, h);
 
     const QRect result(point, size);
+    return result;
+}
+
+QPoint ByteArrayRowColumnRendererPrivate::byteTopLeft(Coord coord) const
+{
+    Q_Q(const ByteArrayRowColumnRenderer);
+
+    if (!coord.isValid()) {
+        return {};
+    }
+
+    const int x = xOfLinePosition(coord.pos());
+    const int y = q->lineHeight() * coord.line();
+    const QPoint result(x, y);
+
     return result;
 }
 
@@ -633,6 +655,70 @@ void ByteArrayRowColumnRendererPrivate::renderLinePositions(QPainter* painter)
 
         byteIndizes.setStartNextBehind(byteIndizesPart);
         linePositions.setStartNextBehind(positionsPart);
+    }
+}
+
+// keep in sync with renderLinePositions() % renderPlain()
+void ByteArrayRowColumnRendererPrivate::renderPlainTextLinePositions(QPainter* painter,
+                                                                     Line lineIndex, LinePositionRange linePositions,
+                                                                     AbstractByteArrayView::CodingTypeId codingId)
+{
+    // no bytes to paint?
+    if (!mLayout->hasContent(lineIndex)) {
+        return;
+    }
+
+    // Go through the lines TODO: handle first and last line more efficiently
+    // check for leading and trailing spaces
+    const LinePositionRange existingLinePositions = mLayout->linePositions(lineIndex);
+
+    linePositions.restrictTo(existingLinePositions);
+    if (!linePositions.isValid()) {
+        return;
+    }
+
+    // check for leading and trailing spaces
+    Address byteIndex = mLayout->indexAtCoord(Coord(linePositions.start(), lineIndex));
+
+    const QPalette& palette = mStylist->palette();
+    KColorScheme colorScheme(palette.currentColorGroup(), KColorScheme::View);
+
+    // paint all the bytes affected
+    for (LinePosition linePosition = linePositions.start(); linePosition <= linePositions.end(); ++linePosition, ++byteIndex) {
+        const PixelX x = columnXOfLinePosition(linePosition);
+
+        // draw the byte
+        painter->translate(x, 0);
+
+        const Byte byte = mByteArrayModel->byte(byteIndex);
+        const Character byteChar = mCharCodec->decode(byte);
+
+        const KColorScheme::ForegroundRole foregroundRole =
+            mByteTypeColored ? foregroundRoleForChar(byteChar) : KColorScheme::NormalText;
+        const QBrush brush = colorScheme.foreground(foregroundRole);
+        const QColor& charColor = brush.color();// palette.text().color();//colorForChar(byteChar)
+        PixelY charBaseLine = mDigitBaseLine;
+
+        if (mVisibleCodings & AbstractByteArrayView::ValueCodingId) {
+            if (codingId == AbstractByteArrayView::ValueCodingId) {
+                mValueCodec->encode(&mDecodedByteText, 0, byte);
+                renderCode(painter, mDecodedByteText, charColor);
+            }
+
+            charBaseLine += mDigitHeight;
+        }
+
+        if ((mVisibleCodings & AbstractByteArrayView::CharCodingId) && (codingId == AbstractByteArrayView::CharCodingId)) {
+            // turn into a drawable String
+            const QString text(byteChar.isUndefined() ?                       Character(mUndefinedChar) :
+                               !(mShowingNonprinting || byteChar.isPrint()) ? Character(mSubstituteChar) :
+                                                                              byteChar);
+
+            painter->setPen(charColor);
+            painter->drawText(0, charBaseLine, text);
+        }
+
+        painter->translate(-x, 0);
     }
 }
 
