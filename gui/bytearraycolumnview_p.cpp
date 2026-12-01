@@ -550,6 +550,14 @@ Address ByteArrayColumnViewPrivate::indexByPoint(QPoint point) const
     return mTableLayout->indexAtCCoord(coord);
 }
 
+AbstractByteArrayView::CodingTypeId ByteArrayColumnViewPrivate::codingByPoint(QPoint point) const
+{
+    const AbstractByteArrayView::CodingTypeId result =
+        (mCharColumn->isVisible() && (point.x() >= mCharColumn->x())) ?
+        AbstractByteArrayView::CharCodingId : AbstractByteArrayView::ValueCodingId;
+    return result;
+}
+
 void ByteArrayColumnViewPrivate::blinkCursor()
 {
     // skip the cursor drawing?

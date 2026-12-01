@@ -789,7 +789,7 @@ QByteArray AbstractByteArrayViewPrivate::selectedData() const
     return data;
 }
 
-QMimeData* AbstractByteArrayViewPrivate::selectionAsMimeData() const
+QMimeData* AbstractByteArrayViewPrivate::selectionAsMimeData(AbstractByteArrayView::CodingTypeId codingId) const
 {
     Q_Q(const AbstractByteArrayView);
 
@@ -803,7 +803,7 @@ QMimeData* AbstractByteArrayViewPrivate::selectionAsMimeData() const
     mimeData->setData(octetStreamFormatName(), bytes);
 
     QString displayedText;
-    if (activeCoding() == AbstractByteArrayView::CharCodingId) {
+    if (codingId == AbstractByteArrayView::CharCodingId) {
         const QChar undefinedChar = q->undefinedChar();
         const QChar substituteChar = q->substituteChar();
 

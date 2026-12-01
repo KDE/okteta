@@ -10,6 +10,7 @@
 
 // lib
 #include <abstractbytearrayview.hpp>
+#include <abstractbytearrayview_p.hpp>
 #include <bytearraytableranges.hpp>
 #include <bytearraytablecursor.hpp>
 #include <bytearraytablelayout.hpp>
@@ -340,8 +341,11 @@ void MouseNavigator::startDrag()
     mInLMBTripleClick = false;
     mDragStartPossible = false;
 
+    AbstractByteArrayViewPrivate* const mViewPrivate = mView->d_func();
+    const AbstractByteArrayView::CodingTypeId coding = mViewPrivate->codingByPoint(mDragStartPoint);
+
     // create data
-    QMimeData* dragData = mView->selectionAsMimeData();
+    QMimeData* dragData = mViewPrivate->selectionAsMimeData(coding);
     if (!dragData) {
         return;
     }

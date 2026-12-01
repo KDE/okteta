@@ -58,6 +58,7 @@ public: // AbstractByteArrayViewPrivate API
     void placeCursor(QPoint point) override;
     QRect cursorRect() const override;
     Address indexByPoint(QPoint point) const override;
+    AbstractByteArrayView::CodingTypeId codingByPoint(QPoint point) const override;
     void blinkCursor() override;
 
 public:

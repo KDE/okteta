@@ -82,6 +82,7 @@ public: // value access
     AddressRange selection() const;
     QByteArray selectedData() const;
     QMimeData* selectionAsMimeData() const;
+    QMimeData* selectionAsMimeData(AbstractByteArrayView::CodingTypeId codingId) const;
 
     AddressRange marking() const;
 
@@ -163,6 +164,7 @@ public: // API to be implemented
     virtual void placeCursor(QPoint point) = 0;
     virtual QRect cursorRect() const = 0;
     virtual Address indexByPoint(QPoint point) const = 0;
+    virtual AbstractByteArrayView::CodingTypeId codingByPoint(QPoint point) const = 0;
     virtual void blinkCursor() = 0;
 
 public: // events
@@ -395,6 +397,11 @@ inline void AbstractByteArrayViewPrivate::finishByteEditor()
 inline const QFont& AbstractByteArrayViewPrivate::renderingFont() const
 {
     return m_fontScalingZoomState.font();
+}
+
+inline QMimeData* AbstractByteArrayViewPrivate::selectionAsMimeData() const
+{
+    return selectionAsMimeData(activeCoding());
 }
 
 inline void AbstractByteArrayViewPrivate::setTabChangesFocus(bool tabChangesFocus)

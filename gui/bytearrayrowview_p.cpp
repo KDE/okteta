@@ -519,6 +519,18 @@ Address ByteArrayRowViewPrivate::indexByPoint(QPoint point) const
     return mTableLayout->indexAtCCoord(coord);
 }
 
+AbstractByteArrayView::CodingTypeId ByteArrayRowViewPrivate::codingByPoint(QPoint point) const
+{
+    Q_Q(const ByteArrayRowView);
+
+    const int lineIndex = q->lineAt(point.y());
+    const PixelY lineY = lineIndex * q->lineHeight();
+    const PixelY y = point.y() - lineY;
+
+    const AbstractByteArrayView::CodingTypeId result = mByteArrayColumn->codingIdofY(y);
+    return result;
+}
+
 void ByteArrayRowViewPrivate::blinkCursor()
 {
     // skip the cursor drawing?
