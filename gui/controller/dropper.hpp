@@ -9,6 +9,8 @@
 #ifndef OKTETA_DROPPER_HPP
 #define OKTETA_DROPPER_HPP
 
+// lib
+#include <abstractbytearrayview.hpp>
 // Okteta core
 #include <Okteta/Address>
 
@@ -47,6 +49,7 @@ private:
     AbstractByteArrayView* mByteArrayView;
 
     Address mBeforeDragCursorPos;
+    AbstractByteArrayView::CodingTypeId mBeforeDragActiveCoding = AbstractByteArrayView::NoCodingId;
     bool mBeforeDragCursorIsBehind : 1;
     bool mCursorIsMovedByDrag : 1;
 
