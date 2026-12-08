@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kdesdk-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-12 02:35+0000\n"
-"PO-Revision-Date: 2026-11-18 18:15+0300\n"
+"PO-Revision-Date: 2026-12-07 17:27+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -28,37 +28,37 @@ msgstr ""
 #, kde-format
 msgctxt "@tooltip the document is modified"
 msgid "Modified."
-msgstr "Değiştirildi."
+msgstr "Değişiklik yapılmış."
 
 #: controllers/document/modified/modifiedbarcontroller.cpp:75
 #, kde-format
 msgctxt "@tooltip the document is not modified"
 msgid "Not modified."
-msgstr "Değiştirilmedi."
+msgstr "Değişiklik yapılmamış."
 
 #: controllers/document/readonly/readonlybarcontroller.cpp:21
 #, kde-format
 msgctxt "@option:check the document is read-write"
 msgid "Read-write"
-msgstr "Oku–Yaz"
+msgstr "Okulur ve yazılır"
 
 #: controllers/document/readonly/readonlybarcontroller.cpp:22
 #, kde-format
 msgctxt "@option:check the document is read-only"
 msgid "Read-only"
-msgstr "Saltokunur"
+msgstr "Salt okunur"
 
 #: controllers/document/readonly/readonlycontroller.cpp:23
 #, kde-format
 msgctxt "@option:check set the document to read-only"
 msgid "Set Read-only"
-msgstr "Saltokunur Olarak Ayarla"
+msgstr "Salt okunur olarak ayarla"
 
 #: controllers/document/readonly/readonlycontroller.cpp:25
 #, kde-format
 msgctxt "@option:check set the document to read-write"
 msgid "Set Read-write"
-msgstr "Okunur/Yazılır Olarak Ayarla"
+msgstr "Okunur/yazılır olarak ayarla"
 
 #: controllers/document/terminal/terminaltool.cpp:29
 #: controllers/document/terminal/terminaltoolviewfactory.cpp:22
