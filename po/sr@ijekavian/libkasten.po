@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkasten\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2019-06-09 02:52+0200\n"
+"POT-Creation-Date: 2026-08-12 02:35+0000\n"
 "PO-Revision-Date: 2010-07-01 20:54+0200\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -22,81 +22,82 @@ msgstr ""
 "X-Environment: kde\n"
 "X-Generator: Lokalize 1.0\n"
 
-#: controllers/document/modified/modifiedbarcontroller.cpp:99
+#: controllers/document/modified/modifiedbarcontroller.cpp:74
 #, kde-format
 msgctxt "@tooltip the document is modified"
 msgid "Modified."
 msgstr "Измијењено."
 
-#: controllers/document/modified/modifiedbarcontroller.cpp:100
+#: controllers/document/modified/modifiedbarcontroller.cpp:75
 #, kde-format
 msgctxt "@tooltip the document is not modified"
 msgid "Not modified."
 msgstr "Није мијењано."
 
-#: controllers/document/readonly/readonlybarcontroller.cpp:37
+#: controllers/document/readonly/readonlybarcontroller.cpp:21
 #, kde-format
 msgctxt "@option:check the document is read-write"
 msgid "Read-write"
 msgstr "Читање-писање"
 
-#: controllers/document/readonly/readonlybarcontroller.cpp:38
+#: controllers/document/readonly/readonlybarcontroller.cpp:22
 #, kde-format
 msgctxt "@option:check the document is read-only"
 msgid "Read-only"
 msgstr "Само‑за‑читање"
 
-#: controllers/document/readonly/readonlycontroller.cpp:39
+#: controllers/document/readonly/readonlycontroller.cpp:23
 #, kde-format
 msgctxt "@option:check set the document to read-only"
 msgid "Set Read-only"
 msgstr "Само‑за‑читање"
 
-#: controllers/document/readonly/readonlycontroller.cpp:41
+#: controllers/document/readonly/readonlycontroller.cpp:25
 #, kde-format
 msgctxt "@option:check set the document to read-write"
 msgid "Set Read-write"
 msgstr "Читање-писање"
 
-#: controllers/document/terminal/terminaltool.cpp:46
-#: controllers/document/terminal/terminaltoolviewfactory.cpp:38
+#: controllers/document/terminal/terminaltool.cpp:29
+#: controllers/document/terminal/terminaltoolviewfactory.cpp:22
 #, kde-format
 msgctxt "@title:window"
 msgid "Terminal"
 msgstr "Терминал"
 
-#: controllers/document/versionview/versiontablemodel.cpp:122
+#: controllers/document/versionview/versiontablemodel.cpp:106
 #, kde-format
 msgctxt "@title:column Id of the version"
 msgid "Id"
 msgstr "ИД"
 
-#: controllers/document/versionview/versiontablemodel.cpp:123
+#: controllers/document/versionview/versiontablemodel.cpp:107
 #, kde-format
 msgctxt "@title:column description of the change"
 msgid "Changes"
 msgstr "измјене"
 
-#: controllers/document/versionview/versiontablemodel.cpp:128
+#: controllers/document/versionview/versiontablemodel.cpp:112
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Id of the version"
 msgstr "ИД верзије"
 
-#: controllers/document/versionview/versiontablemodel.cpp:129
+#: controllers/document/versionview/versiontablemodel.cpp:113
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Description of what changed"
 msgstr "Опис измијењеног"
 
-#: controllers/document/versionview/versionviewtool.cpp:40
-#: controllers/document/versionview/versionviewtoolviewfactory.cpp:38
+#: controllers/document/versionview/versionviewtool.cpp:24
+#: controllers/document/versionview/versionviewtoolviewfactory.cpp:22
 #, kde-format
 msgctxt "@title:window"
 msgid "Versions"
 msgstr "Верзије"
 
-#: controllers/documentsystem/close/closecontroller.cpp:54
+#: controllers/documentsystem/close/closecontroller.cpp:38
+#: controllers/shellwindow/viewareacontextmenu/viewareacontextmenucontroller.cpp:54
 #, fuzzy, kde-format
 #| msgctxt "@title:menu"
 #| msgid "Close All"
@@ -104,7 +105,8 @@ msgctxt "@action:inmenu"
 msgid "Close All"
 msgstr "Затвори све"
 
-#: controllers/documentsystem/close/closecontroller.cpp:61
+#: controllers/documentsystem/close/closecontroller.cpp:45
+#: controllers/shellwindow/viewareacontextmenu/viewareacontextmenucontroller.cpp:61
 #, fuzzy, kde-format
 #| msgctxt "@title:menu"
 #| msgid "Close All Other"
@@ -112,7 +114,7 @@ msgctxt "@action:inmenu"
 msgid "Close All Other"
 msgstr "Затвори све друге"
 
-#: controllers/documentsystem/creator/creatorcontroller.cpp:59
+#: controllers/documentsystem/creator/creatorcontroller.cpp:33
 #, kde-format
 msgctxt "@title:menu create new byte arrays from different sources"
 msgid "New"
@@ -120,7 +122,7 @@ msgstr "Нови"
 
 # >! Wrong context marker.
 # >> @item:inmenu +
-#: controllers/documentsystem/creator/creatorcontroller.cpp:68
+#: controllers/documentsystem/creator/creatorcontroller.cpp:41
 #, fuzzy, kde-format
 #| msgctxt "@title:menu create a new empty document"
 #| msgid "Empty"
@@ -130,7 +132,7 @@ msgstr "празан"
 
 # >! Wrong context marker.
 # >> @item:inmenu +
-#: controllers/documentsystem/creator/creatorcontroller.cpp:79
+#: controllers/documentsystem/creator/creatorcontroller.cpp:52
 #, fuzzy, kde-format
 #| msgctxt "@title:menu create a new document from data in the clipboard"
 #| msgid "From Clipboard"
@@ -139,77 +141,85 @@ msgid "From Clipboard"
 msgstr "из клипборда"
 
 #. i18nc("@title:column Id of the version",         "Id") :
-#: controllers/documentsystem/documentsbrowser/documentlistmodel.cpp:128
+#: controllers/documentsystem/documentsbrowser/documentlistmodel.cpp:112
 #, kde-format
 msgctxt "@title:column description of the change"
 msgid "Title"
 msgstr "наслов"
 
 #. i18nc("@info:tooltip","Id of the version") :
-#: controllers/documentsystem/documentsbrowser/documentlistmodel.cpp:134
+#: controllers/documentsystem/documentsbrowser/documentlistmodel.cpp:118
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Title of the document"
 msgstr "Наслов документа"
 
-#: controllers/documentsystem/documentsbrowser/documentstool.cpp:48
-#: controllers/documentsystem/documentsbrowser/documentstoolviewfactory.cpp:38
+#: controllers/documentsystem/documentsbrowser/documentstool.cpp:33
+#: controllers/documentsystem/documentsbrowser/documentstoolviewfactory.cpp:22
 #, kde-format
 msgctxt "@title:window"
 msgid "Documents"
 msgstr "Документи"
 
-#: controllers/documentsystem/filesystembrowser/filesystembrowsertool.cpp:47
-#: controllers/documentsystem/filesystembrowser/filesystembrowsertoolviewfactory.cpp:38
+#: controllers/documentsystem/documentsbrowser/documentsview.cpp:50
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "Documents"
+msgctxt "@info"
+msgid "No documents"
+msgstr "Документи"
+
+#: controllers/documentsystem/filesystembrowser/filesystembrowsertool.cpp:29
+#: controllers/documentsystem/filesystembrowser/filesystembrowsertoolviewfactory.cpp:22
 #, kde-format
 msgctxt "@title:window"
 msgid "Filesystem"
 msgstr "Фајл систем"
 
-#: controllers/documentsystem/filesystembrowser/filesystembrowserview.cpp:93
+#: controllers/documentsystem/filesystembrowser/filesystembrowserview.cpp:83
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Folder of Current Document"
 msgstr "Фасцикла текућег документа"
 
-#: controllers/io/copyas/copyascontroller.cpp:60
+#: controllers/io/copyas/copyascontroller.cpp:43
 #, kde-format
 msgctxt "@title:menu"
 msgid "Copy As"
 msgstr "Копирање као"
 
-#: controllers/io/copyas/copyascontroller.cpp:107
+#: controllers/io/copyas/copyascontroller.cpp:94
 #, kde-format
 msgctxt "@item There are no encoders."
 msgid "Not available."
 msgstr "Нема ниједног."
 
-#: controllers/io/copyas/copyasdialog.cpp:53
+#: controllers/io/copyas/copyasdialog.cpp:38
 #, kde-format
 msgctxt "@title:window"
 msgid "Copy As"
 msgstr "Копирај као"
 
-#: controllers/io/copyas/copyasdialog.cpp:75
-#: controllers/io/export/exportdialog.cpp:75
+#: controllers/io/copyas/copyasdialog.cpp:60
+#: controllers/io/export/exportdialog.cpp:60
 #, kde-format
 msgctxt "@title:group"
 msgid "Preview"
 msgstr "Преглед"
 
-#: controllers/io/copyas/copyasdialog.cpp:86
+#: controllers/io/copyas/copyasdialog.cpp:71
 #, kde-format
 msgctxt "@action:button"
 msgid "&Copy to clipboard"
 msgstr "&Копирај у клипборд"
 
-#: controllers/io/copyas/copyasdialog.cpp:88
+#: controllers/io/copyas/copyasdialog.cpp:73
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy the selected data to the clipboard."
 msgstr "Копирај изабране податке у клипборд"
 
-#: controllers/io/copyas/copyasdialog.cpp:90
+#: controllers/io/copyas/copyasdialog.cpp:75
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -220,38 +230,40 @@ msgstr ""
 "Притиском на дугме <interface>Копирај у клипборд</interface>, изабрани "
 "подаци биће копирани у клипборд с поставкама које сте унијели изнад."
 
-#: controllers/io/export/exportcontroller.cpp:56
+#: controllers/io/export/exportcontroller.cpp:39
 #, kde-format
 msgctxt "@title:menu"
 msgid "Export"
 msgstr "Извоз"
 
-#: controllers/io/export/exportcontroller.cpp:103
+#: controllers/io/export/exportcontroller.cpp:90
 #, kde-format
 msgctxt "@item There are no exporters."
 msgid "Not available."
 msgstr "Нема ниједног."
 
-#: controllers/io/export/exportdialog.cpp:53
-#: core/system/modelcodecmanager_p.cpp:115
+#: controllers/io/export/exportdialog.cpp:38
+#: core/system/modelcodecmanager_p.cpp:124
 #, kde-format
 msgctxt "@title:window"
 msgid "Export"
 msgstr "Извоз"
 
-#: controllers/io/export/exportdialog.cpp:86
-#, kde-format
+#: controllers/io/export/exportdialog.cpp:71
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "&Export to File..."
 msgctxt "@action:button"
-msgid "&Export to File..."
+msgid "&Export to File…"
 msgstr "&Извези у фајл..."
 
-#: controllers/io/export/exportdialog.cpp:88
+#: controllers/io/export/exportdialog.cpp:73
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Export the selected data to a file."
 msgstr "Извези изабране податке у фајл"
 
-#: controllers/io/export/exportdialog.cpp:90
+#: controllers/io/export/exportdialog.cpp:75
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -261,37 +273,37 @@ msgstr ""
 "Притиском на дугме <interface>Извези у фајл...</interface>, изабрани подаци "
 "биће копирани у фајл с поставкама које сте унијели изнад."
 
-#: controllers/io/insert/insertcontroller.cpp:59
+#: controllers/io/insert/insertcontroller.cpp:39
 #, kde-format
 msgctxt "@title:menu"
 msgid "Insert"
 msgstr "Уметање"
 
-#: controllers/io/insert/insertcontroller.cpp:109
+#: controllers/io/insert/insertcontroller.cpp:93
 #, kde-format
 msgctxt "@item There are no generators."
 msgid "Not available."
 msgstr "Нема ниједног."
 
-#: controllers/io/insert/insertdialog.cpp:48
+#: controllers/io/insert/insertdialog.cpp:32
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert"
 msgstr "Уметање"
 
-#: controllers/io/insert/insertdialog.cpp:58
+#: controllers/io/insert/insertdialog.cpp:42
 #, kde-format
 msgctxt "@action:button"
 msgid "&Insert"
 msgstr "&Уметни"
 
-#: controllers/io/insert/insertdialog.cpp:60
+#: controllers/io/insert/insertdialog.cpp:44
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Insert the generated data into the document."
 msgstr "Уметните генерисане податке у документ."
 
-#: controllers/io/insert/insertdialog.cpp:62
+#: controllers/io/insert/insertdialog.cpp:46
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -304,7 +316,8 @@ msgstr ""
 "курсора."
 
 # >! Wrong context marker.
-#: controllers/io/synchronize/synchronizecontroller.cpp:48
+#: controllers/io/synchronize/synchronizecontroller.cpp:32
+#: controllers/shellwindow/viewareacontextmenu/viewareacontextmenucontroller.cpp:36
 #, fuzzy, kde-format
 #| msgctxt "@title:menu"
 #| msgid "Reloa&d"
@@ -312,7 +325,7 @@ msgctxt "@action:inmenu"
 msgid "Reloa&d"
 msgstr "&Учитај поново"
 
-#: controllers/shellwindow/viewareasplit/viewareasplitcontroller.cpp:56
+#: controllers/shellwindow/viewareasplit/viewareasplitcontroller.cpp:40
 #, fuzzy, kde-format
 #| msgctxt "@title:menu"
 #| msgid "Split Vertically"
@@ -320,7 +333,7 @@ msgctxt "@action:inmenu"
 msgid "Split Vertically"
 msgstr "Подијели усправно"
 
-#: controllers/shellwindow/viewareasplit/viewareasplitcontroller.cpp:64
+#: controllers/shellwindow/viewareasplit/viewareasplitcontroller.cpp:48
 #, fuzzy, kde-format
 #| msgctxt "@title:menu"
 #| msgid "Split Horizontal"
@@ -328,7 +341,7 @@ msgctxt "@action:inmenu"
 msgid "Split Horizontal"
 msgstr "Подијели водоравно"
 
-#: controllers/shellwindow/viewareasplit/viewareasplitcontroller.cpp:72
+#: controllers/shellwindow/viewareasplit/viewareasplitcontroller.cpp:56
 #, fuzzy, kde-format
 #| msgctxt "@title:menu"
 #| msgid "Close View Area"
@@ -336,111 +349,111 @@ msgctxt "@action:inmenu"
 msgid "Close View Area"
 msgstr "Затвори област приказа"
 
-#: controllers/shellwindow/viewlistmenu/viewlistmenucontroller.cpp:93
+#: controllers/shellwindow/viewlistmenu/viewlistmenucontroller.cpp:76
 #, kde-format
 msgctxt "@item There are no windows."
 msgid "None."
 msgstr "Ниједан."
 
-#: controllers/view/version/versioncontroller.cpp:46
+#: controllers/view/version/versioncontroller.cpp:30
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Undo"
 msgstr "Опозови"
 
-#: controllers/view/version/versioncontroller.cpp:57
+#: controllers/view/version/versioncontroller.cpp:42
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Redo"
 msgstr "Понови"
 
-#: controllers/view/version/versioncontroller.cpp:144
+#: controllers/view/version/versioncontroller.cpp:132
 #, kde-format
 msgctxt "@action Undo: [change]"
 msgid "Undo: %1"
 msgstr "Опозови: %1|/|Опозови: $[ном %1]"
 
-#: controllers/view/version/versioncontroller.cpp:164
+#: controllers/view/version/versioncontroller.cpp:152
 #, kde-format
 msgctxt "@action Redo: [change]"
 msgid "Redo: %1"
 msgstr "Понови: %1|/|Понови: $[ном %1]"
 
-#: controllers/view/zoom/zoomcontroller.cpp:50
+#: controllers/view/zoom/zoomcontroller.cpp:43
 #, kde-format
 msgid "Zoom"
 msgstr "Увеличај"
 
-#: controllers/view/zoom/zoomcontroller.cpp:59
+#: controllers/view/zoom/zoomcontroller.cpp:52
 #, kde-format
 msgctxt "zoom-factor (percentage)"
 msgid "%1%"
 msgstr "%1%"
 
-#: controllers/view/zoom/zoomcontroller.cpp:72
+#: controllers/view/zoom/zoomcontroller.cpp:65
 #, kde-format
 msgid "&Fit to Width"
 msgstr "Уклопи у &ширину"
 
-#: controllers/view/zoom/zoomcontroller.cpp:74
+#: controllers/view/zoom/zoomcontroller.cpp:67
 #, kde-format
 msgid "&Fit to Height"
 msgstr "Уклопи у &висину"
 
-#: controllers/view/zoom/zoomcontroller.cpp:76
+#: controllers/view/zoom/zoomcontroller.cpp:69
 #, kde-format
 msgid "&Fit to Size"
 msgstr "&Уклопи у величину"
 
-#: controllers/view/zoom/zoomslider.cpp:121
+#: controllers/view/zoom/zoomslider.cpp:145
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Zoom: %1%"
 msgstr "Увеличај: %1%"
 
-#: core/system/documentsyncmanager_p.cpp:128
+#: core/system/documentsyncmanager_p.cpp:111
 #, kde-format
 msgctxt "@title:window"
 msgid "Save As"
 msgstr "Уписивање као"
 
-#: core/system/documentsyncmanager_p.cpp:216
+#: core/system/documentsyncmanager_p.cpp:211
 #, kde-format
 msgctxt "@title:window"
 msgid "Close"
 msgstr "Затварање"
 
-#: core/system/documentsyncmanager_p.cpp:251
+#: core/system/documentsyncmanager_p.cpp:246
 #, kde-format
 msgctxt "@title:window"
 msgid "Reload"
 msgstr "Поновно учитавање"
 
-#: core/system/modelcodecmanager_p.cpp:124
+#: core/system/modelcodecmanager_p.cpp:134
 #, kde-format
 msgctxt "@action:button"
 msgid "&Export"
 msgstr "&Извези"
 
-#: gui/system/createdialog.cpp:49
+#: gui/system/createdialog.cpp:33
 #, kde-format
 msgctxt "@title:window"
 msgid "Create"
 msgstr "Стварање"
 
-#: gui/system/createdialog.cpp:60
+#: gui/system/createdialog.cpp:44
 #, kde-format
 msgctxt "@action:button create the new document"
 msgid "&Create"
 msgstr "&Направи"
 
-#: gui/system/createdialog.cpp:62
+#: gui/system/createdialog.cpp:46
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new document with the generated data."
 msgstr "Направите нови документ са генерисаним подацима."
 
-#: gui/system/createdialog.cpp:64
+#: gui/system/createdialog.cpp:48
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -450,13 +463,13 @@ msgstr ""
 "Притиском на дугме <interface>Направи</interface> биће генерисани подаци "
 "према поставкама које сте унијели изнад и уметнути у нови документ."
 
-#: gui/system/dialoghandler.cpp:47
+#: gui/system/dialoghandler.cpp:34
 #, kde-kuit-format
 msgctxt "@info"
 msgid "There is already a file at<nl/><filename>%1</filename>.<nl/>Overwrite?"
 msgstr "Већ постоји фајл по имену<nl/><filename>%1</filename>.<nl/>Пребрисати?"
 
-#: gui/system/dialoghandler.cpp:61
+#: gui/system/dialoghandler.cpp:55
 #, kde-kuit-format
 msgctxt "@info \"%title\" has been modified."
 msgid ""
@@ -467,7 +480,7 @@ msgstr ""
 "изгубљене ако поново учитате документ.</para><para>Желите ли да одбаците "
 "измене?</para>"
 
-#: gui/system/dialoghandler.cpp:74
+#: gui/system/dialoghandler.cpp:72
 #, kde-kuit-format
 msgctxt "@info \"%title\" has been modified."
 msgid ""
@@ -477,7 +490,7 @@ msgstr ""
 "<filename>%1</filename> је измијењен.<nl/>Желите ли да сачувате или одбаците "
 "измјене?"
 
-#: gui/system/dialoghandler.cpp:88
+#: gui/system/dialoghandler.cpp:92
 #, kde-kuit-format
 msgctxt "@info \"%title\" has been modified."
 msgid ""

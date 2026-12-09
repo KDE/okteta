@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: liboktetagui\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2019-05-20 02:53+0200\n"
+"POT-Creation-Date: 2026-04-22 02:09+0000\n"
 "PO-Revision-Date: 2011-05-20 03:14+0200\n"
 "Last-Translator: Dalibor Djuric <daliborddjuric@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -19,50 +19,54 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde\n"
 
-#: controller/clipboardcontroller.cpp:69
+#: controller/clipboardcontroller.cpp:76
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Copy"
 msgstr ""
 
-#: controller/clipboardcontroller.cpp:79
+#: controller/clipboardcontroller.cpp:86
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Cu&t"
 msgstr ""
 
-#: controller/clipboardcontroller.cpp:85
+#: controller/clipboardcontroller.cpp:93
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Paste"
 msgstr ""
 
-#: controller/keynavigator.cpp:160
+#: controller/keynavigator.cpp:333
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Select &All"
 msgstr ""
 
-#: controller/undoredocontroller.cpp:78
+#: controller/undoredocontroller.cpp:81
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Undo"
 msgstr ""
 
-#: controller/undoredocontroller.cpp:84
+#: controller/undoredocontroller.cpp:87
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Re&do"
 msgstr ""
 
-#: controller/valueeditor.cpp:173
-#, kde-format
-msgctxt "name of the change"
+#: controller/valueeditor.cpp:237
+#, fuzzy, kde-format
+#| msgctxt "name of the change"
+#| msgid "Insert"
+msgctxt "@item name of the change"
 msgid "Insert"
 msgstr "umetanje"
 
-#: controller/valueeditor.cpp:214
-#, kde-format
-msgctxt "name of the change"
+#: controller/valueeditor.cpp:276
+#, fuzzy, kde-format
+#| msgctxt "name of the change"
+#| msgid "Replace"
+msgctxt "@item name of the change"
 msgid "Replace"
 msgstr "zamjena"

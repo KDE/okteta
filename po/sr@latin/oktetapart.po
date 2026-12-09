@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: oktetapart\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2019-12-23 02:48+0100\n"
+"POT-Creation-Date: 2025-11-17 09:01+0000\n"
 "PO-Revision-Date: 2014-09-06 12:02+0200\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -20,16 +20,6 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde, okteta\n"
 "X-Generator: Lokalize 1.0\n"
-
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "Časlav Ilić"
-
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "caslav.ilic@gmx.net"
 
 #. i18n: ectx: Menu (file)
 #: oktetapartbrowserui.rc:5 oktetapartreadonlyui.rc:5
@@ -47,14 +37,14 @@ msgstr ""
 
 #. i18n: ectx: Menu (view)
 #: oktetapartbrowserui.rc:21 oktetapartreadonlyui.rc:26
-#: oktetapartreadwriteui.rc:39
+#: oktetapartreadwriteui.rc:41
 #, kde-format
 msgid "&View"
 msgstr ""
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: oktetapartbrowserui.rc:43 oktetapartreadonlyui.rc:47
-#: oktetapartreadwriteui.rc:60
+#: oktetapartreadwriteui.rc:62
 #, kde-format
 msgid "Main Toolbar"
 msgstr "Glavna traka"
@@ -66,28 +56,27 @@ msgctxt "@title:menu"
 msgid "Permissions"
 msgstr "Dozvole"
 
-#: partfactory.cpp:41
-#, kde-format
-msgid "OktetaPart"
-msgstr "Okteta deo"
+#~ msgctxt "NAME OF TRANSLATORS"
+#~ msgid "Your names"
+#~ msgstr "Časlav Ilić"
 
-#: partfactory.cpp:43
-#, kde-format
-msgid "Embedded hex editor"
-msgstr "Ugnežđeni heksa-uređivač"
+#~ msgctxt "EMAIL OF TRANSLATORS"
+#~ msgid "Your emails"
+#~ msgstr "caslav.ilic@gmx.net"
 
-#: partfactory.cpp:45
-#, fuzzy, kde-format
-#| msgid "2003-2014 Friedrich W. H. Kossebau"
-msgid "Copyright 2003-2020 Friedrich W. H. Kossebau"
-msgstr "© 2003–2014, Fridrih V.H. Kosebau"
+#~ msgid "OktetaPart"
+#~ msgstr "Okteta deo"
 
-#: partfactory.cpp:47
-#, kde-format
-msgid "Friedrich W. H. Kossebau"
-msgstr "Fridrih V.H. Kosebau"
+#~ msgid "Embedded hex editor"
+#~ msgstr "Ugnežđeni heksa-uređivač"
 
-#: partfactory.cpp:47
-#, kde-format
-msgid "Author"
-msgstr "Autor"
+#, fuzzy
+#~| msgid "2003-2014 Friedrich W. H. Kossebau"
+#~ msgid "Copyright 2003-2020 Friedrich W. H. Kossebau"
+#~ msgstr "© 2003–2014, Fridrih V.H. Kosebau"
+
+#~ msgid "Friedrich W. H. Kossebau"
+#~ msgstr "Fridrih V.H. Kosebau"
+
+#~ msgid "Author"
+#~ msgstr "Autor"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: okteta\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2019-12-23 02:48+0100\n"
+"POT-Creation-Date: 2026-11-24 03:11+0000\n"
 "PO-Revision-Date: 2018-01-06 09:21+0100\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -30,70 +30,76 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "caslav.ilic@gmx.net"
 
-#: about.cpp:30
+#: about.cpp:15
 #, kde-format
 msgid "Okteta"
 msgstr "Okteta"
 
-#: about.cpp:32
-#, kde-format
+#: about.cpp:17
+#, fuzzy, kde-format
+#| msgid "Hex editor"
+msgctxt "@info"
 msgid "Hex editor"
 msgstr "Heksadekadni uređivač"
 
-#: about.cpp:34
+#: about.cpp:19
 #, fuzzy, kde-format
 #| msgid "Copyright 2006-2018 Friedrich W. H. Kossebau"
-msgid "Copyright 2006-2020 Friedrich W. H. Kossebau"
+msgctxt "@info"
+msgid "Copyright 2006–%1 Friedrich W. H. Kossebau"
 msgstr "© 2006–2018, Fridrih V.H. Kosebau"
 
 # >> @info app subtitle
-#: about.cpp:35
-#, kde-format
+#: about.cpp:20
+#, fuzzy, kde-format
+#| msgid "Edit the raw data of files"
+msgctxt "@info"
 msgid "Edit the raw data of files"
 msgstr "Uređujte sirove podatke fajlova"
 
-#: about.cpp:40
-#, kde-format
+#: about.cpp:25
+#, fuzzy, kde-format
+#| msgid "Friedrich W. H. Kossebau"
+msgctxt "@info:credit"
 msgid "Friedrich W. H. Kossebau"
 msgstr "Fridrih V.H. Kosebau"
 
-#: about.cpp:41
-#, kde-format
+#: about.cpp:26
+#, fuzzy, kde-format
+#| msgid "Author"
+msgctxt "@info:credit"
 msgid "Author"
 msgstr "Autor"
 
-#: about.cpp:43
-#, kde-format
-msgctxt "Author"
+#: about.cpp:28
+#, fuzzy, kde-format
+#| msgctxt "Author"
+#| msgid "Alexander Richardson"
+msgctxt "@info:credit"
 msgid "Alexander Richardson"
 msgstr "Aleksander Ričardson"
 
-#: about.cpp:44
-#, kde-format
-msgctxt "Task description"
+#: about.cpp:29
+#, fuzzy, kde-format
+#| msgctxt "Task description"
+#| msgid "Structures tool"
+msgctxt "@info:credit"
 msgid "Structures tool"
 msgstr "Alatka za strukture"
 
-#. i18n: ectx: Menu (permission)
-#: oktetaui.rc:15
-#, kde-format
-msgctxt "@title:menu"
-msgid "Permissions"
-msgstr "Dozvole"
-
-#. i18n: ectx: Menu (windows)
-#: oktetaui.rc:69
-#, kde-format
-msgid "&Windows"
-msgstr "&Prozori"
-
-#. i18n: ectx: ToolBar (mainToolBar)
-#: oktetaui.rc:81
-#, kde-format
-msgid "Main Toolbar"
-msgstr "Glavna traka"
-
-#: program.cpp:104
-#, kde-format
+#: program.cpp:89
+#, fuzzy, kde-format
+#| msgid "File(s) to load."
+msgctxt "@info"
 msgid "File(s) to load."
 msgstr "Fajlovi za učitavanje."
+
+#~ msgctxt "@title:menu"
+#~ msgid "Permissions"
+#~ msgstr "Dozvole"
+
+#~ msgid "&Windows"
+#~ msgstr "&Prozori"
+
+#~ msgid "Main Toolbar"
+#~ msgstr "Glavna traka"

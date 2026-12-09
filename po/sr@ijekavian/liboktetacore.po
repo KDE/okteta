@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: liboktetacore\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2019-05-20 02:53+0200\n"
+"POT-Creation-Date: 2025-11-17 09:01+0000\n"
 "PO-Revision-Date: 2010-01-05 20:05+0100\n"
 "Last-Translator: Dalibor Djuric <dalibor.djuric@mozilla-srbija.org>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -20,25 +20,25 @@ msgstr ""
 "X-Generator: KBabel 1.11.4\n"
 "X-Environment: kde, okteta\n"
 
-#: piecetable/insertpiecetablechange.cpp:40
+#: piecetable/insertpiecetablechange.cpp:22
 #, kde-format
 msgctxt "name of the change"
 msgid "Insert"
 msgstr "Уметни"
 
-#: piecetable/removepiecetablechange.cpp:40
+#: piecetable/removepiecetablechange.cpp:22
 #, kde-format
 msgctxt "name of the change"
 msgid "Remove"
 msgstr "Уклони"
 
-#: piecetable/replacepiecetablechange.cpp:40
+#: piecetable/replacepiecetablechange.cpp:22
 #, kde-format
 msgctxt "name of the change"
 msgid "Replace"
 msgstr "Замијени"
 
-#: piecetable/swaprangespiecetablechange.cpp:40
+#: piecetable/swaprangespiecetablechange.cpp:22
 #, kde-format
 msgctxt "name of the change"
 msgid "Swap Ranges"

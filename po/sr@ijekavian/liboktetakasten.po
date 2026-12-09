@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: liboktetakasten\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2020-01-24 02:53+0100\n"
+"POT-Creation-Date: 2026-11-24 03:11+0000\n"
 "PO-Revision-Date: 2017-09-28 18:00+0200\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -20,123 +20,156 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde, okteta\n"
 
-#: controllers/document/info/documentinfotool.cpp:62
-#: controllers/document/info/documentinfotoolviewfactory.cpp:38
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr ""
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr ""
+
+#: controllers/document/info/documentinfotool.cpp:47
+#: controllers/document/info/documentinfotoolviewfactory.cpp:22
 #, kde-format
 msgctxt "@title:window"
 msgid "File Info"
 msgstr "Подаци о фајлу"
 
-#: controllers/document/info/documentinfoview.cpp:81
-#, kde-format
+#: controllers/document/info/documentinfoview.cpp:65
+#, fuzzy, kde-format
+#| msgid "Type:"
+msgctxt "@label"
 msgid "Type:"
 msgstr "Тип:"
 
-#: controllers/document/info/documentinfoview.cpp:88
-#, kde-format
+#: controllers/document/info/documentinfoview.cpp:79
+#, fuzzy, kde-format
+#| msgid "Location:"
+msgctxt "@label"
 msgid "Location:"
 msgstr "Локација:"
 
-#: controllers/document/info/documentinfoview.cpp:105
-#, kde-format
+#: controllers/document/info/documentinfoview.cpp:84
+#, fuzzy, kde-format
+#| msgid "Size:"
+msgctxt "@label"
 msgid "Size:"
 msgstr "Величина:"
 
-#: controllers/document/info/documentinfoview.cpp:112
-#, kde-format
+#: controllers/document/info/documentinfoview.cpp:87
+#, fuzzy, kde-format
+#| msgid "Created/Loaded:"
+msgctxt "@label"
 msgid "Created/Loaded:"
 msgstr "Створен/учитан:"
 
-#: controllers/document/info/documentinfoview.cpp:116
-#, kde-format
+#: controllers/document/info/documentinfoview.cpp:91
+#, fuzzy, kde-format
+#| msgid "Last modified:"
+msgctxt "@label"
 msgid "Last modified:"
 msgstr "Посљедња измјена:"
 
-#: controllers/document/info/documentinfoview.cpp:120
-#, kde-format
+#: controllers/document/info/documentinfoview.cpp:95
+#, fuzzy, kde-format
+#| msgid "Last synchronized:"
+msgctxt "@label"
 msgid "Last synchronized:"
 msgstr "Посљедња синхро.:"
 
-#: controllers/document/info/documentinfoview.cpp:127
-#, kde-format
+#: controllers/document/info/documentinfoview.cpp:102
+#, fuzzy, kde-format
+#| msgid "Created:"
+msgctxt "@label"
 msgid "Created:"
 msgstr "Створен:"
 
-#: controllers/document/info/documentinfoview.cpp:179
+#: controllers/document/info/documentinfoview.cpp:154
 #, kde-format
 msgctxt "There is no storage location assigned to yet."
 msgid "[None]"
 msgstr "[нигдје]"
 
-#: controllers/document/overwriteonly/overwriteonlycontroller.cpp:37
+#: controllers/document/overwriteonly/overwriteonlycontroller.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Overwrite only"
 msgstr "Само пребриши"
 
-#: controllers/view/bookmarks/bookmarklistmodel.cpp:129
+#: controllers/view/bookmarks/bookmarklistmodel.cpp:144
 #, kde-format
 msgctxt "@title:column offset of the bookmark"
 msgid "Offset"
 msgstr "помак"
 
-#: controllers/view/bookmarks/bookmarklistmodel.cpp:130
+#: controllers/view/bookmarks/bookmarklistmodel.cpp:145
 #, kde-format
 msgctxt "@title:column title of the bookmark"
 msgid "Title"
 msgstr "наслов"
 
-#: controllers/view/bookmarks/bookmarkscontroller.cpp:64
+#: controllers/view/bookmarks/bookmarkscontroller.cpp:50
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove Bookmark"
 msgstr "Уклони обиљеживач"
 
-#: controllers/view/bookmarks/bookmarkscontroller.cpp:70
+#: controllers/view/bookmarks/bookmarkscontroller.cpp:57
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove All Bookmarks"
 msgstr "Уклони све обиљеживаче"
 
-#: controllers/view/bookmarks/bookmarkscontroller.cpp:76
+#: controllers/view/bookmarks/bookmarkscontroller.cpp:64
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Go to Next Bookmark"
 msgstr "На сљедећи обиљеживач"
 
-#: controllers/view/bookmarks/bookmarkscontroller.cpp:82
+#: controllers/view/bookmarks/bookmarkscontroller.cpp:71
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Go to Previous Bookmark"
 msgstr "На претходни обиљеживач"
 
-#: controllers/view/bookmarks/bookmarkscontroller.cpp:175
+#: controllers/view/bookmarks/bookmarkscontroller.cpp:174
 #, kde-format
 msgctxt "@item description of bookmark"
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: controllers/view/bookmarks/bookmarkscontroller.cpp:254
-#: controllers/view/bookmarks/bookmarkstool.cpp:140
+#: controllers/view/bookmarks/bookmarkscontroller.cpp:264
+#: controllers/view/bookmarks/bookmarkstool.cpp:129
 #, kde-format
 msgctxt "default name of a bookmark"
 msgid "Bookmark"
 msgstr "Обиљеживач"
 
-#: controllers/view/bookmarks/bookmarkstool.cpp:54
-#: controllers/view/bookmarks/bookmarkstoolviewfactory.cpp:38
+#: controllers/view/bookmarks/bookmarkstool.cpp:36
+#: controllers/view/bookmarks/bookmarkstoolviewfactory.cpp:22
 #, kde-format
 msgctxt "@title:window"
 msgid "Bookmarks"
 msgstr "Обиљеживачи"
 
-#: controllers/view/bookmarks/bookmarksview.cpp:77
+# >! @action:inmenu
+#: controllers/view/bookmarks/bookmarksview.cpp:43
+#, fuzzy, kde-format
+#| msgctxt "@title:menu create a new view profile"
+#| msgid "Create new..."
+msgctxt "@action"
+msgid "Create New"
+msgstr "Направи нови..."
+
+#: controllers/view/bookmarks/bookmarksview.cpp:45
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Creates a new bookmark for the current cursor position."
 msgstr "Ствара нови обиљеживач на текућем положају курсора."
 
-#: controllers/view/bookmarks/bookmarksview.cpp:79
+#: controllers/view/bookmarks/bookmarksview.cpp:47
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -145,26 +178,42 @@ msgid ""
 msgstr ""
 "Кликом на ово дугме стварате нови обиљеживач на текућем положају курсора."
 
-#: controllers/view/bookmarks/bookmarksview.cpp:94
+#: controllers/view/bookmarks/bookmarksview.cpp:56
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "&Delete"
+msgctxt "@action"
+msgid "Delete"
+msgstr "&Обриши"
+
+#: controllers/view/bookmarks/bookmarksview.cpp:58
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Deletes all the selected bookmarks."
 msgstr "Обриши све изабране обиљеживаче"
 
-#: controllers/view/bookmarks/bookmarksview.cpp:96
+#: controllers/view/bookmarks/bookmarksview.cpp:60
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "If you press this button, all bookmarks which are selected will be deleted."
 msgstr "Кликом на ово дугме бришете све изабране обиљеживаче."
 
-#: controllers/view/bookmarks/bookmarksview.cpp:109
+#: controllers/view/bookmarks/bookmarksview.cpp:66
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "&Go to Offset..."
+msgctxt "@action"
+msgid "Go to Offset"
+msgstr "На &помак..."
+
+#: controllers/view/bookmarks/bookmarksview.cpp:68
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Moves the cursor to the selected bookmark."
 msgstr "Премијешта курсор на изабрани обиљеживач."
 
-#: controllers/view/bookmarks/bookmarksview.cpp:111
+#: controllers/view/bookmarks/bookmarksview.cpp:70
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -174,13 +223,19 @@ msgstr ""
 "Кликом на ово дугме премештате курсор на положај посљедњег изабраног "
 "обиљеживача."
 
-#: controllers/view/bookmarks/bookmarksview.cpp:122
+#: controllers/view/bookmarks/bookmarksview.cpp:77
+#, kde-format
+msgctxt "@action"
+msgid "Rename"
+msgstr ""
+
+#: controllers/view/bookmarks/bookmarksview.cpp:79
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enables renaming of the selected bookmark."
 msgstr "Омогућава преименовање изабраног обиљеживача."
 
-#: controllers/view/bookmarks/bookmarksview.cpp:124
+#: controllers/view/bookmarks/bookmarksview.cpp:81
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -189,93 +244,123 @@ msgid ""
 msgstr ""
 "По клику на ово дугме моћи ћете да уредите посљедњи изабрани обиљеживач."
 
-# well-spelled: недеф
-#: controllers/view/bytetable/bytetablemodel.cpp:131
-#: controllers/view/info/statistictablemodel.cpp:148
-#, kde-format
-msgctxt "@item:intable character is not defined"
-msgid "undef."
-msgstr "недеф."
+#: controllers/view/bookmarks/bookmarksview.cpp:87
+#: controllers/view/stringsextract/stringsextractview.cpp:72
+#: controllers/view/structures/structureview.cpp:95
+#, fuzzy, kde-format
+#| msgctxt "@title:column offset of the bookmark"
+#| msgid "Offset"
+msgctxt "@action"
+msgid "Copy Offset"
+msgstr "помак"
 
-#: controllers/view/bytetable/bytetablemodel.cpp:166
-#: controllers/view/info/statistictablemodel.cpp:219
+#: controllers/view/bookmarks/bookmarksview.cpp:89
+#: controllers/view/stringsextract/stringsextractview.cpp:74
+#: controllers/view/structures/structureview.cpp:97
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Copies the selected strings to the clipboard."
+msgctxt "@info:tooltip"
+msgid "Copies the offset to the clipboard."
+msgstr "Копира изабране ниске у клипборд."
+
+#: controllers/view/bookmarks/bookmarksview.cpp:127
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "Bookmarks"
+msgctxt "@info"
+msgid "No bookmarks"
+msgstr "Обиљеживачи"
+
+#: controllers/view/bytetable/bytetablemodel.cpp:137
+#: controllers/view/info/statistictablemodel.cpp:160
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Character not defined."
+msgstr ""
+
+#: controllers/view/bytetable/bytetablemodel.cpp:155
+#: controllers/view/info/statistictablemodel.cpp:206
 #, kde-format
 msgctxt "@title:column short for Decimal"
 msgid "Dec"
 msgstr "дек."
 
-#: controllers/view/bytetable/bytetablemodel.cpp:167
-#: controllers/view/info/statistictablemodel.cpp:218
+#: controllers/view/bytetable/bytetablemodel.cpp:156
+#: controllers/view/info/statistictablemodel.cpp:205
 #, kde-format
 msgctxt "@title:column short for Hexadecimal"
 msgid "Hex"
 msgstr "хекс."
 
-#: controllers/view/bytetable/bytetablemodel.cpp:168
-#: controllers/view/info/statistictablemodel.cpp:220
+#: controllers/view/bytetable/bytetablemodel.cpp:157
+#: controllers/view/info/statistictablemodel.cpp:207
 #, kde-format
 msgctxt "@title:column short for Octal"
 msgid "Oct"
 msgstr "окт."
 
-#: controllers/view/bytetable/bytetablemodel.cpp:169
-#: controllers/view/info/statistictablemodel.cpp:221
+#: controllers/view/bytetable/bytetablemodel.cpp:158
+#: controllers/view/info/statistictablemodel.cpp:208
 #, kde-format
 msgctxt "@title:column short for Binary"
 msgid "Bin"
 msgstr "бин."
 
-#: controllers/view/bytetable/bytetablemodel.cpp:170
-#: controllers/view/info/statistictablemodel.cpp:223
+#: controllers/view/bytetable/bytetablemodel.cpp:159
+#: controllers/view/info/statistictablemodel.cpp:210
 #, kde-format
 msgctxt "@title:column short for Character"
 msgid "Char"
 msgstr "знак"
 
-#: controllers/view/bytetable/bytetablemodel.cpp:176
-#: controllers/view/info/statistictablemodel.cpp:234
+#: controllers/view/bytetable/bytetablemodel.cpp:165
+#: controllers/view/info/statistictablemodel.cpp:221
 #, kde-format
 msgctxt "@info:tooltip column contains the value in decimal format"
 msgid "Decimal"
 msgstr "Декадно"
 
-#: controllers/view/bytetable/bytetablemodel.cpp:178
-#: controllers/view/info/statistictablemodel.cpp:232
+#: controllers/view/bytetable/bytetablemodel.cpp:167
+#: controllers/view/info/statistictablemodel.cpp:219
 #, kde-format
 msgctxt "@info:tooltip column contains the value in hexadecimal format"
 msgid "Hexadecimal"
 msgstr "Хексадекадно"
 
-#: controllers/view/bytetable/bytetablemodel.cpp:180
-#: controllers/view/info/statistictablemodel.cpp:236
+#: controllers/view/bytetable/bytetablemodel.cpp:169
+#: controllers/view/info/statistictablemodel.cpp:223
 #, kde-format
 msgctxt "@info:tooltip column contains the value in octal format"
 msgid "Octal"
 msgstr "Октално"
 
-#: controllers/view/bytetable/bytetablemodel.cpp:182
-#: controllers/view/info/statistictablemodel.cpp:238
+#: controllers/view/bytetable/bytetablemodel.cpp:171
+#: controllers/view/info/statistictablemodel.cpp:225
 #, kde-format
 msgctxt "@info:tooltip column contains the value in binary format"
 msgid "Binary"
 msgstr "Бинарно"
 
-#: controllers/view/bytetable/bytetablemodel.cpp:184
-#: controllers/view/info/statistictablemodel.cpp:242
+#: controllers/view/bytetable/bytetablemodel.cpp:173
+#: controllers/view/info/statistictablemodel.cpp:229
 #, kde-format
 msgctxt "@info:tooltip column contains the character with the value"
 msgid "Character"
 msgstr "Знак"
 
-#: controllers/view/bytetable/bytetabletool.cpp:49
-#: controllers/view/bytetable/bytetabletoolviewfactory.cpp:38
+#: controllers/view/bytetable/bytetabletool.cpp:37
+#: controllers/view/bytetable/bytetabletoolviewfactory.cpp:22
 #, kde-format
 msgctxt "@title:window"
 msgid "Value/Char Table"
 msgstr "Табела вриједност—знак"
 
-#: controllers/view/bytetable/bytetabletool.cpp:104
-#, kde-format
+#: controllers/view/bytetable/bytetabletool.cpp:96
+#, fuzzy, kde-format
+#| msgid "Inserted 1 Byte"
+#| msgid_plural "Inserted %1 Bytes"
+msgctxt "@item"
 msgid "Inserted 1 Byte"
 msgid_plural "Inserted %1 Bytes"
 msgstr[0] "Уметнут %1 бајт"
@@ -283,20 +368,33 @@ msgstr[1] "Уметнута %1 бајта"
 msgstr[2] "Уметнуто %1 бајтова"
 msgstr[3] "Уметнут 1 бајт"
 
-#: controllers/view/bytetable/bytetableview.cpp:79
+#: controllers/view/bytetable/bytetabletool.cpp:114
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "1 byte converted."
+#| msgid_plural "%1 bytes converted."
+msgctxt "@info"
+msgid "1 byte inserted."
+msgid_plural "%1 bytes inserted."
+msgstr[0] "Претворен %1 бајт."
+msgstr[1] "Претворена %1 бајта."
+msgstr[2] "Претворено %1 бајтова."
+msgstr[3] "Претворен 1 бајт."
+
+#: controllers/view/bytetable/bytetableview.cpp:73
 #, kde-format
 msgctxt "@label:spinbox number of bytes to insert"
 msgid "Number (bytes):"
 msgstr "Број (бајтова):"
 
-#: controllers/view/bytetable/bytetableview.cpp:89
+#: controllers/view/bytetable/bytetableview.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Number of repeats of the currently selected byte in the table to be inserted."
 msgstr "Број понављања тренутно изабраног бајта за уметање у табелу."
 
-#: controllers/view/bytetable/bytetableview.cpp:102
+#: controllers/view/bytetable/bytetableview.cpp:97
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -304,45 +402,47 @@ msgid ""
 "times."
 msgstr "Умеће тренутно изабрани бајт у табелу задати број пута."
 
-#: controllers/view/charsetconversion/charsetconversiontool.cpp:60
+#: controllers/view/charsetconversion/charsetconversiontool.cpp:125
 #, kde-format
 msgctxt "@title:window of the tool to convert between charsets"
 msgid "Charset Conversion"
 msgstr "Претварање кодирања"
 
-#: controllers/view/charsetconversion/charsetconversiontool.cpp:161
-#, kde-format
-msgctxt "Converted from charset 1 to charset 2"
+#: controllers/view/charsetconversion/charsetconversiontool.cpp:302
+#, fuzzy, kde-format
+#| msgctxt "Converted from charset 1 to charset 2"
+#| msgid "%1 to %2"
+msgctxt "@item Converted from charset 1 to charset 2"
 msgid "%1 to %2"
 msgstr "%1 на %2"
 
-#: controllers/view/charsetconversion/charsetconversiontoolviewfactory.cpp:38
+#: controllers/view/charsetconversion/charsetconversiontoolviewfactory.cpp:25
 #, kde-format
 msgctxt "@title:window"
 msgid "Charset Conversion"
 msgstr "Претварање кодирања"
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:59
+#: controllers/view/charsetconversion/charsetconversionview.cpp:52
 #, kde-format
 msgctxt ""
 "@item:inmenu Is converted _from_ charset (selected in combobox next to this)"
 msgid "From"
 msgstr "Са"
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:61
+#: controllers/view/charsetconversion/charsetconversionview.cpp:54
 #, kde-format
 msgctxt ""
 "@item:inmenu Is converted _to_ charset (selected in combobox next to this)"
 msgid "To"
 msgstr "На"
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:68
+#: controllers/view/charsetconversion/charsetconversionview.cpp:61
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The direction the bytes are converted, to or from the selected charset."
 msgstr "Смјер претварања бајтова, са или на изабрано кодирање."
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:72
+#: controllers/view/charsetconversion/charsetconversionview.cpp:65
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -352,34 +452,26 @@ msgstr ""
 "Изаберите смјер у којем ће бајтови бити претворени, са изабраног кодирања "
 "или на изабрано кодирање."
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:87
+#: controllers/view/charsetconversion/charsetconversionview.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The charset the bytes are converted to."
 msgstr "Кодирање на које се бајтови претварају."
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:91
+#: controllers/view/charsetconversion/charsetconversionview.cpp:85
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select the charset the bytes are converted to."
 msgstr "Изаберите кодирање на које треба претворити бајтове."
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:106
-#: controllers/view/checksum/checksumview.cpp:74
-#: controllers/view/filter/filterview.cpp:74
-#, kde-format
-msgctxt "@title:group"
-msgid "Parameters"
-msgstr "Параметри"
-
-#: controllers/view/charsetconversion/charsetconversionview.cpp:112
+#: controllers/view/charsetconversion/charsetconversionview.cpp:101
 #, kde-format
 msgctxt ""
 "@option:check substitute bytes whose char is not part of the target charset"
 msgid "Substitute missing:"
 msgstr "Замијени недостајуће:"
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:117
+#: controllers/view/charsetconversion/charsetconversionview.cpp:106
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -389,7 +481,7 @@ msgstr ""
 "Одређује да ли треба заменити подразумијеваним бајтом оне бајтове чији знак "
 "у изворном кодирању недостаје у циљном кодирању."
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:121
+#: controllers/view/charsetconversion/charsetconversionview.cpp:110
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -399,20 +491,20 @@ msgstr ""
 "Поставите на тачно ако треба заменити подразумијеваним бајтом оне бајтове "
 "чији знак у изворном кодирању недостаје у циљном кодирању."
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:137
+#: controllers/view/charsetconversion/charsetconversionview.cpp:126
 #, kde-format
 msgctxt ""
 "@label:textbox byte to use for chars which are not part of the target charset"
 msgid "Substitute byte:"
 msgstr "Бајт замјене:"
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:143
+#: controllers/view/charsetconversion/charsetconversionview.cpp:133
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The byte to use for chars which are not part of the target charset."
 msgstr "Бајт који се убацује за знакове који нису дио циљног кодирања."
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:146
+#: controllers/view/charsetconversion/charsetconversionview.cpp:136
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -420,18 +512,20 @@ msgid ""
 msgstr ""
 "Задајте бајт који се убацује уместо знакова који недостају у циљном кодирању."
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:168
-#, kde-format
-msgid "Con&vert"
+#: controllers/view/charsetconversion/charsetconversionview.cpp:170
+#, fuzzy, kde-format
+#| msgid "Con&vert"
+msgctxt "@action:button"
+msgid "Convert"
 msgstr "Пре&твори"
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:171
+#: controllers/view/charsetconversion/charsetconversionview.cpp:173
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Converts the bytes in the selected range."
 msgstr "Претвара бајтове у изабраном опсегу."
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:173
+#: controllers/view/charsetconversion/charsetconversionview.cpp:175
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -443,13 +537,13 @@ msgstr ""
 "изабраног опсега у оне бајтове који представљају исте знакове у изабраном "
 "циљном кодирању."
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:216
+#: controllers/view/charsetconversion/charsetconversionview.cpp:224
 #, kde-format
 msgctxt "@info"
 msgid "No bytes converted."
 msgstr "Није претворен ниједан бајт."
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:217
+#: controllers/view/charsetconversion/charsetconversionview.cpp:225
 #, kde-format
 msgctxt "@info"
 msgid "1 byte converted."
@@ -459,13 +553,13 @@ msgstr[1] "Претворена %1 бајта."
 msgstr[2] "Претворено %1 бајтова."
 msgstr[3] "Претворен 1 бајт."
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:227
+#: controllers/view/charsetconversion/charsetconversionview.cpp:235
 #, kde-format
 msgctxt "@info"
 msgid "No bytes substituted."
 msgstr "Није замијењен ниједан бајт."
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:228
+#: controllers/view/charsetconversion/charsetconversionview.cpp:236
 #, kde-format
 msgctxt "@info"
 msgid "1 byte substituted."
@@ -475,7 +569,7 @@ msgstr[1] "Замијењена %1 бајта."
 msgstr[2] "Замијењено %1 бајтова."
 msgstr[3] "Замијењен 1 бајт."
 
-#: controllers/view/charsetconversion/charsetconversionview.cpp:237
+#: controllers/view/charsetconversion/charsetconversionview.cpp:244
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -483,38 +577,38 @@ msgid ""
 msgstr ""
 "Претварање је отказано због тога што неких знакова нема у циљном кодирању."
 
-#: controllers/view/checksum/checksumtool.cpp:86
-#: controllers/view/checksum/checksumtoolviewfactory.cpp:38
+#: controllers/view/checksum/checksumtool.cpp:69
+#: controllers/view/checksum/checksumtoolviewfactory.cpp:22
 #, kde-format
 msgctxt "@title:window of the tool to calculate checksums"
 msgid "Checksum"
 msgstr "Контролна сума"
 
-#: controllers/view/checksum/checksumview.cpp:58
+#: controllers/view/checksum/checksumview.cpp:44
 #, kde-format
 msgctxt "@label:listbox algorithm to use for the checksum"
 msgid "Algorithm:"
 msgstr "Алгоритам:"
 
-#: controllers/view/checksum/checksumview.cpp:65
+#: controllers/view/checksum/checksumview.cpp:51
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select the algorithm to use for the checksum."
 msgstr "Изаберите алгоритам за контролно сумирање."
 
-#: controllers/view/checksum/checksumview.cpp:87
+#: controllers/view/checksum/checksumview.cpp:78
 #, kde-format
 msgctxt "@action:button calculate the checksum"
 msgid "&Calculate"
 msgstr "&Израчунај"
 
-#: controllers/view/checksum/checksumview.cpp:90
+#: controllers/view/checksum/checksumview.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Calculate the checksum for the bytes in the selected range."
 msgstr "Израчунајте контролну суму бајтова у изабраном опсегу."
 
-#: controllers/view/checksum/checksumview.cpp:92
+#: controllers/view/checksum/checksumview.cpp:83
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -526,44 +620,72 @@ msgstr ""
 "како би представио све ниске садржане у изабраном опсегу, а које имају "
 "задату најмању дужину."
 
-#: controllers/view/filter/filtertool.cpp:57
-#: controllers/view/filter/filtertoolviewfactory.cpp:38
+#: controllers/view/checksum/checksumview.cpp:92
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No checksum calculated yet."
+msgstr ""
+
+#: controllers/view/crop/cropcontroller.cpp:31
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Crop"
+msgstr ""
+
+#: controllers/view/crop/cropcontroller.cpp:94
+#, kde-format
+msgctxt "@item name of the change"
+msgid "Crop"
+msgstr ""
+
+#: controllers/view/filter/filtertool.cpp:62
+#: controllers/view/filter/filtertoolviewfactory.cpp:22
 #, kde-format
 msgctxt "@title:window"
 msgid "Binary Filter"
 msgstr "Бинарни филтер"
 
-#: controllers/view/filter/filterview.cpp:55
+#: controllers/view/filter/filtertool.cpp:172
+#, kde-format
+msgctxt "@info"
+msgid "1 byte filtered with %2."
+msgid_plural "%1 bytes filtered with %2."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: controllers/view/filter/filterview.cpp:43
 #, kde-format
 msgctxt "@label:listbox operation to use by the filter"
 msgid "Operation:"
 msgstr "Поступак:"
 
-#: controllers/view/filter/filterview.cpp:62
+#: controllers/view/filter/filterview.cpp:50
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The operation to use for the filter."
 msgstr "Поступак који се примјењује као филтер."
 
-#: controllers/view/filter/filterview.cpp:66
+#: controllers/view/filter/filterview.cpp:54
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select the operation to use for the filter."
 msgstr "Изаберите поступак који се примјењује као филтер."
 
-#: controllers/view/filter/filterview.cpp:89
+#: controllers/view/filter/filterview.cpp:83
 #, kde-format
 msgctxt "@action:button"
 msgid "&Filter"
 msgstr "&Филтрирај"
 
-#: controllers/view/filter/filterview.cpp:91
+#: controllers/view/filter/filterview.cpp:86
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Executes the filter for the bytes in the selected range."
 msgstr "Филтрира бајтове у изабраном опсегу."
 
-#: controllers/view/filter/filterview.cpp:93
+#: controllers/view/filter/filterview.cpp:88
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -574,27 +696,29 @@ msgstr ""
 "Кликом на дугме <interface>Филтрирај</interface> извршава се горе изабрани "
 "поступак над бајтовима у изабраном опсегу, са задатим опцијама."
 
-#: controllers/view/gotooffset/gotooffsetcontroller.cpp:46
-#, kde-format
+#: controllers/view/gotooffset/gotooffsetcontroller.cpp:30
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "&Go to Offset..."
 msgctxt "@action:inmenu"
-msgid "&Go to Offset..."
+msgid "&Go to Offset…"
 msgstr "На &помак..."
 
-#: controllers/view/gotooffset/gotooffsettool.cpp:64
+#: controllers/view/gotooffset/gotooffsettool.cpp:48
 #, kde-format
 msgctxt "@title:window of the tool to set a new offset for the cursor"
 msgid "Goto"
 msgstr "Скок на помак"
 
-#: controllers/view/gotooffset/gotooffsetview.cpp:52
+#: controllers/view/gotooffset/gotooffsetview.cpp:54
 #, kde-format
 msgctxt "@label:listbox"
 msgid "O&ffset:"
 msgstr "&Помак:"
 
-#: controllers/view/gotooffset/gotooffsetview.cpp:62
-#: controllers/view/selectrange/selectrangeview.cpp:61
-#: controllers/view/selectrange/selectrangeview.cpp:81
+#: controllers/view/gotooffset/gotooffsetview.cpp:64
+#: controllers/view/selectrange/selectrangeview.cpp:65
+#: controllers/view/selectrange/selectrangeview.cpp:85
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Enter an offset to go to, or select a previous offset from the list."
@@ -602,61 +726,61 @@ msgstr ""
 "Унесите помак на који треба скочити, или изаберите неки од претходних са "
 "списка."
 
-#: controllers/view/gotooffset/gotooffsetview.cpp:78
-#: controllers/view/libfinddialog/abstractfinddialog.cpp:128
+#: controllers/view/gotooffset/gotooffsetview.cpp:80
+#: controllers/view/libfinddialog/abstractfinddialog.cpp:109
 #, kde-format
 msgctxt "@option:check"
 msgid "From c&ursor"
 msgstr "&Од курсора"
 
-#: controllers/view/gotooffset/gotooffsetview.cpp:80
+#: controllers/view/gotooffset/gotooffsetview.cpp:82
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Go relative from the current cursor location and not absolute."
 msgstr ""
 "Скок је релативан у односу на текући положај курсора (умјесто апсолутан)."
 
-#: controllers/view/gotooffset/gotooffsetview.cpp:83
+#: controllers/view/gotooffset/gotooffsetview.cpp:85
 #, kde-format
 msgctxt "@option:check"
 msgid "&Extend selection"
 msgstr "&Прошири избор"
 
-#: controllers/view/gotooffset/gotooffsetview.cpp:85
-#: controllers/view/selectrange/selectrangeview.cpp:97
+#: controllers/view/gotooffset/gotooffsetview.cpp:87
+#: controllers/view/selectrange/selectrangeview.cpp:107
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Extend the selection by the cursor move."
 msgstr "Избор се проширује пратећи премијештање курсора."
 
-#: controllers/view/gotooffset/gotooffsetview.cpp:88
-#: controllers/view/libfinddialog/abstractfinddialog.cpp:131
-#: controllers/view/selectrange/selectrangeview.cpp:101
+#: controllers/view/gotooffset/gotooffsetview.cpp:90
+#: controllers/view/libfinddialog/abstractfinddialog.cpp:112
+#: controllers/view/selectrange/selectrangeview.cpp:99
 #, kde-format
 msgctxt "@option:check"
 msgid "&Backwards"
 msgstr "&Уназад"
 
-#: controllers/view/gotooffset/gotooffsetview.cpp:90
-#: controllers/view/selectrange/selectrangeview.cpp:103
+#: controllers/view/gotooffset/gotooffsetview.cpp:92
+#: controllers/view/selectrange/selectrangeview.cpp:101
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Go backwards from the end or the current cursor location."
 msgstr "Скаче уназад, с краја документа или од текућег положаја курсора."
 
-#: controllers/view/gotooffset/gotooffsetview.cpp:105
+#: controllers/view/gotooffset/gotooffsetview.cpp:107
 #, kde-format
 msgctxt "@action:button"
 msgid "&Go"
 msgstr "&Иди"
 
-#: controllers/view/gotooffset/gotooffsetview.cpp:108
+#: controllers/view/gotooffset/gotooffsetview.cpp:110
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Go to the Offset"
 msgstr "Иди на помак"
 
-#: controllers/view/gotooffset/gotooffsetview.cpp:110
+#: controllers/view/gotooffset/gotooffsetview.cpp:112
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -666,39 +790,39 @@ msgstr ""
 "Кликом на дугме <interface>Иди</interface> курсор ће бити премјештен кроз "
 "документ на, или за, помак који сте изабрали."
 
-#: controllers/view/info/infotool.cpp:51
-#: controllers/view/info/infotoolviewfactory.cpp:38
+#: controllers/view/info/infotool.cpp:34
+#: controllers/view/info/infotoolviewfactory.cpp:22
 #, kde-format
 msgctxt "@title:window"
 msgid "Statistics"
 msgstr "Статистика"
 
-#: controllers/view/info/infoview.cpp:54
+#: controllers/view/info/infoview.cpp:45
 #, kde-format
 msgctxt "@label size of selected bytes"
 msgid "Size:"
 msgstr "Величина:"
 
-#: controllers/view/info/infoview.cpp:60
+#: controllers/view/info/infoview.cpp:50
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The number of the bytes the statistic was built for."
 msgstr "Број бајтова за које је статистика изграђена."
 
-#: controllers/view/info/infoview.cpp:71
+#: controllers/view/info/infoview.cpp:65
 #, kde-format
 msgctxt "@action:button build the statistic of the byte frequency"
 msgid "&Build"
 msgstr "&Изгради"
 
-#: controllers/view/info/infoview.cpp:74
+#: controllers/view/info/infoview.cpp:68
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Builds the byte frequency statistic for the bytes in the selected range."
 msgstr "Гради статистику учестаности бајтова за бајтове у изабраном опсегу."
 
-#: controllers/view/info/infoview.cpp:76
+#: controllers/view/info/infoview.cpp:70
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -708,10 +832,39 @@ msgstr ""
 "Кликом на дугме <interface>Изгради</interface> гради се статистика "
 "учестаности бајтова за бајтове у изабраном опсегу."
 
-#: controllers/view/info/infoview.cpp:165
-#: controllers/view/structures/datatypes/datainformation.cpp:71
-#: controllers/view/structures/datatypes/datainformation.cpp:74
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:231
+#: controllers/view/info/infoview.cpp:121
+#: controllers/view/stringsextract/stringsextractview.cpp:52
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy"
+msgstr ""
+
+#: controllers/view/info/infoview.cpp:123
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Copies the selected strings to the clipboard."
+msgctxt "@info:tooltip"
+msgid "Copies the selected statistic lines to the clipboard."
+msgstr "Копира изабране ниске у клипборд."
+
+#: controllers/view/info/infoview.cpp:125
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info:whatsthis"
+#| msgid ""
+#| "If you press the <interface>Copy</interface> button, all strings you "
+#| "selected in the list are copied to the clipboard."
+msgctxt "@info:whatsthis"
+msgid ""
+"If you press the <interface>Copy</interface> button, all statistic lines you "
+"selected in the list are copied to the clipboard."
+msgstr ""
+"Кликом на дугме <interface>Копирај</interface> биће копиране у клипборд све "
+"изабране ниске са списка."
+
+#: controllers/view/info/infoview.cpp:193
+#: controllers/view/structures/datatypes/datainformation.cpp:58
+#: controllers/view/structures/datatypes/datainformation.cpp:61
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:241
 #, kde-format
 msgid "1 byte"
 msgid_plural "%1 bytes"
@@ -720,31 +873,31 @@ msgstr[1] "%1 бајта"
 msgstr[2] "%1 бајтова"
 msgstr[3] "%1 бајт"
 
-#: controllers/view/info/statistictablemodel.cpp:224
+#: controllers/view/info/statistictablemodel.cpp:211
 #, kde-format
 msgctxt "@title:column count of characters"
 msgid "Count"
 msgstr "број"
 
-#: controllers/view/info/statistictablemodel.cpp:225
+#: controllers/view/info/statistictablemodel.cpp:212
 #, kde-format
 msgctxt "@title:column Percent of byte in total"
 msgid "Percent"
 msgstr "проценат"
 
-#: controllers/view/libbytearraychecksum/algorithm/adler32bytearraychecksumalgorithm.cpp:34
+#: controllers/view/libbytearraychecksum/algorithm/adler32bytearraychecksumalgorithm.cpp:18
 #, kde-format
 msgctxt "name of the checksum algorithm"
 msgid "Adler-32"
 msgstr "адлер‑32"
 
-#: controllers/view/libbytearraychecksum/algorithm/crc32bytearraychecksumalgorithm.cpp:81
+#: controllers/view/libbytearraychecksum/algorithm/crc32bytearraychecksumalgorithm.cpp:67
 #, kde-format
 msgctxt "name of the checksum algorithm, Cyclic Redundancy Check 32"
 msgid "CRC-32"
 msgstr "ЦРЦ‑32"
 
-#: controllers/view/libbytearraychecksum/algorithm/crc64bytearraychecksumalgorithm.cpp:92
+#: controllers/view/libbytearraychecksum/algorithm/crc64bytearraychecksumalgorithm.cpp:73
 #, fuzzy, kde-format
 #| msgctxt "name of the checksum algorithm, Cyclic Redundancy Check 32"
 #| msgid "CRC-32"
@@ -752,154 +905,195 @@ msgctxt "name of the checksum algorithm, Cyclic Redundancy Check 64"
 msgid "CRC-64"
 msgstr "ЦРЦ‑32"
 
-#: controllers/view/libbytearraychecksum/algorithm/crc64bytearraychecksumparametersetedit.cpp:45
+#: controllers/view/libbytearraychecksum/algorithm/crc64bytearraychecksumparametersetedit.cpp:24
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "ECMA-182"
 msgstr ""
 
-#: controllers/view/libbytearraychecksum/algorithm/crc64bytearraychecksumparametersetedit.cpp:46
+#: controllers/view/libbytearraychecksum/algorithm/crc64bytearraychecksumparametersetedit.cpp:25
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "ISO 3309"
 msgstr ""
 
-#: controllers/view/libbytearraychecksum/algorithm/crc64bytearraychecksumparametersetedit.cpp:52
+#: controllers/view/libbytearraychecksum/algorithm/crc64bytearraychecksumparametersetedit.cpp:31
 #, kde-format
 msgctxt "@label:listbox variant used to select the CRC-64 variant"
 msgid "CRC-64 variant:"
 msgstr ""
 
-#: controllers/view/libbytearraychecksum/algorithm/crc64bytearraychecksumparametersetedit.cpp:55
+#: controllers/view/libbytearraychecksum/algorithm/crc64bytearraychecksumparametersetedit.cpp:34
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "CRC-64 variant used by calculation."
 msgstr ""
 
-#: controllers/view/libbytearraychecksum/algorithm/modsum16bytearraychecksumalgorithm.cpp:34
+#: controllers/view/libbytearraychecksum/algorithm/modsum16bytearraychecksumalgorithm.cpp:21
 #, kde-format
 msgctxt "name of the checksum algorithm"
 msgid "Modular sum 16-bit"
 msgstr "сума по модулу, 16‑битно"
 
-#: controllers/view/libbytearraychecksum/algorithm/modsum32bytearraychecksumalgorithm.cpp:34
+#: controllers/view/libbytearraychecksum/algorithm/modsum32bytearraychecksumalgorithm.cpp:21
 #, kde-format
 msgctxt "name of the checksum algorithm"
 msgid "Modular sum 32-bit"
 msgstr "сума по модулу, 32‑битно"
 
-#: controllers/view/libbytearraychecksum/algorithm/modsum64bytearraychecksumalgorithm.cpp:34
+#: controllers/view/libbytearraychecksum/algorithm/modsum64bytearraychecksumalgorithm.cpp:21
 #, kde-format
 msgctxt "name of the checksum algorithm"
 msgid "Modular sum 64-bit"
 msgstr "сума по модулу, 64‑битно"
 
-#: controllers/view/libbytearraychecksum/algorithm/modsum8bytearraychecksumalgorithm.cpp:34
+#: controllers/view/libbytearraychecksum/algorithm/modsum8bytearraychecksumalgorithm.cpp:18
 #, kde-format
 msgctxt "name of the checksum algorithm"
 msgid "Modular sum 8-bit"
 msgstr "сума по модулу, 8‑битно"
 
-#: controllers/view/libbytearraychecksum/algorithm/modsumbytearraychecksumparametersetedit.cpp:42
-#: controllers/view/poddecoder/podtableview.cpp:81
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Little-endian"
-msgstr "мала крајњост"
-
-#: controllers/view/libbytearraychecksum/algorithm/modsumbytearraychecksumparametersetedit.cpp:43
-#: controllers/view/poddecoder/podtableview.cpp:80
+#: controllers/view/libbytearraychecksum/algorithm/modsumbytearraychecksumparametersetedit.cpp:24
+#: controllers/view/poddecoder/podtableview.cpp:106
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Big-endian"
 msgstr "велика крајњост"
 
-#: controllers/view/libbytearraychecksum/algorithm/modsumbytearraychecksumparametersetedit.cpp:49
+#: controllers/view/libbytearraychecksum/algorithm/modsumbytearraychecksumparametersetedit.cpp:25
+#: controllers/view/poddecoder/podtableview.cpp:107
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Little-endian"
+msgstr "мала крајњост"
+
+#: controllers/view/libbytearraychecksum/algorithm/modsumbytearraychecksumparametersetedit.cpp:31
 #, kde-format
 msgctxt ""
 "@label:listbox byte order to use for decoding the bytes into integer values"
 msgid "Byte Order:"
 msgstr "Редослијед бајтова:"
 
-#: controllers/view/libbytearraychecksum/algorithm/modsumbytearraychecksumparametersetedit.cpp:52
+#: controllers/view/libbytearraychecksum/algorithm/modsumbytearraychecksumparametersetedit.cpp:34
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The byte order to use for decoding the bytes into integer values."
 msgstr "Редослијед бајтова при декодирању у цјелобројне вриједности."
 
-#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:84
-#, kde-format
-msgctxt "name of the hash algorithm"
-msgid "SHA-0"
-msgstr "СХА‑0"
+#: controllers/view/libbytearraychecksum/algorithm/nobytearraychecksumparametersetedit.cpp:21
+#: controllers/view/libbytearrayfilter/filter/nobytearrayfilterparametersetedit.cpp:21
+#, fuzzy, kde-format
+#| msgctxt "@title:group"
+#| msgid "Parameters"
+msgctxt "@info"
+msgid "No parameters"
+msgstr "Параметри"
 
-#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:85
-#, kde-format
-msgctxt "name of the hash algorithm"
-msgid "SHA-1"
-msgstr "СХА‑1"
-
-#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:86
-#, kde-format
-msgctxt "name of the hash algorithm"
-msgid "MD2"
-msgstr "МД2"
-
-#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:87
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:46
 #, kde-format
 msgctxt "name of the hash algorithm"
 msgid "MD4"
 msgstr "МД4"
 
-#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:88
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:48
 #, kde-format
 msgctxt "name of the hash algorithm"
 msgid "MD5"
 msgstr "МД5"
 
-#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:89
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:51
 #, kde-format
 msgctxt "name of the hash algorithm"
-msgid "RIPEMD160"
-msgstr "РИПЕМД‑160"
+msgid "SHA-1"
+msgstr "СХА‑1"
 
-#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:90
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:54
 #, kde-format
 msgctxt "name of the hash algorithm"
 msgid "SHA-224"
 msgstr "СХА‑224"
 
-#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:91
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:56
 #, kde-format
 msgctxt "name of the hash algorithm"
 msgid "SHA-256"
 msgstr "СХА‑256"
 
-#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:92
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:58
 #, kde-format
 msgctxt "name of the hash algorithm"
 msgid "SHA-384"
 msgstr "СХА‑384"
 
-#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:93
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:60
 #, kde-format
 msgctxt "name of the hash algorithm"
 msgid "SHA-512"
 msgstr "СХА‑512"
 
-#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:94
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:62
+#, fuzzy, kde-format
+#| msgctxt "name of the hash algorithm"
+#| msgid "SHA-224"
+msgctxt "name of the hash algorithm"
+msgid "SHA3-224"
+msgstr "СХА‑224"
+
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:64
+#, fuzzy, kde-format
+#| msgctxt "name of the hash algorithm"
+#| msgid "SHA-256"
+msgctxt "name of the hash algorithm"
+msgid "SHA3-256"
+msgstr "СХА‑256"
+
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:66
+#, fuzzy, kde-format
+#| msgctxt "name of the hash algorithm"
+#| msgid "SHA-384"
+msgctxt "name of the hash algorithm"
+msgid "SHA3-384"
+msgstr "СХА‑384"
+
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:68
+#, fuzzy, kde-format
+#| msgctxt "name of the hash algorithm"
+#| msgid "SHA-512"
+msgctxt "name of the hash algorithm"
+msgid "SHA3-512"
+msgstr "СХА‑512"
+
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:70
 #, kde-format
 msgctxt "name of the hash algorithm"
-msgid "Whirlpool"
-msgstr "вирлпул"
+msgid "Keccak-224"
+msgstr ""
 
-#: controllers/view/libbytearrayfilter/filter/andbytearrayfilter.cpp:33
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:72
+#, kde-format
+msgctxt "name of the hash algorithm"
+msgid "Keccak-256"
+msgstr ""
+
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:74
+#, kde-format
+msgctxt "name of the hash algorithm"
+msgid "Keccak-384"
+msgstr ""
+
+#: controllers/view/libbytearraychecksum/bytearraychecksumalgorithmfactory.cpp:76
+#, kde-format
+msgctxt "name of the hash algorithm"
+msgid "Keccak-512"
+msgstr ""
+
+#: controllers/view/libbytearrayfilter/filter/andbytearrayfilter.cpp:20
 #, kde-format
 msgctxt "name of the filter; it does a logic AND operation"
 msgid "operand AND data"
 msgstr "операнд И податак"
 
-#: controllers/view/libbytearrayfilter/filter/invertbytearrayfilter.cpp:33
+#: controllers/view/libbytearrayfilter/filter/invertbytearrayfilter.cpp:17
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "name of the filter; it switches all bits from 0 to 1 and 1 to 0 "
@@ -911,31 +1105,31 @@ msgctxt ""
 msgid "INVERT data"
 msgstr "ИЗВРНИ податак"
 
-#: controllers/view/libbytearrayfilter/filter/operandbytearrayfilterparametersetedit.cpp:45
+#: controllers/view/libbytearrayfilter/filter/operandbytearrayfilterparametersetedit.cpp:27
 #, kde-format
 msgctxt "@label:textbox operand to the arithmetic filter function"
 msgid "Operand:"
 msgstr "Операнд:"
 
-#: controllers/view/libbytearrayfilter/filter/operandbytearrayfilterparametersetedit.cpp:51
+#: controllers/view/libbytearrayfilter/filter/operandbytearrayfilterparametersetedit.cpp:37
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The operand to do the operation with."
 msgstr "Операнд којим се врши поступак."
 
-#: controllers/view/libbytearrayfilter/filter/operandbytearrayfilterparametersetedit.cpp:54
+#: controllers/view/libbytearrayfilter/filter/operandbytearrayfilterparametersetedit.cpp:40
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Enter an operand, or select a previous operand from the list."
 msgstr "Унесите операнд, или изаберите један од претходних са списка."
 
-#: controllers/view/libbytearrayfilter/filter/operandbytearrayfilterparametersetedit.cpp:62
+#: controllers/view/libbytearrayfilter/filter/operandbytearrayfilterparametersetedit.cpp:48
 #, kde-format
 msgctxt "@option:check"
 msgid "Align at end:"
 msgstr "Равнај на крају:"
 
-#: controllers/view/libbytearrayfilter/filter/operandbytearrayfilterparametersetedit.cpp:67
+#: controllers/view/libbytearrayfilter/filter/operandbytearrayfilterparametersetedit.cpp:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -945,19 +1139,19 @@ msgstr ""
 "Одређује да ли ће се поступак поравнати према крају података умјесто према "
 "почетку."
 
-#: controllers/view/libbytearrayfilter/filter/operandbytearrayfilterparametersetedit.cpp:70
+#: controllers/view/libbytearrayfilter/filter/operandbytearrayfilterparametersetedit.cpp:58
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "If set, the operation will be aligned to the end of the data."
 msgstr "Ако је попуњено, поступак ће се поравнати на крају података."
 
-#: controllers/view/libbytearrayfilter/filter/orbytearrayfilter.cpp:33
+#: controllers/view/libbytearrayfilter/filter/orbytearrayfilter.cpp:20
 #, kde-format
 msgctxt "name of the filter; it does a logic OR operation"
 msgid "operand OR data"
 msgstr "операнд ИЛИ податак"
 
-#: controllers/view/libbytearrayfilter/filter/reversebytearrayfilter.cpp:33
+#: controllers/view/libbytearrayfilter/filter/reversebytearrayfilter.cpp:20
 #, kde-format
 msgctxt ""
 "name of the filter; it changes the order of the bytes/bits to backwards, so "
@@ -965,19 +1159,19 @@ msgctxt ""
 msgid "REVERSE data"
 msgstr "ОБРНИ податак"
 
-#: controllers/view/libbytearrayfilter/filter/reversebytearrayfilterparametersetedit.cpp:43
+#: controllers/view/libbytearrayfilter/filter/reversebytearrayfilterparametersetedit.cpp:25
 #, kde-format
 msgctxt "@option:check"
 msgid "Reverse also bits:"
 msgstr "Обрни и битове:"
 
-#: controllers/view/libbytearrayfilter/filter/reversebytearrayfilterparametersetedit.cpp:48
+#: controllers/view/libbytearrayfilter/filter/reversebytearrayfilterparametersetedit.cpp:32
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "If set, the bits are arranged in reverse order as well."
 msgstr "Ако је попуњено, и битовима се обрће редослијед."
 
-#: controllers/view/libbytearrayfilter/filter/rotatebytearrayfilter.cpp:39
+#: controllers/view/libbytearrayfilter/filter/rotatebytearrayfilter.cpp:24
 #, kde-format
 msgctxt ""
 "name of the filter; it moves the bits and pushes the ones over the end to "
@@ -985,31 +1179,31 @@ msgctxt ""
 msgid "ROTATE data"
 msgstr "РОТИРАЈ податак"
 
-#: controllers/view/libbytearrayfilter/filter/rotatebytearrayfilterparametersetedit.cpp:46
+#: controllers/view/libbytearrayfilter/filter/rotatebytearrayfilterparametersetedit.cpp:32
 #, kde-format
 msgctxt "@label:spinbox number of bytes the movement is done within"
 msgid "&Group size (bytes):"
 msgstr "Величина &групе (бајтова):"
 
-#: controllers/view/libbytearrayfilter/filter/rotatebytearrayfilterparametersetedit.cpp:49
+#: controllers/view/libbytearrayfilter/filter/rotatebytearrayfilterparametersetedit.cpp:35
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The number of bytes within which each movement is made."
 msgstr "Број бајтова унутар којих се извршава сваки покрет."
 
-#: controllers/view/libbytearrayfilter/filter/rotatebytearrayfilterparametersetedit.cpp:53
+#: controllers/view/libbytearrayfilter/filter/rotatebytearrayfilterparametersetedit.cpp:39
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Control the number of bytes within which each movement is made."
 msgstr "Одређује број бајтова унутар којих се извршава сваки покрет."
 
-#: controllers/view/libbytearrayfilter/filter/rotatebytearrayfilterparametersetedit.cpp:65
+#: controllers/view/libbytearrayfilter/filter/rotatebytearrayfilterparametersetedit.cpp:53
 #, kde-format
 msgctxt "@label:spinbox width (in number of bits) the bits are moved"
 msgid "S&hift width (bits):"
 msgstr "Ширина &помака (битова):"
 
-#: controllers/view/libbytearrayfilter/filter/rotatebytearrayfilterparametersetedit.cpp:68
+#: controllers/view/libbytearrayfilter/filter/rotatebytearrayfilterparametersetedit.cpp:56
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1019,7 +1213,7 @@ msgstr ""
 "Одређује ширину помака. Позитивни бројеви помијерају битове удесно, "
 "негативни улијево."
 
-#: controllers/view/libbytearrayfilter/filter/rotatebytearrayfilterparametersetedit.cpp:72
+#: controllers/view/libbytearrayfilter/filter/rotatebytearrayfilterparametersetedit.cpp:60
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1029,28 +1223,157 @@ msgstr ""
 "Одређује ширину помака. Позитивни бројеви помијерају битове удесно, "
 "негативни улијево."
 
-#: controllers/view/libbytearrayfilter/filter/shiftbytearrayfilter.cpp:40
+#: controllers/view/libbytearrayfilter/filter/shiftbytearrayfilter.cpp:25
 #, kde-format
 msgctxt "name of the filter; it moves the bits, setting freed ones to zero"
 msgid "SHIFT data"
 msgstr "ПОМЈЕРИ податак"
 
 # well-spelled: КСИЛИ
-#: controllers/view/libbytearrayfilter/filter/xorbytearrayfilter.cpp:33
+#: controllers/view/libbytearrayfilter/filter/xorbytearrayfilter.cpp:20
 #, kde-format
 msgctxt "name of the filter; it does a logic XOR operation"
 msgid "operand XOR data"
 msgstr "операнд КСИЛИ податак"
 
-#: controllers/view/libfinddialog/abstractfinddialog.cpp:88
-#: controllers/view/search/searchcontroller.cpp:120
-#: controllers/view/search/searchcontroller.cpp:126
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/binary8codec.cpp:19
+#, kde-format
+msgctxt "@label:textbox encoding of one byte as value in the binary format"
+msgid "Binary 8-bit"
+msgstr "бинарно 8‑битно"
+
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/char8codec.cpp:22
+#, kde-format
+msgctxt "@label:textbox encoding of one byte as character"
+msgid "Character 8-bit"
+msgstr "знаковно 8‑битно"
+
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/float32codec.cpp:19
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Float 32-bit"
+msgstr "покретно 32‑битно"
+
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/float64codec.cpp:19
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Float 64-bit"
+msgstr "покретно 64‑битно"
+
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/hexadecimal8codec.cpp:19
+#, kde-format
+msgctxt ""
+"@label:textbox encoding of one byte as value in the hexadecimal format"
+msgid "Hexadecimal 8-bit"
+msgstr "хексадекадно 8‑битно"
+
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/octal8codec.cpp:19
+#, kde-format
+msgctxt "@label:textbox encoding of one byte as value in the octal format"
+msgid "Octal 8-bit"
+msgstr "октално 8‑битно"
+
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/sint16codec.cpp:19
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Signed 16-bit"
+msgstr "означено 16‑битно"
+
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/sint32codec.cpp:19
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Signed 32-bit"
+msgstr "означено 32‑битно"
+
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/sint64codec.cpp:19
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Signed 64-bit"
+msgstr "означено 64‑битно"
+
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/sint8codec.cpp:19
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Signed 8-bit"
+msgstr "означено 8‑битно"
+
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/uint16codec.cpp:19
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Unsigned 16-bit"
+msgstr "неозначено 16‑битно"
+
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/uint32codec.cpp:19
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Unsigned 32-bit"
+msgstr "неозначено 32‑битно"
+
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/uint64codec.cpp:19
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Unsigned 64-bit"
+msgstr "неозначено 64‑битно"
+
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/uint8codec.cpp:19
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Unsigned 8-bit"
+msgstr "неозначено 8‑битно"
+
+#: controllers/view/libdatatypecodecs/utf16codec.cpp:23
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "UTF-16:"
+msgctxt "@label:textbox"
+msgid "UTF-16"
+msgstr "УТФ‑16:"
+
+# >! Wrong context marker.
+# >> @item:inlistbox
+#: controllers/view/libdatatypecodecs/utf8codec.cpp:21
+#, kde-format
+msgctxt "@label:textbox"
+msgid "UTF-8"
+msgstr "УТФ‑8"
+
+#: controllers/view/libfinddialog/abstractfinddialog.cpp:69
+#: controllers/view/search/searchcontroller.cpp:114
+#: controllers/view/search/searchcontroller.cpp:122
 #, kde-format
 msgctxt "@title:window"
 msgid "Find"
 msgstr "Тражење"
 
-#: controllers/view/libfinddialog/abstractfinddialog.cpp:100
+#: controllers/view/libfinddialog/abstractfinddialog.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1060,19 +1383,19 @@ msgstr ""
 "Унесите бајтове за тражење, или изаберите неке од претходно тражених са "
 "списка."
 
-#: controllers/view/libfinddialog/abstractfinddialog.cpp:118
+#: controllers/view/libfinddialog/abstractfinddialog.cpp:99
 #, kde-format
 msgctxt "@title:group"
 msgid "Options"
 msgstr "Опције"
 
-#: controllers/view/libfinddialog/abstractfinddialog.cpp:123
+#: controllers/view/libfinddialog/abstractfinddialog.cpp:104
 #, kde-format
 msgctxt "@option:check"
 msgid "C&ase sensitive"
 msgstr "&Разликуј величину слова"
 
-#: controllers/view/libfinddialog/abstractfinddialog.cpp:124
+#: controllers/view/libfinddialog/abstractfinddialog.cpp:105
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1082,49 +1405,49 @@ msgstr ""
 "Разликовање величине слова: образац <tt>Пера</tt> неће поклопити <tt>пера</"
 "tt> или <tt>ПЕРА</tt>, већ само тачно <tt>Пера</tt>."
 
-#: controllers/view/libfinddialog/abstractfinddialog.cpp:126
+#: controllers/view/libfinddialog/abstractfinddialog.cpp:107
 #, kde-format
 msgctxt "@option:check"
 msgid "&Whole words only"
 msgstr "Само &цијеле речи"
 
-#: controllers/view/libfinddialog/abstractfinddialog.cpp:127
+#: controllers/view/libfinddialog/abstractfinddialog.cpp:108
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Require word boundaries in both ends of a match to succeed."
 msgstr "Захтијева границе речи на оба краја да би поклапање успјело."
 
-#: controllers/view/libfinddialog/abstractfinddialog.cpp:129
+#: controllers/view/libfinddialog/abstractfinddialog.cpp:110
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Start searching at the current cursor location rather than at the top."
 msgstr "Тражење почиње од текућег положаја курсора умјесто од врха."
 
-#: controllers/view/libfinddialog/abstractfinddialog.cpp:132
+#: controllers/view/libfinddialog/abstractfinddialog.cpp:113
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Replace backwards."
 msgstr "Замјењује се уназад."
 
-#: controllers/view/libfinddialog/abstractfinddialog.cpp:133
+#: controllers/view/libfinddialog/abstractfinddialog.cpp:114
 #, kde-format
 msgctxt "@option:check"
 msgid "&Selected bytes"
 msgstr "&Изабрани бајтови"
 
-#: controllers/view/libfinddialog/abstractfinddialog.cpp:134
+#: controllers/view/libfinddialog/abstractfinddialog.cpp:115
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Only search within the current selection."
 msgstr "Тражи само унутар текућег избора."
 
-#: controllers/view/overwritemode/overwritemodecontroller.cpp:40
+#: controllers/view/overwritemode/overwritemodecontroller.cpp:24
 #, kde-format
 msgctxt "@option:check set the view into overwrite mode"
 msgid "Overwr&ite Mode"
 msgstr "Режим пре&брисавања"
 
-#: controllers/view/overwritemode/overwritemodecontroller.cpp:43
+#: controllers/view/overwritemode/overwritemodecontroller.cpp:27
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1134,62 +1457,86 @@ msgstr ""
 "Изаберите желите ли да се унос умеће у постојеће податке, или да их "
 "пребрисује."
 
-#: controllers/view/poddecoder/poddecodertool.cpp:95
-#: controllers/view/poddecoder/poddecodertoolviewfactory.cpp:38
+#: controllers/view/poddecoder/poddecodertool.cpp:93
+#: controllers/view/poddecoder/poddecodertoolviewfactory.cpp:25
 #, kde-format
 msgctxt "@title:window"
 msgid "Decoding Table"
 msgstr "Табела декодирања"
 
-#: controllers/view/poddecoder/poddecodertool.cpp:160
-#, kde-format
-msgctxt "@label:textbox"
-msgid "UTF-16:"
-msgstr "УТФ‑16:"
-
-#: controllers/view/poddecoder/poddecodertool.cpp:276
-#, kde-format
-msgctxt "Edited as %datatype"
+#: controllers/view/poddecoder/poddecodertool.cpp:308
+#, fuzzy, kde-format
+#| msgctxt "Edited as %datatype"
+#| msgid "Edited as %1"
+msgctxt "@item Edited as datatype"
 msgid "Edited as %1"
 msgstr "Уређено као %1"
 
-#: controllers/view/poddecoder/podtablemodel.cpp:164
+#: controllers/view/poddecoder/poddecodertool.cpp:317
+#, fuzzy, kde-format
+#| msgctxt "Edited as %datatype"
+#| msgid "Edited as %1"
+msgctxt "@info Edited as datatype"
+msgid "Edited as %1"
+msgstr "Уређено као %1"
+
+#: controllers/view/poddecoder/podtablemodel.cpp:148
 #, kde-format
 msgctxt "@title:column name of the datatype"
 msgid "Type"
 msgstr "тип"
 
-#: controllers/view/poddecoder/podtablemodel.cpp:165
+#: controllers/view/poddecoder/podtablemodel.cpp:149
 #, kde-format
 msgctxt "@title:column value of the bytes for the datatype"
 msgid "Value"
 msgstr "вриједност"
 
-#: controllers/view/poddecoder/podtablemodel.cpp:171
+#: controllers/view/poddecoder/podtablemodel.cpp:155
 #, kde-format
 msgctxt "@info:tooltip for column Type"
 msgid "The type of data"
 msgstr "Тип података."
 
-#: controllers/view/poddecoder/podtablemodel.cpp:173
+#: controllers/view/poddecoder/podtablemodel.cpp:157
 #, kde-format
 msgctxt "@info:tooltip for column Value"
 msgid "The value of the bytes for the datatype"
 msgstr "Вриједност бајтова за тип података."
 
-#: controllers/view/poddecoder/podtableview.cpp:87
+#: controllers/view/poddecoder/podtableview.cpp:51
+#: controllers/view/structures/structureview.cpp:86
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "&Edit..."
+msgctxt "@action:inmenu"
+msgid "Edit"
+msgstr "&Уреди..."
+
+# >> @info:status
+#: controllers/view/poddecoder/podtableview.cpp:60
+#: controllers/view/stringsextract/stringsextractview.cpp:79
+#: controllers/view/structures/structureview.cpp:102
+#, fuzzy, kde-format
+#| msgctxt "@info:status offset value not available"
+#| msgid "Selection: -"
+msgctxt "@action:inmenu"
+msgid "Select in View"
+msgstr "избор: -"
+
+#: controllers/view/poddecoder/podtableview.cpp:113
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The byte order to use for decoding the bytes."
 msgstr "Редослијед бајтова који се користи за декодирање."
 
-#: controllers/view/poddecoder/podtableview.cpp:91
+#: controllers/view/poddecoder/podtableview.cpp:117
 #, kde-format
 msgctxt "@option:check"
 msgid "Unsigned as hexadecimal:"
 msgstr "Неозначени као хексадекадни:"
 
-#: controllers/view/poddecoder/podtableview.cpp:101
+#: controllers/view/poddecoder/podtableview.cpp:126
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1199,7 +1546,7 @@ msgstr ""
 "Одређује да ли ће се вриједности неозначених цјелобројних типова приказивати "
 "хексадекадно умјесто декадно."
 
-#: controllers/view/poddecoder/podtableview.cpp:133
+#: controllers/view/poddecoder/podtableview.cpp:173
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1209,19 +1556,19 @@ msgstr ""
 "<para>Нова вредност тражи <emphasis>мање</emphasis> бајтова (%1 умјесто %2)."
 "</para><para>Задржати или уклонити неискоришћене бајтове?</para>"
 
-#: controllers/view/poddecoder/podtableview.cpp:138
+#: controllers/view/poddecoder/podtableview.cpp:178
 #, kde-format
 msgctxt "@action:button keep the unused bytes"
 msgid "&Keep"
 msgstr "&Задржи"
 
-#: controllers/view/poddecoder/podtableview.cpp:141
+#: controllers/view/poddecoder/podtableview.cpp:181
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep the unused bytes with their old values."
 msgstr "Задржите неискоришћене бајтове на старим вриједностима."
 
-#: controllers/view/poddecoder/podtableview.cpp:149
+#: controllers/view/poddecoder/podtableview.cpp:198
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1232,169 +1579,54 @@ msgstr ""
 "</para><para>Пребрисати бајтове у наставку или уметнути нове по потреби?</"
 "para>"
 
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/binary8codec.cpp:34
-#, kde-format
-msgctxt "@label:textbox encoding of one byte as value in the binary format"
-msgid "Binary 8-bit"
-msgstr "бинарно 8‑битно"
-
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/char8codec.cpp:37
-#, kde-format
-msgctxt "@label:textbox encoding of one byte as character"
-msgid "Character 8-bit"
-msgstr "знаковно 8‑битно"
-
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/float32codec.cpp:34
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Float 32-bit"
-msgstr "покретно 32‑битно"
-
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/float64codec.cpp:34
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Float 64-bit"
-msgstr "покретно 64‑битно"
-
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/hexadecimal8codec.cpp:34
-#, kde-format
-msgctxt ""
-"@label:textbox encoding of one byte as value in the hexadecimal format"
-msgid "Hexadecimal 8-bit"
-msgstr "хексадекадно 8‑битно"
-
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/octal8codec.cpp:34
-#, kde-format
-msgctxt "@label:textbox encoding of one byte as value in the octal format"
-msgid "Octal 8-bit"
-msgstr "октално 8‑битно"
-
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/sint16codec.cpp:34
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Signed 16-bit"
-msgstr "означено 16‑битно"
-
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/sint32codec.cpp:34
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Signed 32-bit"
-msgstr "означено 32‑битно"
-
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/sint64codec.cpp:34
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Signed 64-bit"
-msgstr "означено 64‑битно"
-
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/sint8codec.cpp:34
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Signed 8-bit"
-msgstr "означено 8‑битно"
-
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/uint16codec.cpp:34
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Unsigned 16-bit"
-msgstr "неозначено 16‑битно"
-
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/uint32codec.cpp:34
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Unsigned 32-bit"
-msgstr "неозначено 32‑битно"
-
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/uint64codec.cpp:34
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Unsigned 64-bit"
-msgstr "неозначено 64‑битно"
-
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/uint8codec.cpp:34
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Unsigned 8-bit"
-msgstr "неозначено 8‑битно"
-
-# >! Wrong context marker.
-# >> @item:inlistbox
-#: controllers/view/poddecoder/typecodecs/utf8codec.cpp:36
-#, kde-format
-msgctxt "@label:textbox"
-msgid "UTF-8"
-msgstr "УТФ‑8"
-
-#: controllers/view/print/printtool.cpp:80
-#: controllers/view/print/printtool.cpp:176
+#: controllers/view/print/printtool.cpp:282
+#: controllers/view/print/printtool.cpp:312
 #, kde-format
 msgctxt "@title:window"
 msgid "Print Byte Array %1"
 msgstr "Штампање низа бајтова %1"
 
-#: controllers/view/print/printtool.cpp:103
+#: controllers/view/print/printtool.cpp:307
+#, kde-format
+msgctxt "@info"
+msgid "Could not print."
+msgstr "Не могу да штампам."
+
+#: controllers/view/print/printtool.cpp:343
 #, kde-format
 msgctxt "in the header of the printed page, e.g. Page 2 of 20"
 msgid "Page %p of %P"
 msgstr "Страница %p од %P"
 
 # пол-корисника
-#: controllers/view/print/printtool.cpp:109
+#: controllers/view/print/printtool.cpp:349
 #, kde-format
 msgctxt "in the footer of the printed page, e.g. Printed by: Joe User"
 msgid "Printed by: %U"
 msgstr "Одштампао: %U"
 
-#: controllers/view/print/printtool.cpp:174
-#, kde-format
-msgctxt "@info"
-msgid "Could not print."
-msgstr "Не могу да штампам."
-
-#: controllers/view/replace/replacecontroller.cpp:87
-#: controllers/view/replace/replacecontroller.cpp:101
+#: controllers/view/replace/replacecontroller.cpp:74
+#: controllers/view/replace/replacecontroller.cpp:90
 #, kde-format
 msgctxt "@title:window"
 msgid "Replace"
 msgstr "Замјена"
 
-#: controllers/view/replace/replacecontroller.cpp:89
-#: controllers/view/replace/replacecontroller.cpp:103
+#: controllers/view/replace/replacecontroller.cpp:78
+#, kde-format
+msgctxt "@info"
+msgid "Replace pattern not found in byte array."
+msgstr "Образац за замјену није нађен у низу бајтова."
+
+#: controllers/view/replace/replacecontroller.cpp:81
+#: controllers/view/replace/replacecontroller.cpp:92
 #, kde-format
 msgctxt "@info"
 msgid "No replacements made."
 msgstr "Ништа није замијењено."
 
-#: controllers/view/replace/replacecontroller.cpp:90
-#: controllers/view/replace/replacecontroller.cpp:104
+#: controllers/view/replace/replacecontroller.cpp:82
+#: controllers/view/replace/replacecontroller.cpp:93
 #, kde-format
 msgctxt "@info"
 msgid "1 replacement made."
@@ -1404,45 +1636,39 @@ msgstr[1] "Извршене %1 замјене."
 msgstr[2] "Извршено %1 замјена."
 msgstr[3] "Извршена једна замјена."
 
-#: controllers/view/replace/replacecontroller.cpp:93
-#, kde-format
-msgctxt "@info"
-msgid "Replace pattern not found in byte array."
-msgstr "Образац за замјену није нађен у низу бајтова."
-
-#: controllers/view/replace/replacecontroller.cpp:106
-#: controllers/view/search/searchcontroller.cpp:128
+#: controllers/view/replace/replacecontroller.cpp:95
+#: controllers/view/search/searchcontroller.cpp:124
 #, kde-kuit-format
 msgctxt "@info"
 msgid "End of byte array reached.<nl/>Continue from the beginning?"
 msgstr "Достигнут крај низа бајтова.<nl/>Наставити од почетка?"
 
-#: controllers/view/replace/replacecontroller.cpp:107
-#: controllers/view/search/searchcontroller.cpp:129
+#: controllers/view/replace/replacecontroller.cpp:96
+#: controllers/view/search/searchcontroller.cpp:125
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Beginning of byte array reached.<nl/>Continue from the end?"
 msgstr "Достигнут почетак низа бајтова.<nl/>Наставити с краја?"
 
-#: controllers/view/replace/replacedialog.cpp:43
+#: controllers/view/replace/replacedialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Replace Bytes"
 msgstr "Замјена бајтова"
 
-#: controllers/view/replace/replacedialog.cpp:45
+#: controllers/view/replace/replacedialog.cpp:32
 #, kde-format
 msgctxt "@action;button"
 msgid "&Replace"
 msgstr "&Замијени"
 
-#: controllers/view/replace/replacedialog.cpp:47
+#: controllers/view/replace/replacedialog.cpp:34
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Start replace"
 msgstr "Започни замјену"
 
-#: controllers/view/replace/replacedialog.cpp:49
+#: controllers/view/replace/replacedialog.cpp:36
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1454,13 +1680,13 @@ msgstr ""
 "сте унијели изнад у низу бајтова, и свако појављивање замјењује се бајтовима "
 "за замјену."
 
-#: controllers/view/replace/replacedialog.cpp:57
+#: controllers/view/replace/replacedialog.cpp:44
 #, kde-format
 msgctxt "@title:group"
 msgid "Replace With"
 msgstr "Замјена"
 
-#: controllers/view/replace/replacedialog.cpp:64
+#: controllers/view/replace/replacedialog.cpp:51
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1470,73 +1696,73 @@ msgstr ""
 "Унесите бајтове којима се смјењује, или изаберите неке од претходно "
 "смјењиваних са списка."
 
-#: controllers/view/replace/replacedialog.cpp:73
+#: controllers/view/replace/replacedialog.cpp:60
 #, kde-format
 msgctxt "@option:check"
 msgid "&Prompt on replace"
 msgstr "&Питај за замјену"
 
-#: controllers/view/replace/replacedialog.cpp:74
+#: controllers/view/replace/replacedialog.cpp:61
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Ask before replacing each match found."
 msgstr "Питај прије замјене сваког пронађеног поклапања."
 
-#: controllers/view/replace/replaceprompt.cpp:38
+#: controllers/view/replace/replaceprompt.cpp:22
 #, kde-format
 msgctxt "@title:window prompt for iterative replacement"
 msgid "Replace"
 msgstr "Замјена"
 
-#: controllers/view/replace/replaceprompt.cpp:42
+#: controllers/view/replace/replaceprompt.cpp:26
 #, kde-format
 msgctxt "@action:button"
 msgid "Replace &All"
 msgstr "Замијени &све"
 
-#: controllers/view/replace/replaceprompt.cpp:45
+#: controllers/view/replace/replaceprompt.cpp:30
 #, kde-format
 msgctxt "@action:button"
 msgid "&Skip"
 msgstr "&Прескочи"
 
-#: controllers/view/replace/replaceprompt.cpp:48
+#: controllers/view/replace/replaceprompt.cpp:34
 #, kde-format
 msgctxt "@action:button"
 msgid "Replace"
 msgstr "Замијени"
 
-#: controllers/view/replace/replacetool.cpp:54
+#: controllers/view/replace/replacetool.cpp:49
 #, kde-format
 msgctxt "@title"
 msgid "Replace"
 msgstr "Замјена"
 
-#: controllers/view/search/searchcontroller.cpp:121
+#: controllers/view/search/searchcontroller.cpp:115
 #, kde-format
 msgctxt "@info"
 msgid "Search key not found in byte array."
 msgstr "Кључ за тражење није нађен у низу бајтова."
 
-#: controllers/view/search/searchdialog.cpp:36
+#: controllers/view/search/searchdialog.cpp:26
 #, kde-format
 msgctxt "@title:window"
 msgid "Find Bytes"
 msgstr "Тражење бајтова"
 
-#: controllers/view/search/searchdialog.cpp:38
+#: controllers/view/search/searchdialog.cpp:28
 #, kde-format
 msgctxt "@action:button"
 msgid "&Find"
 msgstr "&Нађи"
 
-#: controllers/view/search/searchdialog.cpp:40
+#: controllers/view/search/searchdialog.cpp:30
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Start searching"
 msgstr "Започни тражење"
 
-#: controllers/view/search/searchdialog.cpp:42
+#: controllers/view/search/searchdialog.cpp:32
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1546,57 +1772,57 @@ msgstr ""
 "Кликом на дугме <interface>Нађи</interface> почиње тражење бајтова које сте "
 "унијели изнад кроз низ бајтова."
 
-#: controllers/view/search/searchtool.cpp:58
+#: controllers/view/search/searchtool.cpp:51
 #, kde-format
 msgctxt "@title"
 msgid "Search"
 msgstr "Претрага"
 
-#: controllers/view/selectrange/selectrangecontroller.cpp:47
+#: controllers/view/selectrange/selectrangecontroller.cpp:31
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "&Select range..."
 msgctxt "@action:inmenu"
-msgid "&Select Range..."
+msgid "&Select Range…"
 msgstr "&Изабери опсег..."
 
-#: controllers/view/selectrange/selectrangetool.cpp:75
+#: controllers/view/selectrange/selectrangetool.cpp:59
 #, kde-format
 msgctxt "@title:window of the tool to select a range"
 msgid "Select"
 msgstr "Избор опсега"
 
-#: controllers/view/selectrange/selectrangeview.cpp:55
+#: controllers/view/selectrange/selectrangeview.cpp:59
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Start offset:"
 msgstr "Почетни помак:"
 
-#: controllers/view/selectrange/selectrangeview.cpp:75
+#: controllers/view/selectrange/selectrangeview.cpp:79
 #, kde-format
 msgctxt "@label:listbox"
 msgid "End offset:"
 msgstr "Крајњи помак:"
 
-#: controllers/view/selectrange/selectrangeview.cpp:95
+#: controllers/view/selectrange/selectrangeview.cpp:105
 #, kde-format
 msgctxt "@option:check"
 msgid "End relative"
 msgstr "Крај је релативан"
 
-#: controllers/view/selectrange/selectrangeview.cpp:119
+#: controllers/view/selectrange/selectrangeview.cpp:123
 #, kde-format
 msgctxt "@action:button"
 msgid "&Select"
 msgstr "&Изабери"
 
-#: controllers/view/selectrange/selectrangeview.cpp:122
+#: controllers/view/selectrange/selectrangeview.cpp:126
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the range."
 msgstr "Изаберите опсег."
 
-#: controllers/view/selectrange/selectrangeview.cpp:124
+#: controllers/view/selectrange/selectrangeview.cpp:128
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1606,44 +1832,92 @@ msgstr ""
 "Кликом на дугме <interface>Изабери</interface> курсор ће бити премјештен "
 "кроз документ на, или за, помак који сте изабрали."
 
-#: controllers/view/stringsextract/containedstringtablemodel.cpp:104
+#: controllers/view/stringsextract/containedstringtablemodel.cpp:116
 #, kde-format
 msgctxt "@title:column offset of the extracted string"
 msgid "Offset"
 msgstr "помак"
 
-#: controllers/view/stringsextract/containedstringtablemodel.cpp:105
+#: controllers/view/stringsextract/containedstringtablemodel.cpp:117
 #, kde-format
 msgctxt "@title:column string extracted from the byte array"
 msgid "String"
 msgstr "ниска"
 
-#: controllers/view/stringsextract/stringsextracttool.cpp:65
+#: controllers/view/stringsextract/stringsextracttool.cpp:52
 #, kde-format
 msgctxt "@title:window of the tool to extract strings"
 msgid "Strings"
 msgstr "Ниске"
 
-#: controllers/view/stringsextract/stringsextracttoolviewfactory.cpp:38
+#: controllers/view/stringsextract/stringsextracttoolviewfactory.cpp:25
 #, kde-format
 msgctxt "@title:window"
 msgid "Strings"
 msgstr "Ниске"
 
-#: controllers/view/stringsextract/stringsextractview.cpp:61
+#: controllers/view/stringsextract/stringsextractview.cpp:54
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Copies the selected strings to the clipboard."
+msgstr "Копира изабране ниске у клипборд."
+
+#: controllers/view/stringsextract/stringsextractview.cpp:56
+#, kde-kuit-format
+msgctxt "@info:whatsthis"
+msgid ""
+"If you press the <interface>Copy</interface> button, all strings you "
+"selected in the list are copied to the clipboard."
+msgstr ""
+"Кликом на дугме <interface>Копирај</interface> биће копиране у клипборд све "
+"изабране ниске са списка."
+
+#: controllers/view/stringsextract/stringsextractview.cpp:62
+#, fuzzy, kde-format
+#| msgid "&Show"
+msgctxt "@action:button"
+msgid "Show"
+msgstr "&Прикажи"
+
+#: controllers/view/stringsextract/stringsextractview.cpp:64
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Shows the selected string in the view."
+msgstr "Приказује изабране ниске."
+
+# >! ui: Go to --> Show
+#: controllers/view/stringsextract/stringsextractview.cpp:66
+#, kde-kuit-format
+msgctxt "@info:whatsthis"
+msgid ""
+"If you press the <interface>Go to</interface> button, the string which was "
+"last selected is marked and shown in the view."
+msgstr ""
+"Кликом на дугме <interface>Прикажи</interface>, обиљежава се и доводи у "
+"приказ посљедња изабрана ниска."
+
+#: controllers/view/stringsextract/stringsextractview.cpp:81
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Shows the selected string in the view."
+msgctxt "@info:tooltip"
+msgid "Selects the selected string in the view."
+msgstr "Приказује изабране ниске."
+
+#: controllers/view/stringsextract/stringsextractview.cpp:99
 #, kde-format
 msgctxt ""
 "@label:spinbox minimum length for consecutive chars to be seen as a string"
 msgid "Minimum length:"
 msgstr "Најмања дужина:"
 
-#: controllers/view/stringsextract/stringsextractview.cpp:73
+#: controllers/view/stringsextract/stringsextractview.cpp:111
 #, kde-format
 msgctxt "@action:button extract the strings from the byte array"
 msgid "&Extract"
 msgstr "&Извуци"
 
-#: controllers/view/stringsextract/stringsextractview.cpp:76
+#: controllers/view/stringsextract/stringsextractview.cpp:114
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1651,7 +1925,7 @@ msgid ""
 "below."
 msgstr "Налази ниске садржане у изабраном опсегу и набраја их у приказу испод."
 
-#: controllers/view/stringsextract/stringsextractview.cpp:78
+#: controllers/view/stringsextract/stringsextractview.cpp:116
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1663,67 +1937,52 @@ msgstr ""
 "задате најмање дужине у изабраном опсегу. Нађене ниске биће набројане у "
 "доњем приказу."
 
-#: controllers/view/stringsextract/stringsextractview.cpp:92
+#: controllers/view/stringsextract/stringsextractview.cpp:127
 #, kde-format
 msgctxt "@label:lineedit filter term for displayed strings"
 msgid "Filter:"
 msgstr "Филтер:"
 
-#: controllers/view/stringsextract/stringsextractview.cpp:97
-#, kde-format
+#: controllers/view/stringsextract/stringsextractview.cpp:131
+#, fuzzy, kde-format
+#| msgid "Enter a term to limit the list."
+msgctxt "@info:placeholder"
 msgid "Enter a term to limit the list."
 msgstr "Унесите израз за ограничавање списка."
 
-#: controllers/view/stringsextract/stringsextractview.cpp:147
+#: controllers/view/stringsextract/stringsextractview.cpp:183
+#, fuzzy, kde-format
+#| msgctxt "@title:window of the tool to extract strings"
+#| msgid "Strings"
+msgctxt "@info"
+msgid "No strings"
+msgstr "Ниске"
+
+#: controllers/view/stringsextract/stringsextractview.cpp:370
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "No bytes converted."
+msgctxt "@info"
+msgid "No strings extracted."
+msgstr "Није претворен ниједан бајт."
+
+#: controllers/view/stringsextract/stringsextractview.cpp:371
 #, kde-format
-msgid "C&opy"
-msgstr "&Копирај"
+msgctxt "@info"
+msgid "1 string extracted."
+msgid_plural "%1 strings extracted."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
 
-#: controllers/view/stringsextract/stringsextractview.cpp:150
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Copies the selected strings to the clipboard."
-msgstr "Копира изабране ниске у клипборд."
-
-#: controllers/view/stringsextract/stringsextractview.cpp:152
-#, kde-kuit-format
-msgctxt "@info:whatsthis"
-msgid ""
-"If you press the <interface>Copy</interface> button, all strings you "
-"selected in the list are copied to the clipboard."
-msgstr ""
-"Кликом на дугме <interface>Копирај</interface> биће копиране у клипборд све "
-"изабране ниске са списка."
-
-#: controllers/view/stringsextract/stringsextractview.cpp:162
-#, kde-format
-msgid "&Show"
-msgstr "&Прикажи"
-
-#: controllers/view/stringsextract/stringsextractview.cpp:165
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Shows the selected string in the view."
-msgstr "Приказује изабране ниске."
-
-# >! ui: Go to --> Show
-#: controllers/view/stringsextract/stringsextractview.cpp:167
-#, kde-kuit-format
-msgctxt "@info:whatsthis"
-msgid ""
-"If you press the <interface>Go to</interface> button, the string which was "
-"last selected is marked and shown in the view."
-msgstr ""
-"Кликом на дугме <interface>Прикажи</interface>, обиљежава се и доводи у "
-"приказ посљедња изабрана ниска."
-
-#: controllers/view/structures/datatypes/array/complexarraydata.cpp:110
+#: controllers/view/structures/datatypes/array/complexarraydata.cpp:104
 #, kde-format
 msgctxt "type name, then array length"
 msgid "%1[%2]"
 msgstr "%1[%2]"
 
-#: controllers/view/structures/datatypes/datainformation.cpp:75
+#: controllers/view/structures/datatypes/datainformation.cpp:62
 #, kde-format
 msgid "1 bit"
 msgid_plural "%1 bits"
@@ -1732,157 +1991,68 @@ msgstr[1] "%1 бита"
 msgstr[2] "%1 битова"
 msgstr[3] "%1 бит"
 
-#: controllers/view/structures/datatypes/datainformation.cpp:76
+#: controllers/view/structures/datatypes/datainformation.cpp:63
 #, kde-format
 msgctxt "number of bytes, then number of bits"
 msgid "%1 %2"
 msgstr "%1 %2"
 
-#: controllers/view/structures/datatypes/datainformation.cpp:204
+#: controllers/view/structures/datatypes/datainformation.cpp:201
 #, kde-format
 msgctxt "invalid value (End of file reached)"
 msgid "<EOF reached>"
 msgstr "(досегнут крај фајла)"
 
-#: controllers/view/structures/datatypes/datainformation.cpp:219
-#: controllers/view/structures/datatypes/datainformationwithchildren.cpp:243
+# >> @title:column
+#: controllers/view/structures/datatypes/datainformation.cpp:230
+#, fuzzy, kde-format
+#| msgctxt "name of a data structure"
+#| msgid "Name"
+msgid "Name:"
+msgstr "име"
+
+#: controllers/view/structures/datatypes/datainformation.cpp:231
+#, kde-format
+msgid "Type:"
+msgstr "Тип:"
+
+#: controllers/view/structures/datatypes/datainformation.cpp:232
+#, fuzzy, kde-format
+#| msgctxt "@title:column value of the bytes for the datatype"
+#| msgid "Value"
+msgid "Value:"
+msgstr "вриједност"
+
+#: controllers/view/structures/datatypes/datainformation.cpp:233
+#, kde-format
+msgid "Size:"
+msgstr "Величина:"
+
+#: controllers/view/structures/datatypes/datainformation.cpp:239
+#, kde-format
+msgctxt "size (elements)"
+msgid "%2 (%1 child)"
+msgid_plural "%2 (%1 children)"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: controllers/view/structures/datatypes/datainformation.cpp:264
+#: controllers/view/structures/datatypes/datainformationwithchildren.cpp:207
 #, kde-format
 msgctxt "not all values in this structure are as they should be"
 msgid "Validation failed."
 msgstr "Овјера није прошла."
 
-#: controllers/view/structures/datatypes/datainformation.cpp:222
-#: controllers/view/structures/datatypes/datainformationwithchildren.cpp:246
+#: controllers/view/structures/datatypes/datainformation.cpp:267
+#: controllers/view/structures/datatypes/datainformationwithchildren.cpp:210
 #, kde-format
 msgctxt "not all values in this structure are as they should be"
 msgid "Validation failed: \"%1\""
 msgstr "Овјера није прошла: „%1“"
 
-#: controllers/view/structures/datatypes/datainformation.cpp:224
-#, kde-format
-msgid ""
-"Name: %1\n"
-"Value: %2\n"
-"\n"
-"Type: %3\n"
-"Size: %4\n"
-"\n"
-"%5"
-msgstr ""
-"Име: %1\n"
-"Вредност: %2\n"
-"\n"
-"Тип: %3\n"
-"Величина: %4\n"
-"\n"
-"%5"
-
-#: controllers/view/structures/datatypes/datainformation.cpp:228
-#, kde-format
-msgid ""
-"Name: %1\n"
-"Value: %2\n"
-"\n"
-"Type: %3\n"
-"Size: %4"
-msgstr ""
-"Име: %1\n"
-"Вриједност: %2\n"
-"\n"
-"Тип: %3\n"
-"Величина: %4"
-
-#: controllers/view/structures/datatypes/datainformationwithchildren.cpp:248
-#, kde-format
-msgid ""
-"Name: %2\n"
-"Value: %3\n"
-"\n"
-"Type: %4\n"
-"Size: %5 (%1 child)\n"
-"\n"
-" %6"
-msgid_plural ""
-"Name: %2\n"
-"Value: %3\n"
-"\n"
-"Type: %4\n"
-"Size: %5 (%1 children)\n"
-"\n"
-" %6"
-msgstr[0] ""
-"Име: %2\n"
-"Вриједност: %3\n"
-"\n"
-"Тип: %4\n"
-"Величина: %5 (%1 дијете)\n"
-"\n"
-" %6"
-msgstr[1] ""
-"Име: %2\n"
-"Вриједност: %3\n"
-"\n"
-"Тип: %4\n"
-"Величина: %5 (%1 дјетета)\n"
-"\n"
-" %6"
-msgstr[2] ""
-"Име: %2\n"
-"Вриједност: %3\n"
-"\n"
-"Тип: %4\n"
-"Величина: %5 (%1 дјеце)\n"
-"\n"
-" %6"
-msgstr[3] ""
-"Име: %2\n"
-"Вриједност: %3\n"
-"\n"
-"Тип: %4\n"
-"Величина: %5 (%1 дијете)\n"
-"\n"
-" %6"
-
-#: controllers/view/structures/datatypes/datainformationwithchildren.cpp:253
-#, kde-format
-msgid ""
-"Name: %2\n"
-"Value: %3\n"
-"\n"
-"Type: %4\n"
-"Size: %5 (%1 child)"
-msgid_plural ""
-"Name: %2\n"
-"Value: %3\n"
-"\n"
-"Type: %4\n"
-"Size: %5 (%1 children)"
-msgstr[0] ""
-"Име: %2\n"
-"Вриједност: %3\n"
-"\n"
-"Тип: %4\n"
-"Величина: %5 (%1 дијете)"
-msgstr[1] ""
-"Име: %2\n"
-"Вриједност: %3\n"
-"\n"
-"Тип: %4\n"
-"Величина: %5 (%1 дјетета)"
-msgstr[2] ""
-"Име: %2\n"
-"Вриједност: %3\n"
-"\n"
-"Тип: %4\n"
-"Величина: %5 (%1 дјеце)"
-msgstr[3] ""
-"Име: %2\n"
-"Вриједност: %3\n"
-"\n"
-"Тип: %4\n"
-"Величина: %5 (%1 дијете)"
-
-#: controllers/view/structures/datatypes/primitive/bitfield/abstractbitfielddatainformation.cpp:45
+#: controllers/view/structures/datatypes/primitive/bitfield/abstractbitfielddatainformation.cpp:32
 #, kde-format
 msgid "%1 bit"
 msgid_plural "%1 bits"
@@ -1891,21 +2061,21 @@ msgstr[1] "%1 бита"
 msgstr[2] "%1 битова"
 msgstr[3] "%1 бит"
 
-#: controllers/view/structures/datatypes/primitive/bitfield/boolbitfielddatainformation.cpp:43
-#: controllers/view/structures/datatypes/primitive/booldatainformation.cpp:30
+#: controllers/view/structures/datatypes/primitive/bitfield/boolbitfielddatainformation.cpp:47
+#: controllers/view/structures/datatypes/primitive/booldatainformation.cpp:16
 #, kde-format
 msgctxt "boolean value"
 msgid "false"
 msgstr "нетачно"
 
-#: controllers/view/structures/datatypes/primitive/bitfield/boolbitfielddatainformation.cpp:44
-#: controllers/view/structures/datatypes/primitive/booldatainformation.cpp:33
+#: controllers/view/structures/datatypes/primitive/bitfield/boolbitfielddatainformation.cpp:48
+#: controllers/view/structures/datatypes/primitive/booldatainformation.cpp:19
 #, kde-format
 msgctxt "boolean value"
 msgid "true"
 msgstr "тачно"
 
-#: controllers/view/structures/datatypes/primitive/bitfield/boolbitfielddatainformation.cpp:84
+#: controllers/view/structures/datatypes/primitive/bitfield/boolbitfielddatainformation.cpp:91
 #, kde-format
 msgctxt "Data type"
 msgid "boolean bitfield (%1 bit wide)"
@@ -1915,7 +2085,7 @@ msgstr[1] "логичко битско поље (%1 бита)"
 msgstr[2] "логичко битско поље (%1 битова)"
 msgstr[3] "логичко битско поље (%1 бит)"
 
-#: controllers/view/structures/datatypes/primitive/bitfield/signedbitfielddatainformation.cpp:91
+#: controllers/view/structures/datatypes/primitive/bitfield/signedbitfielddatainformation.cpp:95
 #, kde-format
 msgctxt "Data type"
 msgid "signed bitfield (%1 bit wide)"
@@ -1925,7 +2095,7 @@ msgstr[1] "означено битско поље (%1 бита)"
 msgstr[2] "означено битско поље (%1 битова)"
 msgstr[3] "означено битско поље (%1 бит)"
 
-#: controllers/view/structures/datatypes/primitive/bitfield/unsignedbitfielddatainformation.cpp:74
+#: controllers/view/structures/datatypes/primitive/bitfield/unsignedbitfielddatainformation.cpp:76
 #, kde-format
 msgctxt "Data type"
 msgid "unsigned bitfield (%1 bit wide)"
@@ -1935,23 +2105,25 @@ msgstr[1] "неозначено битско поље (%1 бита)"
 msgstr[2] "неозначено битско поље (%1 битова)"
 msgstr[3] "неозначено битско поље (%1 бит)"
 
-#: controllers/view/structures/datatypes/primitive/booldatainformation.cpp:37
+#: controllers/view/structures/datatypes/primitive/booldatainformation.cpp:23
 #, kde-format
 msgctxt "boolean value with actual value"
 msgid "true (%1)"
 msgstr "тачно (%1)"
 
-#: controllers/view/structures/datatypes/primitive/enumdatainformation.cpp:52
-#, kde-format
-msgid "%1 (%2)"
-msgstr "%1 (%2)"
-
-#: controllers/view/structures/datatypes/primitive/enumdatainformation.cpp:55
+#: controllers/view/structures/datatypes/primitive/enumdatainformation.cpp:42
+#: controllers/view/structures/datatypes/primitive/enumdatainformation.cpp:77
 #, kde-format
 msgid "%1 (value not in enum)"
 msgstr "%1 (вриједност ван набрајања)"
 
-#: controllers/view/structures/datatypes/primitive/enumdatainformation.cpp:62
+#: controllers/view/structures/datatypes/primitive/enumdatainformation.cpp:48
+#: controllers/view/structures/datatypes/primitive/enumdatainformation.cpp:74
+#, kde-format
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: controllers/view/structures/datatypes/primitive/enumdatainformation.cpp:84
 #, kde-format
 msgctxt ""
 "Displayed in the type column. first comes the name of the enum, then the "
@@ -1959,12 +2131,12 @@ msgctxt ""
 msgid "enum %1 (%2)"
 msgstr "набрајање %1 (%2)"
 
-#: controllers/view/structures/datatypes/primitive/flagdatainformation.cpp:89
+#: controllers/view/structures/datatypes/primitive/flagdatainformation.cpp:82
 #, kde-format
 msgid "0x%1 (no matching flags)"
 msgstr "0x%1 (нема поклопљених заставица)"
 
-#: controllers/view/structures/datatypes/primitive/flagdatainformation.cpp:119
+#: controllers/view/structures/datatypes/primitive/flagdatainformation.cpp:112
 #, kde-format
 msgctxt ""
 "Displayed in the type column. first comes the name of the enum, then the "
@@ -1972,567 +2144,549 @@ msgctxt ""
 msgid "flag %1 (%2)"
 msgstr "заставица %1 (%2)"
 
-#: controllers/view/structures/datatypes/primitive/pointerdatainformation.cpp:121
+#: controllers/view/structures/datatypes/primitive/pointerdatainformation.cpp:117
 #, kde-format
 msgctxt "memory pointer with underlying type"
 msgid "%1 pointer"
 msgstr "показивач (%1)"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:29
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:22
 msgctxt "data type"
 msgid "bool (1 byte)"
 msgstr "логички (1 бајт)"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:30
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:23
 msgctxt "data type"
 msgid "signed byte"
 msgstr "означени бајт"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:31
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:24
 msgctxt "data type"
 msgid "unsigned byte"
 msgstr "неозначени бајт"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:32
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:25
 msgctxt "data type"
 msgid "char"
 msgstr "знаковни"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:33
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:26
 msgctxt "data type"
 msgid "bool (2 bytes)"
 msgstr "логички (2 бајта)"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:34
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:27
 msgctxt "data type"
 msgid "signed short"
 msgstr "означени кратки"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:35
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:28
 msgctxt "data type"
 msgid "unsigned short"
 msgstr "неозначени кратки"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:36
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:29
 msgctxt "data type"
 msgid "bool (4 bytes)"
 msgstr "логички (4 бајта)"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:37
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:30
 msgctxt "data type"
 msgid "signed int"
 msgstr "означени цјелобројни"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:38
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:31
 msgctxt "data type"
 msgid "unsigned int"
 msgstr "неозначени цјелобројни"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:39
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:32
 msgctxt "data type"
 msgid "bool (8 bytes)"
 msgstr "логички (8 бајтова)"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:40
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:33
 msgctxt "data type"
 msgid "signed long"
 msgstr "означени дугачки"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:41
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:34
 msgctxt "data type"
 msgid "unsigned long"
 msgstr "неозначени дугачки"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:42
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:35
 msgctxt "data type"
 msgid "float"
 msgstr "покретни"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:43
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:36
 msgctxt "data type"
 msgid "double"
 msgstr "двоструки"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:44
-#, kde-format
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:37
 msgctxt "data type"
 msgid "bitfield"
 msgstr "битско поље"
 
-#: controllers/view/structures/datatypes/primitivedatatype.cpp:90
+#: controllers/view/structures/datatypes/primitivedatatype.cpp:85
 #, kde-format
 msgid "invalid type"
 msgstr "лош тип"
 
-#: controllers/view/structures/datatypes/strings/asciistringdata.cpp:149
+#: controllers/view/structures/datatypes/strings/asciistringdata.cpp:130
 #, kde-format
 msgid "Non-ASCII char: 0x%1"
 msgstr "не‑аски знак: 0x%1"
 
-#: controllers/view/structures/datatypes/strings/asciistringdata.cpp:157
+#: controllers/view/structures/datatypes/strings/asciistringdata.cpp:138
 #, kde-format
 msgid "ASCII char"
 msgstr "аски знак"
 
-#: controllers/view/structures/datatypes/strings/asciistringdata.cpp:167
+#: controllers/view/structures/datatypes/strings/asciistringdata.cpp:148
 #, kde-format
 msgid "ASCII string"
 msgstr "аски ниска"
 
-#: controllers/view/structures/datatypes/strings/ebcdicstringdata.cpp:151
+#: controllers/view/structures/datatypes/strings/ebcdicstringdata.cpp:136
 #, kde-format
 msgid "EBCDIC char"
 msgstr "ЕБЦДИЦ знак"
 
-#: controllers/view/structures/datatypes/strings/ebcdicstringdata.cpp:161
+#: controllers/view/structures/datatypes/strings/ebcdicstringdata.cpp:146
 #, kde-format
 msgid "EBCDIC string"
 msgstr "ЕБЦДИЦ ниска"
 
-#: controllers/view/structures/datatypes/strings/latin1stringdata.cpp:145
+#: controllers/view/structures/datatypes/strings/latin1stringdata.cpp:130
 #, kde-format
 msgid "Latin1 char"
 msgstr "латинични‑1 знак"
 
-#: controllers/view/structures/datatypes/strings/latin1stringdata.cpp:155
+#: controllers/view/structures/datatypes/strings/latin1stringdata.cpp:140
 #, kde-format
 msgid "Latin1 string"
 msgstr "латинична‑1 ниска"
 
-#: controllers/view/structures/datatypes/strings/stringdatainformation.cpp:313
+#: controllers/view/structures/datatypes/strings/stringdatainformation.cpp:317
 #, kde-format
 msgid "End of file reached prematurely"
 msgstr "Прерано досегнут крај фајла"
 
-#: controllers/view/structures/datatypes/strings/utf16stringdata.cpp:46
+#: controllers/view/structures/datatypes/strings/utf16stringdata.cpp:30
 #, kde-format
 msgid "UTF16-LE char"
 msgstr "УТФ‑16ЛЕ знак"
 
-#: controllers/view/structures/datatypes/strings/utf16stringdata.cpp:46
+#: controllers/view/structures/datatypes/strings/utf16stringdata.cpp:30
 #, kde-format
 msgid "UTF16-BE char"
 msgstr "УТФ‑16БЕ знак"
 
-#: controllers/view/structures/datatypes/strings/utf16stringdata.cpp:51
+#: controllers/view/structures/datatypes/strings/utf16stringdata.cpp:35
 #, kde-format
 msgid "UTF16-LE string"
 msgstr "УТФ‑16ЛЕ ниска"
 
-#: controllers/view/structures/datatypes/strings/utf16stringdata.cpp:51
+#: controllers/view/structures/datatypes/strings/utf16stringdata.cpp:35
 #, kde-format
 msgid "UTF16-BE string"
 msgstr "УТФ‑16БЕ ниска"
 
-#: controllers/view/structures/datatypes/strings/utf16stringdata.cpp:70
-#: controllers/view/structures/datatypes/strings/utf32stringdata.cpp:69
-#: controllers/view/structures/datatypes/strings/utf8stringdata.cpp:69
+#: controllers/view/structures/datatypes/strings/utf16stringdata.cpp:54
+#: controllers/view/structures/datatypes/strings/utf32stringdata.cpp:54
+#: controllers/view/structures/datatypes/strings/utf8stringdata.cpp:53
 #, kde-format
 msgid "Value too big: 0x%1"
 msgstr "превелика вриједност: 0x%1"
 
-#: controllers/view/structures/datatypes/strings/utf16stringdata.cpp:76
-#: controllers/view/structures/datatypes/strings/utf16stringdata.cpp:79
-#: controllers/view/structures/datatypes/strings/utf32stringdata.cpp:75
-#: controllers/view/structures/datatypes/strings/utf32stringdata.cpp:78
-#: controllers/view/structures/datatypes/strings/utf8stringdata.cpp:75
-#: controllers/view/structures/datatypes/strings/utf8stringdata.cpp:78
+#: controllers/view/structures/datatypes/strings/utf16stringdata.cpp:60
+#: controllers/view/structures/datatypes/strings/utf16stringdata.cpp:63
+#: controllers/view/structures/datatypes/strings/utf32stringdata.cpp:60
+#: controllers/view/structures/datatypes/strings/utf32stringdata.cpp:63
+#: controllers/view/structures/datatypes/strings/utf8stringdata.cpp:59
+#: controllers/view/structures/datatypes/strings/utf8stringdata.cpp:62
 #, kde-format
 msgid "%1 (U+%2)"
 msgstr "%1 (U+%2)"
 
-#: controllers/view/structures/datatypes/strings/utf32stringdata.cpp:45
+#: controllers/view/structures/datatypes/strings/utf32stringdata.cpp:30
 #, kde-format
 msgid "UTF32-LE char"
 msgstr "УТФ‑32ЛЕ знак"
 
-#: controllers/view/structures/datatypes/strings/utf32stringdata.cpp:45
+#: controllers/view/structures/datatypes/strings/utf32stringdata.cpp:30
 #, kde-format
 msgid "UTF32-BE char"
 msgstr "УТФ‑32БЕ знак"
 
-#: controllers/view/structures/datatypes/strings/utf32stringdata.cpp:50
+#: controllers/view/structures/datatypes/strings/utf32stringdata.cpp:35
 #, kde-format
 msgid "UTF32-LE string"
 msgstr "УТФ‑32ЛЕ ниска"
 
-#: controllers/view/structures/datatypes/strings/utf32stringdata.cpp:50
+#: controllers/view/structures/datatypes/strings/utf32stringdata.cpp:35
 #, kde-format
 msgid "UTF32-BE string"
 msgstr "УТФ‑32БЕ ниска"
 
-#: controllers/view/structures/datatypes/strings/utf8stringdata.cpp:46
+#: controllers/view/structures/datatypes/strings/utf8stringdata.cpp:30
 #, kde-format
 msgid "UTF8 char"
 msgstr "УТФ‑8 знак"
 
-#: controllers/view/structures/datatypes/strings/utf8stringdata.cpp:51
+#: controllers/view/structures/datatypes/strings/utf8stringdata.cpp:35
 #, kde-format
 msgid "UTF8 string"
 msgstr "УТФ‑8 ниска"
 
-#: controllers/view/structures/datatypes/structuredatainformation.cpp:39
-#: controllers/view/structures/datatypes/taggeduniondatainformation.cpp:58
+#: controllers/view/structures/datatypes/structuredatainformation.cpp:28
+#: controllers/view/structures/datatypes/taggeduniondatainformation.cpp:40
 #, kde-format
 msgctxt "data type in C/C++, then name"
 msgid "struct %1"
 msgstr "структура %1"
 
-#: controllers/view/structures/datatypes/taggeduniondatainformation.cpp:61
+#: controllers/view/structures/datatypes/taggeduniondatainformation.cpp:43
 #, kde-format
 msgctxt "data type, then name"
 msgid "tagged union %1"
 msgstr "означена унија %1"
 
-#: controllers/view/structures/datatypes/uniondatainformation.cpp:37
+#: controllers/view/structures/datatypes/uniondatainformation.cpp:28
 #, kde-format
 msgctxt "data type in C/C++, then name"
 msgid "union %1"
 msgstr "унија %1"
 
-#: controllers/view/structures/parsers/osdparser.cpp:131
-#: controllers/view/structures/parsers/osdparser.cpp:211
+#: controllers/view/structures/parsers/osdparser.cpp:117
+#: controllers/view/structures/parsers/osdparser.cpp:199
 #, kde-format
 msgid "<invalid name>"
 msgstr "(лоше име)"
 
-#: controllers/view/structures/script/scriptlogger.cpp:97
+#: controllers/view/structures/script/scriptlogger.cpp:87
 #, kde-format
 msgctxt "@title:column"
 msgid "Time"
 msgstr "време"
 
-#: controllers/view/structures/script/scriptlogger.cpp:99
+#: controllers/view/structures/script/scriptlogger.cpp:89
 #, kde-format
 msgctxt "@title:column"
 msgid "Origin"
 msgstr "извор"
 
-#: controllers/view/structures/script/scriptlogger.cpp:101
+#: controllers/view/structures/script/scriptlogger.cpp:91
 #, kde-format
 msgctxt "@title:column"
 msgid "Message"
 msgstr "порука"
 
-#: controllers/view/structures/settings/structureaddremovewidget.cpp:54
+#: controllers/view/structures/settings/aboutstructuredialog.cpp:35
+#, kde-format
+msgctxt "@title:window"
+msgid "About %1"
+msgstr ""
+
+#: controllers/view/structures/settings/aboutstructuredialog.cpp:43
+#, fuzzy, kde-format
+#| msgctxt "data type in C/C++, then name"
+#| msgid "union %1"
+msgctxt "Version version-number"
+msgid "Version %1"
+msgstr "унија %1"
+
+#: controllers/view/structures/settings/aboutstructuredialog.cpp:80
+#: controllers/view/structures/settings/aboutstructuredialog.cpp:85
+#, kde-format
+msgid "License: %1"
+msgstr ""
+
+#: controllers/view/structures/settings/aboutstructuredialog.cpp:91
+#, kde-format
+msgctxt "@title:tab"
+msgid "About"
+msgstr ""
+
+#: controllers/view/structures/settings/aboutstructuredialog.cpp:106
+#, kde-format
+msgctxt "@info:tooltip Send an email to the author"
+msgid ""
+"Email author\n"
+"%1"
+msgstr ""
+
+#: controllers/view/structures/settings/aboutstructuredialog.cpp:115
+#, kde-format
+msgctxt "@title:tab"
+msgid "Author"
+msgstr ""
+
+#: controllers/view/structures/settings/licensedialog.cpp:28
+#, kde-format
+msgctxt "@title:window"
+msgid "License Agreement"
+msgstr ""
+
+#: controllers/view/structures/settings/structureaddremovewidget.cpp:48
 #, kde-format
 msgctxt "@info:label"
 msgid "Installed structures:"
 msgstr "Инсталиране структуре:"
 
-#: controllers/view/structures/settings/structureaddremovewidget.cpp:64
+#: controllers/view/structures/settings/structureaddremovewidget.cpp:58
 #, kde-format
 msgctxt "@info:label"
 msgid "Used structures:"
 msgstr "Упошљене структуре:"
 
-#: controllers/view/structures/settings/structuresmanagerview.cpp:60
+#: controllers/view/structures/settings/structureitemdelegate.cpp:117
 #, kde-format
-msgid "Get New Structures..."
-msgstr "Добави нове структуре..."
+msgctxt "@info:tooltip"
+msgid "About"
+msgstr ""
 
-#: controllers/view/structures/settings/structuresmanagerview.cpp:66
+#: controllers/view/structures/settings/structureitemdelegate.cpp:124
 #, kde-format
-msgid "Advanced Selection..."
+msgctxt "@info:tooltip"
+msgid "Uninstall"
+msgstr ""
+
+#: controllers/view/structures/settings/structureitemdelegate.cpp:124
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Can not be uninstalled."
+msgstr ""
+
+#: controllers/view/structures/settings/structuresmanagerview.cpp:61
+#, fuzzy, kde-format
+#| msgid "Advanced Selection..."
+msgctxt "@action:button"
+msgid "Advanced Selection…"
 msgstr "Напредни избор..."
 
-#: controllers/view/structures/settings/structuresmanagerview.cpp:182
+#: controllers/view/structures/settings/structuresmanagerview.cpp:65
 #, kde-format
-msgid "Structure Definitions"
+msgctxt "@action:button"
+msgid "Install from File(s)…"
+msgstr ""
+
+#: controllers/view/structures/settings/structuresmanagerview.cpp:69
+#, fuzzy, kde-format
+#| msgid "Get New Structures..."
+msgctxt "@action:button"
+msgid "Get New Structures…"
+msgstr "Добави нове структуре..."
+
+#: controllers/view/structures/settings/structuresmanagerview.cpp:129
+#, kde-kuit-format
+msgid ""
+"Installing from <filename>%1</filename> failed:\n"
+"\n"
+"%2"
+msgstr ""
+
+#: controllers/view/structures/settings/structuresmanagerview.cpp:130
+#, fuzzy, kde-format
+#| msgid "Structure Definitions"
+msgctxt "@title:window"
+msgid "Structure Installation"
 msgstr "Дефиниције структура"
 
-#: controllers/view/structures/settings/structuresmanagerview.cpp:185
+#: controllers/view/structures/settings/structuresmanagerview.cpp:153
 #, kde-format
-msgid "Dynamic Structure Definitions"
-msgstr "Дефиниције динамичких структура"
+msgctxt "@action:button"
+msgid "Uninstall"
+msgstr ""
 
-#: controllers/view/structures/settings/structuresselectiondialog.cpp:40
+#: controllers/view/structures/settings/structuresmanagerview.cpp:156
+#, kde-format
+msgid "Do you want to uninstall \"%1\"?"
+msgstr ""
+
+#: controllers/view/structures/settings/structuresmanagerview.cpp:157
+#: controllers/view/structures/settings/structuresmanagerview.cpp:176
+#, fuzzy, kde-format
+#| msgid "Structure Definitions"
+msgctxt "@title:window"
+msgid "Structure Uninstallation"
+msgstr "Дефиниције структура"
+
+#: controllers/view/structures/settings/structuresselectiondialog.cpp:28
 #, fuzzy, kde-format
 #| msgid "Advanced Selection..."
 msgctxt "@title:window"
 msgid "Advanced Structures Selection"
 msgstr "Напредни избор..."
 
-#. i18n: ectx: tooltip, entry (UnsignedDisplayBase), group (ValueDisplay)
-#: controllers/view/structures/settings/structureviewpreferences.kcfg:9
+#: controllers/view/structures/settings/structuresselectionmodel.cpp:124
 #, kde-format
-msgctxt "@info:tooltip"
-msgid "The base to use when converting unsigned numbers to a string."
-msgstr "Основа која се користи при претварању неозначених бројева у ниску."
+msgid "Dynamic Structure Definitions"
+msgstr "Дефиниције динамичких структура"
 
-#. i18n: ectx: tooltip, entry (SignedDisplayBase), group (ValueDisplay)
-#: controllers/view/structures/settings/structureviewpreferences.kcfg:13
+#: controllers/view/structures/settings/structuresselectionmodel.cpp:126
 #, kde-format
-msgctxt "@info:tooltip"
-msgid "The base to use when converting signed numbers to a string."
-msgstr "Основа која се користи при претварању означених бројева у ниску."
+msgid "Structure Definitions"
+msgstr "Дефиниције структура"
 
-#. i18n: ectx: tooltip, entry (CharDisplayBase), group (ValueDisplay)
-#: controllers/view/structures/settings/structureviewpreferences.kcfg:17
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "The base to use when converting characters to a value string."
-msgstr "Основа која се користи при претварању знакова у вриједносну ниску."
+#: controllers/view/structures/settings/structuresselector.cpp:44
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Search"
+msgctxt "@info:placeholder"
+msgid "Search…"
+msgstr "Претрага"
 
-#. i18n: ectx: tooltip, entry (ShowCharNumericalValue), group (ValueDisplay)
-#: controllers/view/structures/settings/structureviewpreferences.kcfg:21
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Whether to show the numerical value of chars"
-msgstr "Да ли приказивати бројевне вриједности знакова"
-
-#. i18n: ectx: tooltip, entry (LocaleAwareFloatFormatting), group (ValueDisplay)
-#: controllers/view/structures/settings/structureviewpreferences.kcfg:25
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Whether to format floating point values according to the current locale"
-msgstr ""
-"Дали форматирати вриједности у покретном зарезу према текућем локалитету"
-
-#. i18n: ectx: tooltip, entry (ShortTypeNames), group (ValueDisplay)
-#: controllers/view/structures/settings/structureviewpreferences.kcfg:29
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Whether to use short type names (i.e. uint32 instead of unsigned int)"
-msgstr ""
-"Да ли користити кратка имена типова (нпр. uint32 уместо неозначеног "
-"целобројног)"
-
-#. i18n: ectx: tooltip, entry (LocaleAwareDecimalFormatting), group (ValueDisplay)
-#: controllers/view/structures/settings/structureviewpreferences.kcfg:33
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"If true, integers being displayed in decimal format will be formatted "
-"according to the current locale settings"
-msgstr ""
-"Ако је тачно, цијели бројеви приказани декадно биће форматирани према "
-"поставкама текућег локалитета"
-
-#. i18n: ectx: whatsthis, entry (LocaleAwareDecimalFormatting), group (ValueDisplay)
-#: controllers/view/structures/settings/structureviewpreferences.kcfg:34
-#, kde-format
-msgid "Whether to format integer values according to the current locale"
-msgstr "Да ли форматирати целобројне вриједности према текућем локалитету"
-
-#. i18n: ectx: tooltip, entry (FloatPrecision), group (ValueDisplay)
-#: controllers/view/structures/settings/structureviewpreferences.kcfg:38
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"The precision used for converting floating-point numbers to strings (number "
-"of decimal digits)"
-msgstr ""
-"Тачност при претварању бројева у покретном зарезу у ниске (број децималних "
-"цифара)"
-
-#. i18n: ectx: label, entry (ByteOrder), group (StructureSettings)
-#: controllers/view/structures/settings/structureviewpreferences.kcfg:47
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Byte order"
-msgstr "Редослијед бајтова"
-
-#. i18n: ectx: label, entry (ByteOrder), group (StructureSettings)
-#: controllers/view/structures/settings/structureviewpreferences.kcfg:49
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Big endian"
-msgstr "велика крајњост"
-
-#. i18n: ectx: label, entry (ByteOrder), group (StructureSettings)
-#: controllers/view/structures/settings/structureviewpreferences.kcfg:50
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Little endian"
-msgstr "мала крајњост"
-
-#: controllers/view/structures/settings/structureviewsettingswidget.cpp:63
+#: controllers/view/structures/settings/structureviewsettingswidget.cpp:50
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Binary"
 msgstr "бинарно"
 
-#: controllers/view/structures/settings/structureviewsettingswidget.cpp:64
+#: controllers/view/structures/settings/structureviewsettingswidget.cpp:51
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Octal"
 msgstr "октално"
 
-#: controllers/view/structures/settings/structureviewsettingswidget.cpp:65
+#: controllers/view/structures/settings/structureviewsettingswidget.cpp:52
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Decimal"
 msgstr "декадно"
 
-#: controllers/view/structures/settings/structureviewsettingswidget.cpp:66
+#: controllers/view/structures/settings/structureviewsettingswidget.cpp:53
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Hexadecimal"
 msgstr "хексадекадно"
 
-#. i18n: ectx: property (text), widget (QLabel, byteOrderLabel)
-#: controllers/view/structures/settings/structureviewsettingswidget.ui:32
+#: controllers/view/structures/structureinstalljob.cpp:61
 #, kde-format
-msgid "Byte order:"
-msgstr "Редослијед бајтова:"
+msgid "Unknown error (0)"
+msgstr ""
 
-#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_ByteOrder)
-#: controllers/view/structures/settings/structureviewsettingswidget.ui:46
+#: controllers/view/structures/structureinstalljob.cpp:63
+#, fuzzy, kde-format
+#| msgctxt "not all values in this structure are as they should be"
+#| msgid "Validation failed: \"%1\""
+msgid "Downloading failed: %1"
+msgstr "Овјера није прошла: „%1“"
+
+#: controllers/view/structures/structureinstalljob.cpp:101
+#: controllers/view/structures/structureinstalljob.cpp:132
 #, kde-format
-msgid "Big endian"
-msgstr "велика крајњост"
+msgid "The structure archive is invalid."
+msgstr ""
 
-#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_ByteOrder)
-#: controllers/view/structures/settings/structureviewsettingswidget.ui:51
-#, kde-format
-msgid "Little endian"
-msgstr "мала крајњост"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShortTypeNames)
-#: controllers/view/structures/settings/structureviewsettingswidget.ui:59
-#, kde-format
-msgid "Use short type names"
-msgstr "Кратка имена типова"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_LocaleAwareDecimalFormatting)
-#: controllers/view/structures/settings/structureviewsettingswidget.ui:66
-#, kde-format
-msgid "Use locale-aware integer formatting"
-msgstr "Форматирање цјелобројних по локалитету"
-
-#. i18n: ectx: property (text), widget (QLabel, unsigned_label)
-#: controllers/view/structures/settings/structureviewsettingswidget.ui:73
-#, kde-format
-msgid "Unsigned values:"
-msgstr "Неозначене вриједности:"
-
-#. i18n: ectx: property (text), widget (QLabel, signed_label)
-#: controllers/view/structures/settings/structureviewsettingswidget.ui:86
-#, kde-format
-msgid "Signed values:"
-msgstr "Означене вриједности:"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_LocaleAwareFloatFormatting)
-#: controllers/view/structures/settings/structureviewsettingswidget.ui:99
-#, kde-format
-msgid "Use locale-aware floating-point formatting"
-msgstr "Форматирање покретног зареза по локалитету"
-
-#. i18n: ectx: property (text), widget (QLabel, label)
-#: controllers/view/structures/settings/structureviewsettingswidget.ui:106
-#, kde-format
-msgid "Floating-point precision:"
-msgstr "Тачност покретног зареза:"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowCharNumericalValue)
-#: controllers/view/structures/settings/structureviewsettingswidget.ui:119
-#, kde-format
-msgid "Show numerical value of chars"
-msgstr "Бројевне вриједности знакова"
-
-#. i18n: ectx: property (text), widget (QLabel, char_label)
-#: controllers/view/structures/settings/structureviewsettingswidget.ui:126
-#, kde-format
-msgid "Character value:"
-msgstr "Знаковна вриједност:"
-
-#: controllers/view/structures/structurestool.cpp:79
-#: controllers/view/structures/structurestoolviewfactory.cpp:43
+#: controllers/view/structures/structurestool.cpp:72
+#: controllers/view/structures/structurestoolviewfactory.cpp:27
 #, kde-format
 msgctxt "@title:window"
 msgid "Structures"
 msgstr "Структуре"
 
 # >> @title:column
-#: controllers/view/structures/structurestool.cpp:191
+#: controllers/view/structures/structurestool.cpp:200
 #, kde-format
 msgctxt "name of a data structure"
 msgid "Name"
 msgstr "име"
 
 # >> @title:column
-#: controllers/view/structures/structurestool.cpp:193
+#: controllers/view/structures/structurestool.cpp:202
 #, kde-format
 msgctxt "type of a data structure"
 msgid "Type"
 msgstr "тип"
 
 # >> @title:column
-#: controllers/view/structures/structurestool.cpp:195
+#: controllers/view/structures/structurestool.cpp:204
 #, kde-format
 msgctxt "value of a data structure (primitive type)"
 msgid "Value"
 msgstr "вриједност"
 
-#: controllers/view/structures/structureview.cpp:97
-#, kde-format
-msgctxt "@action:button"
+#: controllers/view/structures/structurestool.cpp:206
+#, fuzzy, kde-format
+#| msgid "Size:"
+msgctxt "size of a data structure"
+msgid "Size"
+msgstr "Величина:"
+
+#: controllers/view/structures/structureview.cpp:56
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Validate"
+msgctxt "@action"
 msgid "Validate"
 msgstr "Овјери"
 
-#: controllers/view/structures/structureview.cpp:98
+#: controllers/view/structures/structureview.cpp:57
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Validate all structures."
 msgstr "Овјерите све структуре."
 
-#: controllers/view/structures/structureview.cpp:118
-#, kde-format
-msgctxt "@action:button"
-msgid "Script console"
+#: controllers/view/structures/structureview.cpp:74
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Script console"
+msgctxt "@action"
+msgid "Script Console"
 msgstr "Скриптна конзола"
 
-#: controllers/view/structures/structureview.cpp:119
+#: controllers/view/structures/structureview.cpp:75
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Open script console."
 msgstr "Отвара скриптну конзолу."
 
-#: controllers/view/structures/structureview.cpp:124
-#, kde-format
-msgctxt "@action:button"
+#: controllers/view/structures/structureview.cpp:80
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Settings"
+msgctxt "@action"
 msgid "Settings"
 msgstr "Поставке"
 
-#: controllers/view/structures/structureview.cpp:125
+#: controllers/view/structures/structureview.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Open settings."
 msgstr "Отворите поставке."
 
-#: controllers/view/structures/structureview.cpp:166
-#, kde-format
+#: controllers/view/structures/structureview.cpp:139
+#, fuzzy, kde-format
+#| msgid "Structure Definitions"
+msgctxt "@info"
+msgid "No structure definitions"
+msgstr "Дефиниције структура"
+
+#: controllers/view/structures/structureview.cpp:209
+#, fuzzy, kde-format
+#| msgid "Value Display"
+msgctxt "@title:tab"
 msgid "Value Display"
 msgstr "Приказ вриједности"
 
-#: controllers/view/structures/structureview.cpp:178
-#, kde-format
+#: controllers/view/structures/structureview.cpp:221
+#, fuzzy, kde-format
+#| msgid "Structures management"
+msgctxt "@title:tab"
 msgid "Structures management"
 msgstr "Управљање структурама"
 
-#: controllers/view/structures/structureview.cpp:270
+#: controllers/view/structures/structureview.cpp:341
 #, kde-format
 msgctxt "@action:button unlock the starting offset of the current structure"
 msgid "Unlock"
 msgstr "Откључај"
 
-#: controllers/view/structures/structureview.cpp:272
+#: controllers/view/structures/structureview.cpp:343
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2542,19 +2696,19 @@ msgstr ""
 "Откључава изабрану структуру, тј. за почетни помак се увијек узима тренутни "
 "положај курсора."
 
-#: controllers/view/structures/structureview.cpp:277
+#: controllers/view/structures/structureview.cpp:348
 #, kde-format
 msgctxt "@action:button unlock the starting offset of the current structure"
 msgid "Lock"
 msgstr "Закључај"
 
-#: controllers/view/structures/structureview.cpp:279
+#: controllers/view/structures/structureview.cpp:350
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Lock selected structure to current offset."
 msgstr "Закључава изабрану структуру на тренутни помак."
 
-#: controllers/view/structures/structureview.cpp:287
+#: controllers/view/structures/structureview.cpp:406
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Script console"
@@ -2562,127 +2716,136 @@ msgctxt "@title:window"
 msgid "Structures Script Console"
 msgstr "Скриптна конзола"
 
-#: controllers/view/viewconfig/bytespergroupdialog.cpp:45
-#: controllers/view/viewprofiles/viewprofileedit.cpp:127
+#: controllers/view/viewconfig/bytespergroupdialog.cpp:31
 #, kde-format
 msgctxt "@label"
 msgid "No grouping."
 msgstr "Без груписања."
 
-#: controllers/view/viewconfig/bytespergroupdialog.cpp:49
-#: controllers/view/viewprofiles/viewprofileedit.cpp:131
+#: controllers/view/viewconfig/bytespergroupdialog.cpp:35
 #, kde-format
 msgctxt "@label:spinbox number of bytes which are grouped"
 msgid "Bytes per Group:"
 msgstr "Бајтова по групи:"
 
-#: controllers/view/viewconfig/bytespergroupdialog.cpp:64
+#: controllers/view/viewconfig/bytespergroupdialog.cpp:50
 #, kde-format
 msgctxt "@title:window"
 msgid "Bytes per Group"
 msgstr "Бајтова по групи"
 
-#: controllers/view/viewconfig/bytesperlinedialog.cpp:46
-#: controllers/view/viewprofiles/viewprofileedit.cpp:138
+#: controllers/view/viewconfig/bytesperlinedialog.cpp:32
 #, kde-format
 msgctxt "@label:spinbox number of bytes which are shown per line"
 msgid "Bytes per Line:"
 msgstr "Бајтова по реду:"
 
-#: controllers/view/viewconfig/bytesperlinedialog.cpp:61
+#: controllers/view/viewconfig/bytesperlinedialog.cpp:47
 #, kde-format
 msgctxt "@title:window"
 msgid "Bytes per Line"
 msgstr "Бајтова по реду"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:48
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:32
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Offset Coding"
 msgstr "Кодирање &помака"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:52
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:36
 #, kde-format
 msgctxt "@item:inmenu offset in the hexadecimal format"
 msgid "&Hexadecimal"
 msgstr "&Хексадекадно"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:54
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:38
 #, kde-format
 msgctxt "@item:inmenu offset in the decimal format"
 msgid "&Decimal"
 msgstr "&Декадно"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:60
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:40
+#, fuzzy, kde-format
+#| msgctxt "@item:inmenu encoding of the bytes as values in the octal format"
+#| msgid "&Octal"
+msgctxt "@item:inmenu offset in the octal format"
+msgid "&Octal"
+msgstr "&Октално"
+
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:47
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Value Coding"
 msgstr "Кодирање &вриједности"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:64
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:51
 #, kde-format
 msgctxt ""
 "@item:inmenu encoding of the bytes as values in the hexadecimal format"
 msgid "&Hexadecimal"
 msgstr "&Хексадекадно"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:66
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:53
 #, kde-format
 msgctxt "@item:inmenu encoding of the bytes as values in the decimal format"
 msgid "&Decimal"
 msgstr "&Декадно"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:68
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:55
 #, kde-format
 msgctxt "@item:inmenu encoding of the bytes as values in the octal format"
 msgid "&Octal"
 msgstr "&Октално"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:70
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:57
 #, kde-format
 msgctxt "@item:inmenu encoding of the bytes as values in the binary format"
 msgid "&Binary"
 msgstr "&Бинарно"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:76
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:64
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Char Coding"
 msgstr "Кодирање &знакова"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:82
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:71
 #, kde-format
 msgctxt "@option:check"
 msgid "Show &Non-printing Chars"
 msgstr "Без &неисписивих знакова"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:88
-#, kde-format
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:78
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Set Bytes per Line..."
 msgctxt "@action:inmenu"
-msgid "Set Bytes per Line..."
+msgid "Set Bytes per Line…"
 msgstr "Постави бајтове по реду..."
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:94
-#, kde-format
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:85
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Set Bytes per Group..."
 msgctxt "@action:inmenu"
-msgid "Set Bytes per Group..."
+msgid "Set Bytes per Group…"
 msgstr "Постави бајтове по групи..."
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:100
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:92
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Dynamic Layout"
 msgstr "&Динамички распоред"
 
 # >! @action:inmenu
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:104
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:96
 #, kde-format
 msgctxt "@item:inmenu  The layout will not change on size changes."
 msgid "&Off"
 msgstr "&Искључен"
 
 # >! @action:inmenu
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:106
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:98
 #, kde-format
 msgctxt ""
 "@item:inmenu  The layout will adapt to the size, but only with complete "
@@ -2691,7 +2854,7 @@ msgid "&Wrap Only Complete Byte Groups"
 msgstr "&Преламај само цијеле групе бајтова"
 
 # >! @action:inmenu
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:108
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:100
 #, kde-format
 msgctxt ""
 "@item:inmenu  The layout will adapt to the size and fit in as much bytes per "
@@ -2699,71 +2862,71 @@ msgctxt ""
 msgid "&On"
 msgstr "&Укључен"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:113
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:106
 #, kde-format
 msgctxt "@option:check"
 msgid "Show &Line Offset"
 msgstr "Приказ помака &редова"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:120
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:114
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Show Values or Chars"
 msgstr "Приказ вриједности &или знакова"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:123
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:117
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Values"
 msgstr "&Вриједности"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:124
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:118
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Chars"
 msgstr "&Знакови"
 
-#: controllers/view/viewconfig/viewconfigcontroller.cpp:125
+#: controllers/view/viewconfig/viewconfigcontroller.cpp:119
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Values && Chars"
 msgstr "Вриједности и знакови"
 
-#: controllers/view/viewmode/viewmodecontroller.cpp:38
+#: controllers/view/viewmode/viewmodecontroller.cpp:22
 #, kde-format
 msgctxt "@title:menu"
 msgid "&View Mode"
 msgstr "&Режим приказа"
 
-#: controllers/view/viewmode/viewmodecontroller.cpp:40
+#: controllers/view/viewmode/viewmodecontroller.cpp:24
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Columns"
 msgstr "&Колоне"
 
-#: controllers/view/viewmode/viewmodecontroller.cpp:41
+#: controllers/view/viewmode/viewmodecontroller.cpp:25
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Rows"
 msgstr "&Врсте"
 
-#: controllers/view/viewprofiles/viewprofilecontroller.cpp:51
+#: controllers/view/viewprofiles/viewprofilecontroller.cpp:34
 #, kde-format
 msgctxt "@title:menu submenu to select the view profile or change it"
 msgid "View Profile"
 msgstr "Режим приказа"
 
 # >! @action:inmenu
-#: controllers/view/viewprofiles/viewprofilecontroller.cpp:58
+#: controllers/view/viewprofiles/viewprofilecontroller.cpp:42
 #, fuzzy, kde-format
 #| msgctxt "@title:menu create a new view profile"
 #| msgid "Create new..."
 msgctxt "@action:inmenu create a new view profile"
-msgid "Create New..."
+msgid "Create New…"
 msgstr "Направи нови..."
 
 # >! @action:inmenu
-#: controllers/view/viewprofiles/viewprofilecontroller.cpp:65
+#: controllers/view/viewprofiles/viewprofilecontroller.cpp:50
 #, fuzzy, kde-format
 #| msgctxt "@title:menu save changed to the view profile to the base profile"
 #| msgid "Save changes"
@@ -2772,7 +2935,7 @@ msgid "Save Changes"
 msgstr "Сачувај измјене"
 
 # >! @action:inmenu
-#: controllers/view/viewprofiles/viewprofilecontroller.cpp:72
+#: controllers/view/viewprofiles/viewprofilecontroller.cpp:58
 #, fuzzy, kde-format
 #| msgctxt "@title:menu reset settings back to those of the saved base profile"
 #| msgid "Reset changes"
@@ -2780,102 +2943,136 @@ msgctxt "@action:inmenu reset settings back to those of the saved base profile"
 msgid "Reset Changes"
 msgstr "Ресетуј измјене"
 
-#: controllers/view/viewprofiles/viewprofilecontroller.cpp:192
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:194
-#, kde-format
-msgctxt "@window:title"
+#: controllers/view/viewprofiles/viewprofilecontroller.cpp:182
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:178
+#, fuzzy, kde-format
+#| msgctxt "@window:title"
+#| msgid "New View Profile"
+msgctxt "@title:window"
 msgid "New View Profile"
 msgstr "Нови профил приказа"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:67
-#, kde-format
+#: controllers/view/viewprofiles/viewprofileedit.cpp:53
+#, fuzzy, kde-format
+#| msgid "Title:"
+msgctxt "@label:textbox"
 msgid "Title:"
 msgstr "Наслов:"
 
 # >> @title:group
-#: controllers/view/viewprofiles/viewprofileedit.cpp:71
-#, kde-format
+#: controllers/view/viewprofiles/viewprofileedit.cpp:57
+#, fuzzy, kde-format
+#| msgid "Display"
+msgctxt "@title:group"
 msgid "Display"
 msgstr "Приказ"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:75
-#, kde-format
-msgid "Show Line Offset:"
+#: controllers/view/viewprofiles/viewprofileedit.cpp:61
+#, fuzzy, kde-format
+#| msgid "Show Line Offset:"
+msgctxt "@option:check"
+msgid "Show line offset:"
 msgstr "Помаци редова:"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:79
+#: controllers/view/viewprofiles/viewprofileedit.cpp:65
 #, kde-format
 msgctxt "@item:inmenu offset in the hexadecimal format"
 msgid "Hexadecimal"
 msgstr "хексадекадно"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:80
+#: controllers/view/viewprofiles/viewprofileedit.cpp:66
 #, kde-format
 msgctxt "@item:inmenu offset in the decimal format"
 msgid "Decimal"
 msgstr "декадно"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:83
-#, kde-format
-msgid "Offset Coding:"
+#: controllers/view/viewprofiles/viewprofileedit.cpp:67
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip column contains the value in octal format"
+#| msgid "Octal"
+msgctxt "@item:inmenu offset in the octal format"
+msgid "Octal"
+msgstr "Октално"
+
+#: controllers/view/viewprofiles/viewprofileedit.cpp:70
+#, fuzzy, kde-format
+#| msgid "Offset Coding:"
+msgctxt "@label:listbox"
+msgid "Offset coding:"
 msgstr "Кодирање помака:"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:87
-#, kde-format
-msgctxt "@item:"
+# >> @title:group
+#: controllers/view/viewprofiles/viewprofileedit.cpp:74
+#, fuzzy, kde-format
+#| msgid "Values"
+msgctxt "@item:inmenu"
 msgid "Values"
-msgstr "вриједности"
+msgstr "Вриједности"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:88
-#, kde-format
-msgctxt "@item:"
+# >> @title:group
+#: controllers/view/viewprofiles/viewprofileedit.cpp:75
+#, fuzzy, kde-format
+#| msgid "Chars"
+msgctxt "@item:inmenu"
 msgid "Chars"
-msgstr "знакови"
+msgstr "Знакови"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:89
-#, kde-format
-msgctxt "@item:"
+#: controllers/view/viewprofiles/viewprofileedit.cpp:76
+#, fuzzy, kde-format
+#| msgctxt "@item:"
+#| msgid "Values & Chars"
+msgctxt "@item:inmenu"
 msgid "Values & Chars"
 msgstr "вриједности и знакови"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:92
-#, kde-format
-msgid "Show Values or Chars:"
+#: controllers/view/viewprofiles/viewprofileedit.cpp:79
+#, fuzzy, kde-format
+#| msgid "Show Values or Chars:"
+msgctxt "@option:check"
+msgid "Show values or chars:"
 msgstr "Вриједности &или знакови:"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:96
-#, kde-format
+#: controllers/view/viewprofiles/viewprofileedit.cpp:83
+#, fuzzy, kde-format
+#| msgctxt "@label:listbox "
+#| msgid "Show with Rows or Columns:"
 msgctxt "@label:listbox "
-msgid "Show with Rows or Columns:"
+msgid "Show with rows or columns:"
 msgstr "Са врстама или колонама:"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:99
-#, kde-format
-msgctxt "@item:"
+#: controllers/view/viewprofiles/viewprofileedit.cpp:86
+#, fuzzy, kde-format
+#| msgctxt "@item:"
+#| msgid "Columns"
+msgctxt "@item:inmenu"
 msgid "Columns"
 msgstr "колоне"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:100
-#, kde-format
-msgctxt "@item:"
+#: controllers/view/viewprofiles/viewprofileedit.cpp:87
+#, fuzzy, kde-format
+#| msgctxt "@item:"
+#| msgid "Rows"
+msgctxt "@item:inmenu"
 msgid "Rows"
 msgstr "врсте"
 
 # >> @title:group
-#: controllers/view/viewprofiles/viewprofileedit.cpp:107
-#, kde-format
+#: controllers/view/viewprofiles/viewprofileedit.cpp:94
+#, fuzzy, kde-format
+#| msgid "Layout"
+msgctxt "@title:group"
 msgid "Layout"
 msgstr "Распоред"
 
 # >! @item:inlistbox Break lines:
-#: controllers/view/viewprofiles/viewprofileedit.cpp:113
+#: controllers/view/viewprofiles/viewprofileedit.cpp:100
 #, kde-format
 msgctxt "@item:inmenu  The layout will not change on size changes."
 msgid "Off"
 msgstr "искључено"
 
 # >! @item:inlistbox Break lines:
-#: controllers/view/viewprofiles/viewprofileedit.cpp:115
+#: controllers/view/viewprofiles/viewprofileedit.cpp:102
 #, kde-format
 msgctxt ""
 "@item:inmenu  The layout will adapt to the size, but only with complete "
@@ -2884,7 +3081,7 @@ msgid "Wrap Only Complete Byte Groups"
 msgstr "само цијеле групе бајтова"
 
 # >! @item:inlistbox Break lines:
-#: controllers/view/viewprofiles/viewprofileedit.cpp:117
+#: controllers/view/viewprofiles/viewprofileedit.cpp:104
 #, kde-format
 msgctxt ""
 "@item:inmenu  The layout will adapt to the size and fit in as much bytes per "
@@ -2892,101 +3089,147 @@ msgctxt ""
 msgid "On"
 msgstr "укључено"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:122
-#, kde-format
+#: controllers/view/viewprofiles/viewprofileedit.cpp:109
+#, fuzzy, kde-format
+#| msgid "Break lines:"
+msgctxt "@label:listbox"
 msgid "Break lines:"
 msgstr "Преламање редова:"
 
+#: controllers/view/viewprofiles/viewprofileedit.cpp:113
+#, fuzzy, kde-format
+#| msgctxt "@label"
+#| msgid "No grouping."
+msgctxt "@item"
+msgid "No Grouping"
+msgstr "Без груписања."
+
+#: controllers/view/viewprofiles/viewprofileedit.cpp:117
+#, fuzzy, kde-format
+#| msgctxt "@label:spinbox number of bytes which are grouped"
+#| msgid "Bytes per Group:"
+msgctxt "@label:spinbox number of bytes which are grouped"
+msgid "Bytes per group:"
+msgstr "Бајтова по групи:"
+
+#: controllers/view/viewprofiles/viewprofileedit.cpp:124
+#, fuzzy, kde-format
+#| msgctxt "@label:spinbox number of bytes which are shown per line"
+#| msgid "Bytes per Line:"
+msgctxt "@label:spinbox number of bytes which are shown per line"
+msgid "Bytes per line:"
+msgstr "Бајтова по реду:"
+
 # >> @title:group
-#: controllers/view/viewprofiles/viewprofileedit.cpp:143
-#, kde-format
+#: controllers/view/viewprofiles/viewprofileedit.cpp:129
+#, fuzzy, kde-format
+#| msgid "Values"
+msgctxt "@title:group"
 msgid "Values"
 msgstr "Вриједности"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:149
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:68
-#: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:55
+#: controllers/view/viewprofiles/viewprofileedit.cpp:135
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:53
+#: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:36
 #, kde-format
 msgctxt ""
 "@item:inmenu encoding of the bytes as values in the hexadecimal format"
 msgid "Hexadecimal"
 msgstr "хексадекадно"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:151
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:69
-#: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:56
+#: controllers/view/viewprofiles/viewprofileedit.cpp:137
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:54
+#: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:37
 #, kde-format
 msgctxt "@item:inmenu encoding of the bytes as values in the decimal format"
 msgid "Decimal"
 msgstr "декадно"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:153
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:70
-#: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:57
+#: controllers/view/viewprofiles/viewprofileedit.cpp:139
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:55
+#: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:38
 #, kde-format
 msgctxt "@item:inmenu encoding of the bytes as values in the octal format"
 msgid "Octal"
 msgstr "октално"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:155
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:71
-#: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:58
+#: controllers/view/viewprofiles/viewprofileedit.cpp:141
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:56
+#: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:39
 #, kde-format
 msgctxt "@item:inmenu encoding of the bytes as values in the binary format"
 msgid "Binary"
 msgstr "бинарно"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:158
-#: controllers/view/viewprofiles/viewprofileedit.cpp:167
-#, kde-format
+#: controllers/view/viewprofiles/viewprofileedit.cpp:144
+#: controllers/view/viewprofiles/viewprofileedit.cpp:153
+#, fuzzy, kde-format
+#| msgid "Coding:"
+msgctxt "@label:listbox"
 msgid "Coding:"
 msgstr "Кодирање:"
 
 # >> @title:group
-#: controllers/view/viewprofiles/viewprofileedit.cpp:162
-#, kde-format
+#: controllers/view/viewprofiles/viewprofileedit.cpp:148
+#, fuzzy, kde-format
+#| msgid "Chars"
+msgctxt "@title:group"
 msgid "Chars"
 msgstr "Знакови"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:177
-#, kde-format
+#: controllers/view/viewprofiles/viewprofileedit.cpp:163
+#, fuzzy, kde-format
+#| msgid "Char for non-printable bytes:"
+msgctxt "@label:chooser"
 msgid "Char for non-printable bytes:"
 msgstr "Знак за неисписиве бајтове:"
 
-#: controllers/view/viewprofiles/viewprofileedit.cpp:182
-#, kde-format
+#: controllers/view/viewprofiles/viewprofileedit.cpp:168
+#, fuzzy, kde-format
+#| msgid "Char for undefined bytes:"
+msgctxt "@label:chooser"
 msgid "Char for undefined bytes:"
 msgstr "Знак за недефинисане бајтове:"
 
-#: controllers/view/viewprofiles/viewprofilesmanagecontroller.cpp:45
-#, kde-format
+#: controllers/view/viewprofiles/viewprofilesmanagecontroller.cpp:29
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Manage View Profiles..."
 msgctxt "@action:inmenu"
-msgid "Manage View Profiles..."
+msgid "Manage View Profiles…"
 msgstr "Управљај профилима приказа..."
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:50
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:34
 #, kde-format
 msgctxt "@title:window"
 msgid "View Profiles"
 msgstr "Профили приказа"
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:77
-#, kde-format
+# >! @action:inmenu
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:61
+#, fuzzy, kde-format
+#| msgctxt "@title:menu create a new view profile"
+#| msgid "Create new..."
 msgctxt "@action:button"
-msgid "&Create new..."
-msgstr "&Направи нови..."
+msgid "&Create New…"
+msgstr "Направи нови..."
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:80
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:64
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Opens an editor for a new view profile."
 msgstr "Отвара уређивач за нови профил приказа."
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:82
-#, kde-kuit-format
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:66
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info:whatsthis"
+#| msgid ""
+#| "If you press the <interface>Create new...</interface> button, an editor "
+#| "is opened where you can create and edit a new view profile. The values "
+#| "will be based on the ones of the view profile you selected in the list."
 msgctxt "@info:whatsthis"
 msgid ""
-"If you press the <interface>Create new...</interface> button, an editor is "
+"If you press the <interface>Create New…</interface> button, an editor is "
 "opened where you can create and edit a new view profile. The values will be "
 "based on the ones of the view profile you selected in the list."
 msgstr ""
@@ -2994,41 +3237,47 @@ msgstr ""
 "којем можете направити и уредити нови профил приказа. Вредности ће бити "
 "засноване на онима из профила приказа који сте изабрали са списка."
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:91
-#, kde-format
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:75
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "&Edit..."
 msgctxt "@action:button"
-msgid "&Edit..."
+msgid "&Edit…"
 msgstr "&Уреди..."
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:94
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:78
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Opens an editor for the view profile."
 msgstr "Отвара уређивач за профил приказа."
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:96
-#, kde-kuit-format
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:80
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info:whatsthis"
+#| msgid ""
+#| "If you press the <interface>Edit...</interface> button, an editor will be "
+#| "opened for the view profile you selected in the list."
 msgctxt "@info:whatsthis"
 msgid ""
-"If you press the <interface>Edit...</interface> button, an editor will be "
+"If you press the <interface>Edit…</interface> button, an editor will be "
 "opened for the view profile you selected in the list."
 msgstr ""
 "Кликом на дугме <interface>Уреди...</interface> отварате уређивач за профил "
 "приказа који сте изабрали са списка."
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:104
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:88
 #, kde-format
 msgctxt "@action:button"
 msgid "&Set as Default"
 msgstr "Ово је &подразумијевани"
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:107
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:91
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Sets the selected view profile as default for all views."
 msgstr "Поставља изабрани профил приказа као подразумијевани за све приказе."
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:109
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:93
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -3039,19 +3288,19 @@ msgstr ""
 "профил приказа који сте изабрали са списка као подразумијевани за све "
 "приказе."
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:116
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:100
 #, kde-format
 msgctxt "@action:button"
 msgid "&Delete"
 msgstr "&Обриши"
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:119
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:103
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Deletes the selected view profile."
 msgstr "Брише изабране профиле приказа."
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:121
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:105
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -3061,109 +3310,111 @@ msgstr ""
 "Кликом на дугме <interface>Обриши</interface> бришете профил приказа који "
 "сте изабрали са списка."
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:188
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:172
 #, kde-format
 msgid "Modification of %1"
 msgstr "Варијанта %1"
 
-#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:225
-#, kde-format
-msgctxt "@window:title"
+#: controllers/view/viewprofiles/viewprofilesmanagedialog.cpp:209
+#, fuzzy, kde-format
+#| msgctxt "@window:title"
+#| msgid "\"%1\" View Profile"
+msgctxt "@title:window"
 msgid "\"%1\" View Profile"
 msgstr "Режим приказа „%1“"
 
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:57
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:41
 #, kde-format
 msgctxt "@info:status short for: Insert mode"
 msgid "INS"
 msgstr "УМЕ"
 
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:58
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:42
 #, kde-format
 msgctxt "@info:status short for: Overwrite mode"
 msgid "OVR"
 msgstr "ПРЕ"
 
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:59
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:43
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Insert mode"
 msgstr "Режим уметања"
 
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:60
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:44
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Overwrite mode"
 msgstr "Режим пребрисавања"
 
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:75
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:60
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Coding of the value interpretation in the current view."
 msgstr "Кодирање тумачења вриједности у текућем приказу."
 
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:83
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:69
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Encoding in the character column of the current view."
 msgstr "Кодирање у колони знакова текућег приказа."
 
 # >> @info:status
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:121
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:214
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:117
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:224
 #, kde-format
 msgid "Offset: %1"
 msgstr "помак: %1"
 
 # >! Needs plurals.
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:129
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:126
 #, kde-format
 msgid "%1 bytes"
 msgstr "%1 бајтова|/|%1 $[множ ^1 бајт бајта бајтова]"
 
 # >> @info:status
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:131
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:128
 #, kde-format
 msgctxt "@info:status selection: start offset - end offset ()"
 msgid "Selection: %1 - %2 (%3)"
 msgstr "избор: %1–%2 (%3)"
 
 # >> @info:status
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:177
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:211
 #, kde-format
 msgctxt "@info:status offset value not available"
 msgid "Offset: -"
 msgstr "помак: -"
 
 # >> @info:status
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:178
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:235
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:212
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:245
 #, kde-format
 msgctxt "@info:status offset value not available"
 msgid "Selection: -"
 msgstr "избор: -"
 
 # >> @info:status
-#: controllers/view/viewstatus/viewstatuscontroller.cpp:233
+#: controllers/view/viewstatus/viewstatuscontroller.cpp:243
 #, kde-format
 msgctxt "@info:status selection: start offset - end offset (number of bytes)"
 msgid "Selection: %1 - %2 (%3)"
 msgstr "избор: %1–%2 (%3)"
 
-#: core/document/bytearraydocument.cpp:67
+#: core/document/bytearraydocument.cpp:50
 #, kde-format
 msgctxt "name of the data type"
 msgid "Byte Array"
 msgstr "Низ бајтова"
 
-#: core/document/bytearraydocumentfactory.cpp:50
+#: core/document/bytearraydocumentfactory.cpp:40
 #, kde-format
 msgctxt "The byte array was new created."
 msgid "New created."
 msgstr "Направљен нови."
 
-#: core/document/bytearraydocumentfactory.cpp:57
-#: core/document/bytearraydocumentfactory.cpp:94
+#: core/document/bytearraydocumentfactory.cpp:47
+#: core/document/bytearraydocumentfactory.cpp:121
 #, kde-format
 msgctxt "numbered title for a created document without a filename"
 msgid "[New Byte Array]"
@@ -3173,48 +3424,52 @@ msgstr[1] "[Нови низ бајтова %1]"
 msgstr[2] "[Нови низ бајтова %1]"
 msgstr[3] "[Нови низ бајтова]"
 
-#: core/document/bytearraydocumentfactory.cpp:87
+#: core/document/bytearraydocumentfactory.cpp:114
 #, kde-format
 msgctxt "origin of the byte array"
 msgid "Created from data."
 msgstr "Створен из података."
 
-#: core/io/filesystem/bytearrayrawfileloadthread.cpp:69
+#: core/io/filesystem/bytearrayrawfileloadthread.cpp:55
 #, kde-format
 msgctxt "destination of the byte array"
 msgid "Loaded from file."
 msgstr "Учитан из фајла."
 
-#: core/io/filesystem/bytearrayrawfileloadthread.cpp:78
-#: core/io/filesystem/bytearrayrawfilereloadthread.cpp:69
+#: core/io/filesystem/bytearrayrawfileloadthread.cpp:62
+#: core/io/filesystem/bytearrayrawfilereloadthread.cpp:53
 #, kde-format
 msgid "There is not enough free working memory to load this file."
 msgstr "Нема довољно слободне радне меморије за учитавање овог фајла."
 
-#: core/io/filesystem/bytearrayrawfileloadthread.cpp:81
-#: core/io/filesystem/bytearrayrawfilereloadthread.cpp:72
+#: core/io/filesystem/bytearrayrawfileloadthread.cpp:65
+#: core/io/filesystem/bytearrayrawfilereloadthread.cpp:56
 #, kde-format
 msgid "Support to load files larger than 2 GiB has not yet been implemented."
 msgstr "Подршка за учитавање фајлова већих од 2 GiB још није изведена."
 
-#: gui/io/generator/pattern/bytearraypatterngenerator.cpp:41
-#, kde-format
+#: gui/io/generator/pattern/bytearraypatterngenerator.cpp:97
+#, fuzzy, kde-format
+#| msgctxt "@item name of the generated data"
+#| msgid "Pattern"
 msgctxt "name of the generated data"
-msgid "Pattern..."
-msgstr "образац..."
+msgid "Pattern…"
+msgstr "образац"
 
-#: gui/io/generator/pattern/bytearraypatterngenerator.cpp:74
-#, kde-format
-msgid "Pattern inserted."
+#: gui/io/generator/pattern/bytearraypatterngenerator.cpp:146
+#, fuzzy, kde-format
+#| msgid "Pattern inserted."
+msgctxt "@item"
+msgid "Pattern Inserted"
 msgstr "Образац уметнут."
 
-#: gui/io/generator/pattern/bytearraypatterngeneratorconfigeditor.cpp:47
+#: gui/io/generator/pattern/bytearraypatterngeneratorconfigeditor.cpp:33
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pattern:"
 msgstr "Образац:"
 
-#: gui/io/generator/pattern/bytearraypatterngeneratorconfigeditor.cpp:54
+#: gui/io/generator/pattern/bytearraypatterngeneratorconfigeditor.cpp:42
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -3222,71 +3477,351 @@ msgid ""
 msgstr ""
 "Унесите образац за тражење, или изаберите неки од претходних са списка."
 
-#: gui/io/generator/pattern/bytearraypatterngeneratorconfigeditor.cpp:62
+#: gui/io/generator/pattern/bytearraypatterngeneratorconfigeditor.cpp:50
 #, kde-format
 msgctxt "@label:spinbox number of times to insert the pattern"
 msgid "&Number:"
 msgstr "&Број:"
 
-#: gui/io/generator/pattern/bytearraypatterngeneratorconfigeditor.cpp:70
+#: gui/io/generator/pattern/bytearraypatterngeneratorconfigeditor.cpp:58
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Enter the number of times the pattern should be inserted."
 msgstr "Унесите колико пута треба уметнути образац."
 
-#: gui/io/generator/pattern/bytearraypatterngeneratorconfigeditor.cpp:82
+#: gui/io/generator/pattern/bytearraypatterngeneratorconfigeditor.cpp:70
 #, kde-format
 msgctxt "@item name of the generated data"
 msgid "Pattern"
 msgstr "образац"
 
-#: gui/io/generator/randomdata/bytearrayrandomdatagenerator.cpp:44
-#, kde-format
+#: gui/io/generator/randomdata/bytearrayrandomdatagenerator.cpp:43
+#, fuzzy, kde-format
+#| msgctxt "@item name of the generated data"
+#| msgid "Random Data"
 msgctxt "name of the generated data"
-msgid "Random Data..."
-msgstr "насумични подаци..."
+msgid "Random Data…"
+msgstr "насумични подаци"
 
-#: gui/io/generator/randomdata/bytearrayrandomdatagenerator.cpp:71
-#, kde-format
-msgid "RandomData inserted."
+#: gui/io/generator/randomdata/bytearrayrandomdatagenerator.cpp:86
+#, fuzzy, kde-format
+#| msgid "RandomData inserted."
+msgctxt "@item"
+msgid "RandomData Inserted"
 msgstr "Насумични подаци уметнути."
 
-#: gui/io/generator/randomdata/bytearrayrandomdatageneratorconfigeditor.cpp:45
+#: gui/io/generator/randomdata/bytearrayrandomdatageneratorconfigeditor.cpp:31
 #, kde-format
 msgctxt "@label:spinbox size of the bytearray to generate"
 msgid "&Size (bytes):"
 msgstr "&Величина (бајтова):"
 
-#: gui/io/generator/randomdata/bytearrayrandomdatageneratorconfigeditor.cpp:53
+#: gui/io/generator/randomdata/bytearrayrandomdatageneratorconfigeditor.cpp:39
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Enter the size of the bytearray to generate."
 msgstr "Унесите величину низа бајтова за генерисање."
 
-#: gui/io/generator/randomdata/bytearrayrandomdatageneratorconfigeditor.cpp:63
+#: gui/io/generator/randomdata/bytearrayrandomdatageneratorconfigeditor.cpp:49
 #, kde-format
 msgctxt "@item name of the generated data"
 msgid "Random Data"
 msgstr "насумични подаци"
 
-#: gui/io/generator/sequence/bytearraysequencegenerator.cpp:43
+#: gui/io/generator/sequence/bytearraysequencegenerator.cpp:26
 #, kde-format
 msgctxt "name of the generated data"
 msgid "Sequence"
 msgstr "низ"
 
-#: gui/io/generator/sequence/bytearraysequencegenerator.cpp:74
-#, kde-format
-msgid "Sequence inserted."
+#: gui/io/generator/sequence/bytearraysequencegenerator.cpp:56
+#, fuzzy, kde-format
+#| msgid "Sequence inserted."
+msgctxt "@item"
+msgid "Sequence Inserted"
 msgstr "Низ уметнут."
 
-#: gui/io/streamencoder/base32/bytearraybase32streamencoder.cpp:90
+#: gui/io/streamcompressor/bzip2/bytearraybzip2streamcompressor.cpp:40
+#, kde-format
+msgctxt "name of the encoding target"
+msgid "bzip2"
+msgstr ""
+
+#: gui/io/streamcompressor/bzip2/bytearraybzip2streamcompressorconfigeditor.cpp:29
+#, kde-format
+msgctxt "@label:spinbox bzip2 "
+msgid "Block size:"
+msgstr ""
+
+#: gui/io/streamcompressor/bzip2/bytearraybzip2streamcompressorconfigeditor.cpp:47
+#, kde-format
+msgid "%1 kB"
+msgstr ""
+
+#: gui/io/streamcompressor/bzip2/bzip2compressionstream.cpp:33
+#, kde-format
+msgid "Internal bzip2 error: %1"
+msgstr ""
+
+#: gui/io/streamcompressor/bzip2/bzip2compressionstream.cpp:47
+#, kde-format
+msgid "Error code %1"
+msgstr ""
+
+#: gui/io/streamcompressor/bzip2/bzip2compressionstream.cpp:66
+#: gui/io/streamcompressor/deflate/deflatecompressionstream.cpp:69
+#: gui/io/streamcompressor/gzip/gzipcompressionstream.cpp:71
+#, kde-format
+msgid "Internal zlib error when compressing: %1"
+msgstr ""
+
+#: gui/io/streamcompressor/bzip2/bzip2compressionstream.cpp:75
+#: gui/io/streamcompressor/deflate/deflatecompressionstream.cpp:79
+#: gui/io/streamcompressor/gzip/gzipcompressionstream.cpp:81
+#: gui/io/streamcompressor/xz/xzcompressionstream.cpp:75
+#: gui/io/streamcompressor/zstd/zstdcompressionstream.cpp:91
+#, kde-format
+msgid "Error writing to output: %1"
+msgstr ""
+
+#: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressor.cpp:117
+#, kde-format
+msgctxt "name of the encoding target"
+msgid "deflate"
+msgstr ""
+
+#: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:29
+#: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:31
+#: gui/io/streamcompressor/zstd/bytearrayzstdstreamcompressorconfigeditor.cpp:28
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Compression level:"
+msgstr ""
+
+#: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:33
+#: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:35
+#: gui/io/streamcompressor/zstd/bytearrayzstdstreamcompressorconfigeditor.cpp:32
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "&Set as Default"
+msgctxt "@item:inmenu compression level"
+msgid "Default"
+msgstr "Ово је &подразумијевани"
+
+#: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:41
+#: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:43
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Compression strategy:"
+msgstr ""
+
+#: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:46
+#: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:48
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "&Set as Default"
+msgctxt "@item:inmenu compression strategy"
+msgid "Default"
+msgstr "Ово је &подразумијевани"
+
+#: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:48
+#: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:50
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "&Filter"
+msgctxt "@item:inmenu compression strategy"
+msgid "Filter"
+msgstr "&Филтрирај"
+
+#: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:50
+#: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:52
+#, kde-format
+msgctxt "@item:inmenu compression strategy"
+msgid "Huffman Encoding Only"
+msgstr ""
+
+#: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:52
+#: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:54
+#, fuzzy, kde-format
+#| msgctxt "name of the encoding target"
+#| msgid "Uuencoding"
+msgctxt "@item:inmenu compression strategy"
+msgid "Run-Length Encoding"
+msgstr "уу‑кодирање"
+
+#: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:54
+#: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:56
+#, kde-format
+msgctxt "@item:inmenu compression strategy"
+msgid "Fixed Huffman Encoding"
+msgstr ""
+
+#: gui/io/streamcompressor/deflate/bytearraydeflatestreamcompressorconfigeditor.cpp:65
+#, kde-format
+msgctxt "@option:check Create deflate stream without headers or footers"
+msgid "Create raw variant:"
+msgstr ""
+
+#: gui/io/streamcompressor/deflate/deflatecompressionstream.cpp:32
+#: gui/io/streamcompressor/gzip/gzipcompressionstream.cpp:34
+#: gui/io/streamcompressor/gzip/gzipcompressionstream.cpp:112
+#, kde-format
+msgid "Internal zlib error: %1"
+msgstr ""
+
+#: gui/io/streamcompressor/deflate/deflatecompressionstream.cpp:50
+#: gui/io/streamcompressor/gzip/gzipcompressionstream.cpp:52
+#, kde-format
+msgid "Unknown zlib error, code %1"
+msgstr ""
+
+#: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressor.cpp:90
+#, kde-format
+msgctxt "name of the encoding target"
+msgid "gzip"
+msgstr ""
+
+#: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:65
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "File Info"
+msgctxt "@label:textbox"
+msgid "File name:"
+msgstr "Подаци о фајлу"
+
+#: gui/io/streamcompressor/gzip/bytearraygzipstreamcompressorconfigeditor.cpp:77
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Comment:"
+msgstr ""
+
+#: gui/io/streamcompressor/iodevicebytearrayoutput.cpp:19
+#, kde-format
+msgid "Error writing to underlying device: %1"
+msgstr ""
+
+#: gui/io/streamcompressor/xz/bytearrayxzstreamcompressor.cpp:116
+#, kde-format
+msgctxt "name of the encoding target"
+msgid "xz"
+msgstr ""
+
+#: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:29
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Compression preset level:"
+msgstr ""
+
+#: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:33
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "&Set as Default"
+msgctxt "@item:inmenu compression preset level"
+msgid "Default"
+msgstr "Ово је &подразумијевани"
+
+#: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:42
+#, kde-format
+msgctxt "@option:check Use extreme variant of compression preset level"
+msgid "Use extreme variant:"
+msgstr ""
+
+#: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:52
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Integrity check:"
+msgstr ""
+
+#: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:57
+#, fuzzy, kde-format
+#| msgctxt "There is no storage location assigned to yet."
+#| msgid "[None]"
+msgctxt "@item:inmenu integrity check"
+msgid "None"
+msgstr "[нигдје]"
+
+#: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:59
+#, kde-format
+msgctxt "@item:inmenu integrity check"
+msgid "CRC32"
+msgstr ""
+
+#: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:61
+#, kde-format
+msgctxt "@item:inmenu integrity check"
+msgid "CRC64"
+msgstr ""
+
+#: gui/io/streamcompressor/xz/bytearrayxzstreamcompressorconfigeditor.cpp:63
+#, fuzzy, kde-format
+#| msgctxt "name of the hash algorithm"
+#| msgid "SHA-256"
+msgctxt "@item:inmenu integrity check"
+msgid "SHA-256"
+msgstr "СХА‑256"
+
+#: gui/io/streamcompressor/xz/xzcompressionstream.cpp:28
+#, kde-format
+msgid "Could not initialize lzma stream."
+msgstr ""
+
+#: gui/io/streamcompressor/xz/xzcompressionstream.cpp:46
+#, kde-format
+msgid "Unknown lzma error, code %1"
+msgstr ""
+
+#: gui/io/streamcompressor/xz/xzcompressionstream.cpp:65
+#, kde-format
+msgid "Internal lzma error when compressing: %1"
+msgstr ""
+
+#: gui/io/streamcompressor/zstd/bytearrayzstdstreamcompressor.cpp:46
+#, kde-format
+msgctxt "name of the encoding target"
+msgid "ZStandard"
+msgstr ""
+
+#: gui/io/streamcompressor/zstd/bytearrayzstdstreamcompressorconfigeditor.cpp:39
+#, kde-format
+msgctxt "@option:check"
+msgid "Content size in frame header:"
+msgstr ""
+
+#: gui/io/streamcompressor/zstd/bytearrayzstdstreamcompressorconfigeditor.cpp:47
+#, kde-format
+msgctxt "@option:check"
+msgid "Content checksum at frame end:"
+msgstr ""
+
+#: gui/io/streamcompressor/zstd/zstdcompressionstream.cpp:24
+#, kde-format
+msgid "Could not create zstd stream context."
+msgstr ""
+
+#: gui/io/streamcompressor/zstd/zstdcompressionstream.cpp:29
+#: gui/io/streamcompressor/zstd/zstdcompressionstream.cpp:35
+#: gui/io/streamcompressor/zstd/zstdcompressionstream.cpp:43
+#, kde-format
+msgid "Internal zstd error on setup: %1"
+msgstr ""
+
+#: gui/io/streamcompressor/zstd/zstdcompressionstream.cpp:65
+#, kde-format
+msgid "Unknown zstd error, code %1"
+msgstr ""
+
+#: gui/io/streamcompressor/zstd/zstdcompressionstream.cpp:84
+#, kde-format
+msgid "Internal zstd error when compressing: %1"
+msgstr ""
+
+#: gui/io/streamencoder/base32/bytearraybase32streamencoder.cpp:132
 #, kde-format
 msgctxt "name of the encoding target"
 msgid "Base32"
 msgstr "база32"
 
-#: gui/io/streamencoder/base32/bytearraybase32streamencoderconfigeditor.cpp:48
+#: gui/io/streamencoder/base32/bytearraybase32streamencoderconfigeditor.cpp:31
 #, kde-format
 msgctxt ""
 "@label:listbox the type of the used encoding: Classic, Base32hex or z-"
@@ -3294,105 +3829,151 @@ msgctxt ""
 msgid "Encoding:"
 msgstr "Кодирање:"
 
-#: gui/io/streamencoder/base32/bytearraybase32streamencoderconfigeditor.cpp:53
+#: gui/io/streamencoder/base32/bytearraybase32streamencoderconfigeditor.cpp:36
 #, kde-format
 msgctxt "@item:inmenu Doing the base32 using the classical encoding"
 msgid "Classic"
 msgstr "класично"
 
-#: gui/io/streamencoder/base32/bytearraybase32streamencoderconfigeditor.cpp:55
+#: gui/io/streamencoder/base32/bytearraybase32streamencoderconfigeditor.cpp:38
 #, kde-format
 msgctxt "@item:inmenu Doing the base32 using the Base32hex encoding"
 msgid "Base32hex"
 msgstr "база32хекс"
 
-#: gui/io/streamencoder/base32/bytearraybase32streamencoderconfigeditor.cpp:57
+#: gui/io/streamencoder/base32/bytearraybase32streamencoderconfigeditor.cpp:40
 #, kde-format
 msgctxt "@item:inmenu Doing the base32 using the z-base-32 encoding"
 msgid "z-base-32"
 msgstr "з‑база‑32"
 
-#: gui/io/streamencoder/base64/bytearraybase64streamencoder.cpp:55
+#: gui/io/streamencoder/base64/bytearraybase64streamencoder.cpp:41
 #, kde-format
 msgctxt "name of the encoding target"
 msgid "Base64"
 msgstr "база64"
 
-#: gui/io/streamencoder/base85/bytearraybase85streamencoder.cpp:60
+#: gui/io/streamencoder/base85/bytearraybase85streamencoder.cpp:44
 #, kde-format
 msgctxt "name of the encoding target"
 msgid "Ascii85"
 msgstr "аски‑85"
 
-#: gui/io/streamencoder/bytearraytextstreamencoderpreview.cpp:41
-#, kde-format
-msgid "The preview uses maximal the first 100 bytes."
+#: gui/io/streamencoder/bytearraytextstreamencoderpreview.cpp:25
+#, fuzzy, kde-format
+#| msgid "The preview uses maximal the first 100 bytes."
+msgctxt "@info:tooltip"
+msgid "The preview uses maximally the first 100 bytes."
 msgstr "Преглед користи највише првих 100 бајтова."
 
-#: gui/io/streamencoder/chars/bytearraycharsstreamencoder.cpp:41
+#: gui/io/streamencoder/chars/bytearraycharsstreamencoder.cpp:116
 #, kde-format
 msgctxt "name of the encoding target"
 msgid "Characters"
 msgstr "знакови"
 
-#: gui/io/streamencoder/ihex/bytearrayihexstreamencoder.cpp:111
+#: gui/io/streamencoder/chars/bytearraycharsstreamencoderconfigeditor.cpp:32
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Non-printable encode mode:"
+msgstr ""
+
+#: gui/io/streamencoder/chars/bytearraycharsstreamencoderconfigeditor.cpp:36
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@label:textbox byte to use for chars which are not part of the target "
+#| "charset"
+#| msgid "Substitute byte:"
+msgctxt "@item:inmenu encode mode"
+msgid "Substitute"
+msgstr "Бајт замјене:"
+
+#: gui/io/streamencoder/chars/bytearraycharsstreamencoderconfigeditor.cpp:38
+#, kde-format
+msgctxt "@item:inmenu encode mode"
+msgid "Escape C-Style"
+msgstr ""
+
+#: gui/io/streamencoder/chars/bytearraycharsstreamencoderconfigeditor.cpp:51
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Encoding for escaped chars:"
+msgstr ""
+
+#: gui/io/streamencoder/chars/bytearraycharsstreamencoderconfigeditor.cpp:55
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip column contains the value in hexadecimal format"
+#| msgid "Hexadecimal"
+msgctxt "@item:inmenu escape value encoding"
+msgid "Hexadecimal"
+msgstr "Хексадекадно"
+
+#: gui/io/streamencoder/chars/bytearraycharsstreamencoderconfigeditor.cpp:57
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip column contains the value in octal format"
+#| msgid "Octal"
+msgctxt "@item:inmenu escape value encoding"
+msgid "Octal"
+msgstr "Октално"
+
+#: gui/io/streamencoder/ihex/bytearrayihexstreamencoder.cpp:149
 #, kde-format
 msgctxt "name of the encoding target"
 msgid "Intel Hex"
 msgstr "Интелов ХЕКС"
 
-#: gui/io/streamencoder/ihex/bytearrayihexstreamencoderconfigeditor.cpp:48
-#: gui/io/streamencoder/srec/bytearraysrecstreamencoderconfigeditor.cpp:48
+#: gui/io/streamencoder/ihex/bytearrayihexstreamencoderconfigeditor.cpp:31
+#: gui/io/streamencoder/srec/bytearraysrecstreamencoderconfigeditor.cpp:31
 #, kde-format
 msgctxt "@label:listbox the size in bits of the addresses."
 msgid "Address size:"
 msgstr "Величина адресе:"
 
-#: gui/io/streamencoder/ihex/bytearrayihexstreamencoderconfigeditor.cpp:54
-#: gui/io/streamencoder/srec/bytearraysrecstreamencoderconfigeditor.cpp:53
+#: gui/io/streamencoder/ihex/bytearrayihexstreamencoderconfigeditor.cpp:37
+#: gui/io/streamencoder/srec/bytearraysrecstreamencoderconfigeditor.cpp:36
 #, kde-format
 msgctxt "@item:inmenu address size"
 msgid "32-bit"
 msgstr "32‑битно"
 
-#: gui/io/streamencoder/ihex/bytearrayihexstreamencoderconfigeditor.cpp:56
-#: gui/io/streamencoder/srec/bytearraysrecstreamencoderconfigeditor.cpp:57
+#: gui/io/streamencoder/ihex/bytearrayihexstreamencoderconfigeditor.cpp:39
+#: gui/io/streamencoder/srec/bytearraysrecstreamencoderconfigeditor.cpp:40
 #, kde-format
 msgctxt "@item:inmenu address size"
 msgid "16-bit"
 msgstr "16‑битно"
 
-#: gui/io/streamencoder/ihex/bytearrayihexstreamencoderconfigeditor.cpp:58
+#: gui/io/streamencoder/ihex/bytearrayihexstreamencoderconfigeditor.cpp:41
 #, kde-format
 msgctxt "@item:inmenu address size"
 msgid "8-bit"
 msgstr "8‑битно"
 
-#: gui/io/streamencoder/sourcecode/bytearraysourcecodestreamencoder.cpp:74
+#: gui/io/streamencoder/sourcecode/bytearraysourcecodestreamencoder.cpp:124
 #, kde-format
 msgctxt "name of the encoding target"
 msgid "C Array"
 msgstr "Ц низ"
 
-#: gui/io/streamencoder/sourcecode/bytearraysourcecodestreamencoderconfigeditor.cpp:50
+#: gui/io/streamencoder/sourcecode/bytearraysourcecodestreamencoderconfigeditor.cpp:34
 #, kde-format
 msgctxt "@label:textbox name of the created variable"
 msgid "Name of variable:"
 msgstr "Име промјенљиве:"
 
-#: gui/io/streamencoder/sourcecode/bytearraysourcecodestreamencoderconfigeditor.cpp:61
+#: gui/io/streamencoder/sourcecode/bytearraysourcecodestreamencoderconfigeditor.cpp:45
 #, kde-format
 msgctxt "@label:textbox to define after how many items the list is wrapped"
 msgid "Items per line:"
 msgstr "Ставки по реду:"
 
-#: gui/io/streamencoder/sourcecode/bytearraysourcecodestreamencoderconfigeditor.cpp:73
+#: gui/io/streamencoder/sourcecode/bytearraysourcecodestreamencoderconfigeditor.cpp:57
 #, kde-format
 msgctxt "@label:listbox the type of the data: char, integer, etc."
 msgid "Data type:"
 msgstr "Тип података:"
 
-#: gui/io/streamencoder/sourcecode/bytearraysourcecodestreamencoderconfigeditor.cpp:94
+#: gui/io/streamencoder/sourcecode/bytearraysourcecodestreamencoderconfigeditor.cpp:78
 #, kde-format
 msgctxt ""
 "@option:check Encode the values in hexadecimal instead of decimal, if the "
@@ -3400,134 +3981,416 @@ msgctxt ""
 msgid "Unsigned as hexadecimal:"
 msgstr "Неозначени као хексадекадни:"
 
-#: gui/io/streamencoder/srec/bytearraysrecstreamencoder.cpp:131
+#: gui/io/streamencoder/srec/bytearraysrecstreamencoder.cpp:169
 #, kde-format
 msgctxt "name of the encoding target"
 msgid "S-Record"
 msgstr "с‑рекорд"
 
-#: gui/io/streamencoder/srec/bytearraysrecstreamencoderconfigeditor.cpp:55
+#: gui/io/streamencoder/srec/bytearraysrecstreamencoderconfigeditor.cpp:38
 #, kde-format
 msgctxt "@item:inmenu address size"
 msgid "24-bit"
 msgstr "24‑битно"
 
-#: gui/io/streamencoder/uuencoding/bytearrayuuencodingstreamencoder.cpp:81
+#: gui/io/streamencoder/uuencoding/bytearrayuuencodingstreamencoder.cpp:116
 #, kde-format
 msgctxt "name of the encoding target"
 msgid "Uuencoding"
 msgstr "уу‑кодирање"
 
-#: gui/io/streamencoder/uuencoding/bytearrayuuencodingstreamencoderconfigeditor.cpp:49
-#: gui/io/streamencoder/xxencoding/bytearrayxxencodingstreamencoderconfigeditor.cpp:48
+#: gui/io/streamencoder/uuencoding/bytearrayuuencodingstreamencoderconfigeditor.cpp:32
+#: gui/io/streamencoder/xxencoding/bytearrayxxencodingstreamencoderconfigeditor.cpp:31
 #, kde-format
 msgctxt "@label:textbox file name internally given to the encoded data"
 msgid "Internal name of file:"
 msgstr "Унутрашње име фајла:"
 
-#: gui/io/streamencoder/uuencoding/bytearrayuuencodingstreamencoderconfigeditor.cpp:60
+#: gui/io/streamencoder/uuencoding/bytearrayuuencodingstreamencoderconfigeditor.cpp:43
 #, kde-format
 msgctxt "@label:listbox the type of the used encoding: historical or Base64."
 msgid "Encoding:"
 msgstr "Кодирање:"
 
-#: gui/io/streamencoder/uuencoding/bytearrayuuencodingstreamencoderconfigeditor.cpp:65
+#: gui/io/streamencoder/uuencoding/bytearrayuuencodingstreamencoderconfigeditor.cpp:48
 #, kde-format
 msgctxt "@item:inmenu Doing the uuencoding using the historical encoding"
 msgid "Historical"
 msgstr "историјско"
 
-#: gui/io/streamencoder/uuencoding/bytearrayuuencodingstreamencoderconfigeditor.cpp:67
+#: gui/io/streamencoder/uuencoding/bytearrayuuencodingstreamencoderconfigeditor.cpp:50
 #, kde-format
 msgctxt "@item:inmenu Doing the uuencoding using the base64 encoding"
 msgid "Base64"
 msgstr "база64"
 
-#: gui/io/streamencoder/values/bytearrayvaluesstreamencoder.cpp:42
+#: gui/io/streamencoder/values/bytearrayvaluesstreamencoder.cpp:54
 #, kde-format
 msgctxt "name of the encoding target"
 msgid "Values"
 msgstr "вриједности"
 
-#: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:50
+#: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:31
 #, kde-format
 msgid "Value coding:"
 msgstr "Кодирање вриједности:"
 
-#: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:65
+#: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:47
 #, kde-format
 msgctxt "@label:textbox substring which separates the values"
 msgid "Separation:"
 msgstr "Раздвајање:"
 
+#: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:57
+#, kde-format
+msgctxt "@label:textbox substring which prefixes each value"
+msgid "Prefix:"
+msgstr ""
+
+#: gui/io/streamencoder/values/bytearrayvaluesstreamencoderconfigeditor.cpp:68
+#, kde-format
+msgctxt "@label:textbox substring which postfixes each value"
+msgid "Postfix:"
+msgstr ""
+
 # >> @item:inmenu Copy As (+)
-#: gui/io/streamencoder/viewtext/bytearrayviewtextstreamencoder.cpp:60
+#: gui/io/streamencoder/viewhtml/bytearrayviewhtmlstreamencoder.cpp:34
+#, fuzzy, kde-format
+#| msgctxt "name of the encoding target"
+#| msgid "View in Plain Text"
+msgctxt "name of the encoding target"
+msgid "View in HTML"
+msgstr "обични текст (приказ)"
+
+# >> @item:inmenu Copy As (+)
+#: gui/io/streamencoder/viewtext/bytearrayviewtextstreamencoder.cpp:39
 #, kde-format
 msgctxt "name of the encoding target"
 msgid "View in Plain Text"
 msgstr "обични текст (приказ)"
 
-#: gui/io/streamencoder/xxencoding/bytearrayxxencodingstreamencoder.cpp:63
+#: gui/io/streamencoder/xxencoding/bytearrayxxencodingstreamencoder.cpp:71
 #, kde-format
 msgctxt "name of the encoding target"
 msgid "Xxencoding"
 msgstr "иксикс-кодирање"
 
 #. i18nc("@item:inlistbox guessing the format of the address by the input",      "Auto"),
-#: gui/liboktetawidgets/addresscombobox_p.cpp:44
+#: gui/liboktetawidgets/addresscombobox_p.cpp:28
 #, kde-format
 msgctxt "@item:inlistbox coding of offset in the hexadecimal format"
 msgid "Hex"
 msgstr "хекс."
 
-#: gui/liboktetawidgets/addresscombobox_p.cpp:45
+#: gui/liboktetawidgets/addresscombobox_p.cpp:29
 #, kde-format
 msgctxt "@item:inlistbox coding of offset in the decimal format"
 msgid "Dec"
 msgstr "дек."
 
+#: gui/liboktetawidgets/addresscombobox_p.cpp:30
+#, fuzzy, kde-format
+#| msgctxt "@title:column short for Octal"
+#| msgid "Oct"
+msgctxt "@item:inlistbox coding of offset in the octal format"
+msgid "Oct"
+msgstr "окт."
+
 # well-spelled: изр
-#: gui/liboktetawidgets/addresscombobox_p.cpp:46
+#: gui/liboktetawidgets/addresscombobox_p.cpp:31
 #, kde-format
 msgctxt "@item:inlistbox coding of offset in the expression format"
 msgid "Expr"
 msgstr "изр."
 
 #. i18nc("@item:inlistbox guessing the coding of the bytes by the input",       "Auto"),
-#: gui/liboktetawidgets/bytearraycombobox_p.cpp:39
+#: gui/liboktetawidgets/bytearraycombobox_p.cpp:23
 #, kde-format
 msgctxt ""
 "@item:inlistbox coding of the bytes as values in the hexadecimal format"
 msgid "Hex"
 msgstr "хекс."
 
-#: gui/liboktetawidgets/bytearraycombobox_p.cpp:40
+#: gui/liboktetawidgets/bytearraycombobox_p.cpp:24
 #, kde-format
 msgctxt "@item:inlistbox coding of the bytes as values in the decimal format"
 msgid "Dec"
 msgstr "дек."
 
-#: gui/liboktetawidgets/bytearraycombobox_p.cpp:41
+#: gui/liboktetawidgets/bytearraycombobox_p.cpp:25
 #, kde-format
 msgctxt "@item:inlistbox coding of the bytes as values in the octal format"
 msgid "Oct"
 msgstr "окт."
 
-#: gui/liboktetawidgets/bytearraycombobox_p.cpp:42
+#: gui/liboktetawidgets/bytearraycombobox_p.cpp:26
 #, kde-format
 msgctxt "@item:inlistbox coding of the bytes as values in the binary format"
 msgid "Bin"
 msgstr "бин."
 
-#: gui/liboktetawidgets/bytearraycombobox_p.cpp:43
+#: gui/liboktetawidgets/bytearraycombobox_p.cpp:27
 #, kde-format
 msgctxt "@item:inlistbox coding of the bytes as characters with the values"
 msgid "Char"
 msgstr "знак"
 
-#: gui/liboktetawidgets/bytearraycombobox_p.cpp:44
+#: gui/liboktetawidgets/bytearraycombobox_p.cpp:28
 #, kde-format
 msgctxt ""
 "@item:inlistbox coding of the bytes as UTF-8 characters with the values"
 msgid "UTF-8"
 msgstr "УТФ‑8"
+
+# well-spelled: недеф
+#~ msgctxt "@item:intable character is not defined"
+#~ msgid "undef."
+#~ msgstr "недеф."
+
+#~ msgctxt "name of the hash algorithm"
+#~ msgid "SHA-0"
+#~ msgstr "СХА‑0"
+
+#~ msgctxt "name of the hash algorithm"
+#~ msgid "MD2"
+#~ msgstr "МД2"
+
+#~ msgctxt "name of the hash algorithm"
+#~ msgid "RIPEMD160"
+#~ msgstr "РИПЕМД‑160"
+
+#~ msgctxt "name of the hash algorithm"
+#~ msgid "Whirlpool"
+#~ msgstr "вирлпул"
+
+#~ msgid "C&opy"
+#~ msgstr "&Копирај"
+
+#~ msgid ""
+#~ "Name: %1\n"
+#~ "Value: %2\n"
+#~ "\n"
+#~ "Type: %3\n"
+#~ "Size: %4\n"
+#~ "\n"
+#~ "%5"
+#~ msgstr ""
+#~ "Име: %1\n"
+#~ "Вредност: %2\n"
+#~ "\n"
+#~ "Тип: %3\n"
+#~ "Величина: %4\n"
+#~ "\n"
+#~ "%5"
+
+#~ msgid ""
+#~ "Name: %1\n"
+#~ "Value: %2\n"
+#~ "\n"
+#~ "Type: %3\n"
+#~ "Size: %4"
+#~ msgstr ""
+#~ "Име: %1\n"
+#~ "Вриједност: %2\n"
+#~ "\n"
+#~ "Тип: %3\n"
+#~ "Величина: %4"
+
+#~ msgid ""
+#~ "Name: %2\n"
+#~ "Value: %3\n"
+#~ "\n"
+#~ "Type: %4\n"
+#~ "Size: %5 (%1 child)\n"
+#~ "\n"
+#~ " %6"
+#~ msgid_plural ""
+#~ "Name: %2\n"
+#~ "Value: %3\n"
+#~ "\n"
+#~ "Type: %4\n"
+#~ "Size: %5 (%1 children)\n"
+#~ "\n"
+#~ " %6"
+#~ msgstr[0] ""
+#~ "Име: %2\n"
+#~ "Вриједност: %3\n"
+#~ "\n"
+#~ "Тип: %4\n"
+#~ "Величина: %5 (%1 дијете)\n"
+#~ "\n"
+#~ " %6"
+#~ msgstr[1] ""
+#~ "Име: %2\n"
+#~ "Вриједност: %3\n"
+#~ "\n"
+#~ "Тип: %4\n"
+#~ "Величина: %5 (%1 дјетета)\n"
+#~ "\n"
+#~ " %6"
+#~ msgstr[2] ""
+#~ "Име: %2\n"
+#~ "Вриједност: %3\n"
+#~ "\n"
+#~ "Тип: %4\n"
+#~ "Величина: %5 (%1 дјеце)\n"
+#~ "\n"
+#~ " %6"
+#~ msgstr[3] ""
+#~ "Име: %2\n"
+#~ "Вриједност: %3\n"
+#~ "\n"
+#~ "Тип: %4\n"
+#~ "Величина: %5 (%1 дијете)\n"
+#~ "\n"
+#~ " %6"
+
+#~ msgid ""
+#~ "Name: %2\n"
+#~ "Value: %3\n"
+#~ "\n"
+#~ "Type: %4\n"
+#~ "Size: %5 (%1 child)"
+#~ msgid_plural ""
+#~ "Name: %2\n"
+#~ "Value: %3\n"
+#~ "\n"
+#~ "Type: %4\n"
+#~ "Size: %5 (%1 children)"
+#~ msgstr[0] ""
+#~ "Име: %2\n"
+#~ "Вриједност: %3\n"
+#~ "\n"
+#~ "Тип: %4\n"
+#~ "Величина: %5 (%1 дијете)"
+#~ msgstr[1] ""
+#~ "Име: %2\n"
+#~ "Вриједност: %3\n"
+#~ "\n"
+#~ "Тип: %4\n"
+#~ "Величина: %5 (%1 дјетета)"
+#~ msgstr[2] ""
+#~ "Име: %2\n"
+#~ "Вриједност: %3\n"
+#~ "\n"
+#~ "Тип: %4\n"
+#~ "Величина: %5 (%1 дјеце)"
+#~ msgstr[3] ""
+#~ "Име: %2\n"
+#~ "Вриједност: %3\n"
+#~ "\n"
+#~ "Тип: %4\n"
+#~ "Величина: %5 (%1 дијете)"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "The base to use when converting unsigned numbers to a string."
+#~ msgstr "Основа која се користи при претварању неозначених бројева у ниску."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "The base to use when converting signed numbers to a string."
+#~ msgstr "Основа која се користи при претварању означених бројева у ниску."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "The base to use when converting characters to a value string."
+#~ msgstr "Основа која се користи при претварању знакова у вриједносну ниску."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Whether to show the numerical value of chars"
+#~ msgstr "Да ли приказивати бројевне вриједности знакова"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "Whether to format floating point values according to the current locale"
+#~ msgstr ""
+#~ "Дали форматирати вриједности у покретном зарезу према текућем локалитету"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "Whether to use short type names (i.e. uint32 instead of unsigned int)"
+#~ msgstr ""
+#~ "Да ли користити кратка имена типова (нпр. uint32 уместо неозначеног "
+#~ "целобројног)"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "If true, integers being displayed in decimal format will be formatted "
+#~ "according to the current locale settings"
+#~ msgstr ""
+#~ "Ако је тачно, цијели бројеви приказани декадно биће форматирани према "
+#~ "поставкама текућег локалитета"
+
+#~ msgid "Whether to format integer values according to the current locale"
+#~ msgstr "Да ли форматирати целобројне вриједности према текућем локалитету"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "The precision used for converting floating-point numbers to strings "
+#~ "(number of decimal digits)"
+#~ msgstr ""
+#~ "Тачност при претварању бројева у покретном зарезу у ниске (број "
+#~ "децималних цифара)"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Byte order"
+#~ msgstr "Редослијед бајтова"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Big endian"
+#~ msgstr "велика крајњост"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Little endian"
+#~ msgstr "мала крајњост"
+
+#~ msgid "Byte order:"
+#~ msgstr "Редослијед бајтова:"
+
+#~ msgid "Big endian"
+#~ msgstr "велика крајњост"
+
+#~ msgid "Little endian"
+#~ msgstr "мала крајњост"
+
+#~ msgid "Use short type names"
+#~ msgstr "Кратка имена типова"
+
+#~ msgid "Use locale-aware integer formatting"
+#~ msgstr "Форматирање цјелобројних по локалитету"
+
+#~ msgid "Unsigned values:"
+#~ msgstr "Неозначене вриједности:"
+
+#~ msgid "Signed values:"
+#~ msgstr "Означене вриједности:"
+
+#~ msgid "Use locale-aware floating-point formatting"
+#~ msgstr "Форматирање покретног зареза по локалитету"
+
+#~ msgid "Floating-point precision:"
+#~ msgstr "Тачност покретног зареза:"
+
+#~ msgid "Show numerical value of chars"
+#~ msgstr "Бројевне вриједности знакова"
+
+#~ msgid "Character value:"
+#~ msgstr "Знаковна вриједност:"
+
+#~ msgctxt "@item:"
+#~ msgid "Values"
+#~ msgstr "вриједности"
+
+#~ msgctxt "@item:"
+#~ msgid "Chars"
+#~ msgstr "знакови"
+
+#~ msgctxt "@action:button"
+#~ msgid "&Create new..."
+#~ msgstr "&Направи нови..."
+
+#~ msgctxt "name of the generated data"
+#~ msgid "Pattern..."
+#~ msgstr "образац..."
+
+#~ msgctxt "name of the generated data"
+#~ msgid "Random Data..."
+#~ msgstr "насумични подаци..."
