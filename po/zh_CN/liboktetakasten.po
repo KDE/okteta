@@ -2411,32 +2411,24 @@ msgstr ""
 
 #. i18n: ectx: label, entry (ByteOrder), group (StructureSettings)
 #: controllers/view/structures/settings/structureviewpreferences.kcfg:47
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@label:listbox byte order to use for decoding the bytes into integer "
-#| "values"
-#| msgid "Byte Order:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Byte order"
-msgstr "字节顺序："
+msgstr ""
 
 #. i18n: ectx: label, entry (ByteOrder), group (StructureSettings)
 #: controllers/view/structures/settings/structureviewpreferences.kcfg:49
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox"
-#| msgid "Big-endian"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Big endian"
-msgstr "高位优先"
+msgstr ""
 
 #. i18n: ectx: label, entry (ByteOrder), group (StructureSettings)
 #: controllers/view/structures/settings/structureviewpreferences.kcfg:50
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox"
-#| msgid "Little-endian"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Little endian"
-msgstr "低位优先"
+msgstr ""
 
 #: controllers/view/structures/settings/structureviewsettingswidget.cpp:50
 #, kde-format
@@ -2464,29 +2456,21 @@ msgstr "十六进制"
 
 #. i18n: ectx: property (text), widget (QLabel, byteOrderLabel)
 #: controllers/view/structures/settings/structureviewsettingswidget.ui:32
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@label:listbox byte order to use for decoding the bytes into integer "
-#| "values"
-#| msgid "Byte Order:"
+#, kde-format
 msgid "Byte order:"
-msgstr "字节顺序："
+msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_ByteOrder)
 #: controllers/view/structures/settings/structureviewsettingswidget.ui:46
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox"
-#| msgid "Big-endian"
+#, kde-format
 msgid "Big endian"
-msgstr "高位优先"
+msgstr ""
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_ByteOrder)
 #: controllers/view/structures/settings/structureviewsettingswidget.ui:51
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox"
-#| msgid "Little-endian"
+#, kde-format
 msgid "Little endian"
-msgstr "低位优先"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShortTypeNames)
 #: controllers/view/structures/settings/structureviewsettingswidget.ui:59
@@ -2502,11 +2486,9 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, unsigned_label)
 #: controllers/view/structures/settings/structureviewsettingswidget.ui:73
-#, fuzzy, kde-format
-#| msgctxt "data type"
-#| msgid "unsigned byte"
+#, kde-format
 msgid "Unsigned values:"
-msgstr "无符号字节"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, signed_label)
 #: controllers/view/structures/settings/structureviewsettingswidget.ui:86
@@ -2528,19 +2510,15 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowCharNumericalValue)
 #: controllers/view/structures/settings/structureviewsettingswidget.ui:119
-#, fuzzy, kde-format
-#| msgctxt "@title:menu"
-#| msgid "&Show Values or Chars"
+#, kde-format
 msgid "Show numerical value of chars"
-msgstr "显示数值或字符(&S)"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, char_label)
 #: controllers/view/structures/settings/structureviewsettingswidget.ui:126
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip column contains the character with the value"
-#| msgid "Character"
+#, kde-format
 msgid "Character value:"
-msgstr "字符"
+msgstr ""
 
 #: controllers/view/structures/structureinstalljob.cpp:61
 #, kde-format
