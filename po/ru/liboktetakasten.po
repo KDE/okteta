@@ -18,8 +18,8 @@ msgstr ""
 "Project-Id-Version: khexedit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-12 04:26+0000\n"
-"PO-Revision-Date: 2026-09-27 09:27+0300\n"
-"Last-Translator: Olesya Gerasimenko <translation-team@basealt.ru>\n"
+"PO-Revision-Date: 2026-12-19 10:02+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -517,7 +517,7 @@ msgstr "Алгоритм:"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select the algorithm to use for the checksum."
-msgstr "Выберите алгоритм для подсчета контрольной суммы."
+msgstr "Выберите алгоритм для подсчёта контрольной суммы."
 
 #: controllers/view/checksum/checksumview.cpp:80
 #, kde-format
@@ -2290,7 +2290,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Whether to use short type names (i.e. uint32 instead of unsigned int)"
-msgstr "Использовать сокращенные имена типов (т.е uint32 вместо unsigned int)"
+msgstr "Использовать сокращённые имена типов (т.е uint32 вместо unsigned int)"
 
 #. i18n: ectx: tooltip, entry (LocaleAwareDecimalFormatting), group (ValueDisplay)
 #: controllers/view/structures/settings/structureviewpreferences.kcfg:33
@@ -2387,7 +2387,7 @@ msgstr "От младшего к старшему"
 #: controllers/view/structures/settings/structureviewsettingswidget.ui:59
 #, kde-format
 msgid "Use short type names"
-msgstr "Использовать сокращенные имена типов"
+msgstr "Использовать сокращённые имена типов"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_LocaleAwareDecimalFormatting)
 #: controllers/view/structures/settings/structureviewsettingswidget.ui:66
@@ -2911,7 +2911,7 @@ msgstr "Символ для непечатаемых байтов:"
 #: controllers/view/viewprofiles/viewprofileedit.cpp:170
 #, kde-format
 msgid "Char for undefined bytes:"
-msgstr "Символ для неопределенных байтов:"
+msgstr "Символ для неопределённых байтов:"
 
 #: controllers/view/viewprofiles/viewprofilesmanagecontroller.cpp:31
 #, kde-format
